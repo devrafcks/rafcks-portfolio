@@ -1,7 +1,17 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
-import { IconSend } from "@tabler/icons-react";
+import { useState, type ComponentType, type FormEvent } from "react";
+import {
+  IconAlertTriangle,
+  IconAt,
+  IconBrandGithub,
+  IconBrandLinkedin,
+  IconCircleCheck,
+  IconMessage2,
+  IconSend,
+  IconTag,
+  IconUser,
+} from "@tabler/icons-react";
 import { useI18n } from "@/lib/i18n/I18nProvider";
 import { Reveal } from "@/components/motion/Reveal";
 import { SplitText } from "@/components/motion/SplitText";
@@ -11,17 +21,43 @@ import { NearView } from "@/components/motion/NearView";
 
 const TiltedGridHero = dynamic(() => import("@/components/ui/tilted-grid-hero").then((mod) => mod.TiltedGridHero), { ssr: false });
 
-const fields = [
-  { id: "nome", name: "name", type: "text", auto: "name", maxLength: 80 },
-  { id: "email", name: "email", type: "email", auto: "email", maxLength: 160 },
-  { id: "assunto", name: "subject", type: "text", auto: "off", maxLength: 120 },
-] as const;
+type FieldIcon = ComponentType<{ size?: number; stroke?: number; className?: string; "aria-hidden"?: boolean | "true" | "false" }>;
+
+const fields: { id: string; name: "name" | "email" | "subject"; type: string; auto: string; maxLength: number; Icon: FieldIcon; half?: boolean }[] = [
+  { id: "nome", name: "name", type: "text", auto: "name", maxLength: 80, Icon: IconUser, half: true },
+  { id: "email", name: "email", type: "email", auto: "email", maxLength: 160, Icon: IconAt, half: true },
+  { id: "assunto", name: "subject", type: "text", auto: "off", maxLength: 120, Icon: IconTag },
+];
+
+const MESSAGE_MAX = 4000;
+
+const socials = [
+  { href: "https://www.linkedin.com/in/rafael-henrique-blanco-0455b12a6/", label: "LinkedIn", Icon: IconBrandLinkedin },
+  { href: "https://github.com/devrafcks", label: "GitHub", Icon: IconBrandGithub },
+];
+
+/** Rótulo pequeno no estilo das etiquetas do site (Montserrat itálico, caixa alta). */
+const labelClass = "font-label text-[0.68rem] font-extrabold tracking-[0.08em] text-ink/75 uppercase italic dark:text-white/75";
+
+/**
+ * Caixa do campo: fundo creme, ícone à esquerda e anel cor de sol no foco.
+ * `user-invalid` só acende depois que a pessoa mexeu no campo, nunca ao carregar a página.
+ */
+const boxClass =
+  "group/field relative flex rounded-2xl bg-cream ring-1 ring-ink/12 transition-[box-shadow,background-color] duration-300 focus-within:bg-paper focus-within:ring-2 focus-within:ring-sun has-[:user-invalid]:ring-2 has-[:user-invalid]:ring-ember dark:bg-night-2 dark:ring-white/12 dark:focus-within:bg-night";
+
+const inputClass =
+  "w-full min-w-0 border-0 bg-transparent py-3.5 pr-4 pl-11 text-ink shadow-none outline-none placeholder:text-ink/35 focus:shadow-none focus:ring-0 focus:outline-none disabled:opacity-60 dark:text-white dark:placeholder:text-white/35";
+
+const iconClass =
+  "pointer-events-none absolute top-[0.95rem] left-4 text-ink/40 transition-colors duration-300 group-focus-within/field:text-ember-ink dark:text-white/40";
 
 export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
   const { t, locale } = useI18n();
   const [sending, setSending] = useState(false);
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const [error, setError] = useState("");
+  const [length, setLength] = useState(0);
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -48,6 +84,7 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
 
       if (response.ok) {
         form.reset();
+        setLength(0);
         setStatus("success");
         return;
       }
@@ -79,67 +116,118 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
           </h2>
         </div>
       </div>
-      <div className="mx-auto max-w-xl px-5 sm:px-10">
-      <Reveal delay={0.2}>
-        <p className="mx-auto mt-4 max-w-md text-center leading-relaxed text-ink/80 dark:text-white/75">
-          {t.contact.text}
-        </p>
-      </Reveal>
-      <Reveal delay={0.3} amount={0.1}>
-      <form onSubmit={onSubmit} className="relative mt-10 space-y-7">
-        {fields.map((field) => (
-          <div key={field.id} className="relative pt-5">
-            <input
-              id={field.id}
-              name={field.name}
-              type={field.type}
-              required
-              maxLength={field.maxLength}
-              autoComplete={field.auto}
-              disabled={sending}
-              placeholder=" "
-              className="peer w-full border-0 border-b border-ink/25 bg-transparent py-2 text-ink shadow-none ring-0 outline-none focus:border-b-[3px] focus:border-ember focus:shadow-none focus:ring-0 focus:outline-none focus-visible:shadow-none focus-visible:ring-0 focus-visible:outline-none disabled:opacity-60 dark:border-white/30 dark:text-white"
-            />
-            <label
-              htmlFor={field.id}
-              className="pointer-events-none absolute top-6 left-0 text-ink/70 transition peer-focus:-translate-y-5 peer-focus:text-xs peer-[:not(:placeholder-shown)]:-translate-y-5 peer-[:not(:placeholder-shown)]:text-xs dark:text-white/70"
-            >
-              {t.contact.fields[field.name]}
-            </label>
+
+      <div className="mx-auto max-w-3xl px-5 sm:px-10">
+        <Reveal delay={0.2}>
+          <p className="mx-auto max-w-xl text-center text-[clamp(1rem,0.95rem+0.2vw,1.125rem)] leading-relaxed text-ink/85 dark:text-white/80">
+            {t.contact.text}
+          </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-2">
+            {socials.map(({ href, label, Icon }) => (
+              <a
+                key={label}
+                href={href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 font-label text-[0.72rem] font-extrabold tracking-[0.06em] text-paper uppercase italic transition-colors duration-300 hover:bg-sun hover:text-ink dark:bg-white dark:text-ink dark:hover:bg-sun"
+              >
+                <Icon size={17} stroke={1.75} aria-hidden="true" className="text-sun transition-colors duration-300 group-hover:text-ink dark:text-ink" />
+                {label}
+              </a>
+            ))}
           </div>
-        ))}
-        <div className="relative pt-5">
-          <textarea
-            id="mensagem"
-            name="message"
-            required
-            rows={4}
-            maxLength={4000}
-            disabled={sending}
-            placeholder=" "
-            className="peer w-full resize-none border-0 border-b border-ink/25 bg-transparent py-2 text-ink shadow-none ring-0 outline-none focus:border-b-[3px] focus:border-ember focus:shadow-none focus:ring-0 focus:outline-none focus-visible:shadow-none focus-visible:ring-0 focus-visible:outline-none disabled:opacity-60 dark:border-white/30 dark:text-white"
-          />
-          <label
-            htmlFor="mensagem"
-            className="pointer-events-none absolute top-6 left-0 text-ink/70 transition peer-focus:-translate-y-5 peer-focus:text-xs peer-[:not(:placeholder-shown)]:-translate-y-5 peer-[:not(:placeholder-shown)]:text-xs dark:text-white/70"
+        </Reveal>
+
+        <Reveal delay={0.3} amount={0.1}>
+          <form
+            onSubmit={onSubmit}
+            className="relative mt-10 grid gap-5 rounded-[1.75rem] bg-paper p-5 shadow-[0_30px_60px_-30px_rgba(43,30,32,0.35)] ring-1 ring-ink/10 sm:grid-cols-2 sm:p-8 dark:bg-night dark:ring-white/12"
           >
-            {t.contact.fields.message}
-          </label>
-        </div>
-        <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
-          <label htmlFor="company">{t.contact.fields.company}</label>
-          <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
-        </div>
-        <Button type="submit" variant="primary" className="group w-full shadow-[0_14px_30px_-12px_rgba(255,127,26,0.7)]" disabled={sending}>
-          {sending ? t.contact.sending : t.contact.send}
-          <IconSend size={18} stroke={1.75} aria-hidden="true" className="transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
-        </Button>
-        <p role="status" aria-live="polite" className="min-h-6 text-center text-sm text-ink dark:text-white">
-          {status === "success" ? t.contact.success : null}
-          {status === "error" ? error : null}
-        </p>
-      </form>
-      </Reveal>
+            {/* faixa cor de sol no topo do cartão, o mesmo toque das fitas do site */}
+            <span aria-hidden="true" className="pointer-events-none absolute inset-x-8 top-0 h-1 rounded-b-full bg-gradient-to-r from-sun via-sun to-ember" />
+
+            {fields.map(({ id, name, type, auto, maxLength, Icon, half }) => (
+              <div key={id} className={half ? "" : "sm:col-span-2"}>
+                <label htmlFor={id} className={labelClass}>
+                  {t.contact.fields[name]}
+                </label>
+                <div className={`mt-2 ${boxClass}`}>
+                  <Icon size={20} stroke={1.75} aria-hidden="true" className={iconClass} />
+                  <input
+                    id={id}
+                    name={name}
+                    type={type}
+                    required
+                    maxLength={maxLength}
+                    autoComplete={auto}
+                    disabled={sending}
+                    className={inputClass}
+                  />
+                </div>
+              </div>
+            ))}
+
+            <div className="sm:col-span-2">
+              <div className="flex items-baseline justify-between gap-3">
+                <label htmlFor="mensagem" className={labelClass}>
+                  {t.contact.fields.message}
+                </label>
+                <span aria-hidden="true" className={`font-label text-[0.68rem] font-extrabold tabular-nums italic ${length > MESSAGE_MAX * 0.9 ? "text-ember-ink" : "text-ink/45 dark:text-white/45"}`}>
+                  {length.toLocaleString(locale)}/{MESSAGE_MAX.toLocaleString(locale)}
+                </span>
+              </div>
+              <div className={`mt-2 ${boxClass}`}>
+                <IconMessage2 size={20} stroke={1.75} aria-hidden="true" className={iconClass} />
+                <textarea
+                  id="mensagem"
+                  name="message"
+                  required
+                  rows={5}
+                  maxLength={MESSAGE_MAX}
+                  disabled={sending}
+                  onChange={(event) => setLength(event.currentTarget.value.length)}
+                  className={`${inputClass} min-h-36 resize-y`}
+                />
+              </div>
+            </div>
+
+            <div className="absolute -left-[9999px] h-px w-px overflow-hidden" aria-hidden="true">
+              <label htmlFor="company">{t.contact.fields.company}</label>
+              <input id="company" name="company" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
+            </div>
+
+            <div className="sm:col-span-2">
+              <Button
+                type="submit"
+                variant="primary"
+                className="group w-full py-4 text-[0.82rem] shadow-[0_14px_30px_-12px_rgba(255,127,26,0.7)]"
+                disabled={sending}
+              >
+                {sending ? (
+                  <span aria-hidden="true" className="size-4 animate-spin rounded-full border-2 border-ink/30 border-t-ink" />
+                ) : null}
+                {sending ? t.contact.sending : t.contact.send}
+                {!sending && (
+                  <IconSend size={18} stroke={1.75} aria-hidden="true" className="transition-transform duration-500 group-hover:translate-x-1 group-hover:-translate-y-0.5" />
+                )}
+              </Button>
+              <p role="status" aria-live="polite" className="mt-4 flex min-h-6 justify-center">
+                {status !== "idle" && (
+                  <span
+                    className={`inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium ${status === "success" ? "bg-sun/30 text-ink dark:bg-sun/20 dark:text-white" : "bg-ember/15 text-ink dark:bg-ember/20 dark:text-white"}`}
+                  >
+                    {status === "success" ? (
+                      <IconCircleCheck size={18} stroke={2} aria-hidden="true" className="text-ember-ink" />
+                    ) : (
+                      <IconAlertTriangle size={18} stroke={2} aria-hidden="true" className="text-ember-ink" />
+                    )}
+                    {status === "success" ? t.contact.success : error}
+                  </span>
+                )}
+              </p>
+            </div>
+          </form>
+        </Reveal>
       </div>
     </section>
   );
