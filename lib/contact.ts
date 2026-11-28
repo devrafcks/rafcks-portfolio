@@ -34,14 +34,22 @@ const phoneOk = (value: string) => {
   return digits >= 8 && digits <= 15;
 };
 
+/** Campo opcional: o FormData manda null quando nada foi escolhido; vira "". */
+const blank = <T extends z.ZodType>(schema: T) => z.preprocess((value) => value ?? "", schema);
+
+/** Obrigatórios: nome, e-mail, assunto e mensagem. O resto é opcional. */
 export const contactSchemaFor = (m: ContactMessages) =>
   z.object({
     name: z.string().trim().min(2, m.name).max(80, m.nameMax),
     email: z.string().trim().max(160, m.emailMax).email(m.email),
-    phone: z.string().trim().max(30, m.phoneMax).optional().default("").refine(phoneOk, m.phoneMax),
-    company: z.string().trim().max(120, m.companyMax).optional().default(""),
-    role: z.enum(contactRoles, { message: m.role }),
-    reason: z.enum(contactReasons, { message: m.reason }),
+    phone: blank(z.string().trim().max(30, m.phoneMax).refine(phoneOk, m.phoneMax)),
+    company: blank(z.string().trim().max(120, m.companyMax)),
+    role: blank(z.union([z.literal(""), z.enum(contactRoles)], { message: m.role })),
+    /** Texto livre quando o cargo é "Outro". */
+    roleOther: blank(z.string().trim().max(60, m.role)),
+    reason: blank(z.union([z.literal(""), z.enum(contactReasons)], { message: m.reason })),
+    /** Texto livre quando o motivo é "Outro". */
+    reasonOther: blank(z.string().trim().max(60, m.reason)),
     subject: z.string().trim().min(2, m.subject).max(120, m.subjectMax),
     message: z.string().trim().min(10, m.message).max(4000, m.messageMax),
     lang: z.string().optional().default("pt"),
@@ -160,8 +168,11 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
   const subject = singleLine(input.subject);
   const phone = singleLine(input.phone);
   const company = singleLine(input.company);
-  const role = labels.roles[input.role];
-  const reason = labels.reasons[input.reason];
+  const roleOther = singleLine(input.roleOther);
+  const reasonOther = singleLine(input.reasonOther);
+  // "Outro" mostra o que a pessoa digitou; sem nada digitado, fica a palavra "Outro"
+  const role = input.role === "other" ? roleOther || labels.roles.other : input.role ? labels.roles[input.role] : "";
+  const reason = input.reason === "other" ? reasonOther || labels.reasons.other : input.reason ? labels.reasons[input.reason] : "";
   const lang = isLocale(input.lang) ? pt.nav.languageNames[input.lang] : input.lang;
   const when = formatWhen(sentAt);
   const href = replyHref(email, subject);
@@ -179,12 +190,13 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
         )
       : "",
     company ? detailRow("Empresa", escapeHtml(company)) : "",
-    detailRow("Cargo", escapeHtml(role)),
+    role ? detailRow("Cargo", escapeHtml(role)) : "",
+    reason ? detailRow("Motivo", escapeHtml(reason)) : "",
     detailRow("Idioma do site", escapeHtml(lang)),
   ].join("\n                        ");
 
   const text = [
-    `Nova mensagem pelo portfólio · ${reason}`,
+    reason ? `Nova mensagem pelo portfólio · ${reason}` : "Nova mensagem pelo portfólio",
     "",
     `Recebida em ${when} (horário de São Paulo).`,
     "",
@@ -192,8 +204,8 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
     `E-mail: ${email}`,
     ...(phone ? [`${labels.fields.phone}: ${phone}`] : []),
     ...(company ? [`Empresa: ${company}`] : []),
-    `Cargo: ${role}`,
-    `Motivo: ${reason}`,
+    ...(role ? [`Cargo: ${role}`] : []),
+    ...(reason ? [`Motivo: ${reason}`] : []),
     `Assunto: ${subject}`,
     `Idioma do site: ${lang}`,
     "",
@@ -240,7 +252,7 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
     </style>
   </head>
   <body class="email-bg" style="margin:0;padding:0;background:${C.paper};color:${C.ink};">
-    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${escapeHtml(`${reason} · ${name}${company ? ` (${company})` : ""}: ${subject}`)}</div>
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${escapeHtml(`${reason ? `${reason} · ` : ""}${name}${company ? ` (${company})` : ""}: ${subject}`)}</div>
     <table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.paper}" style="background:${C.paper};">
       <tr>
         <td align="center" style="padding:28px 12px;">
@@ -257,7 +269,7 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
                         <tr>
                           <td style="font-family:${FONT_LABEL};font-size:12px;font-weight:800;font-style:italic;letter-spacing:0.14em;text-transform:uppercase;color:${C.ember};">Portfólio · Rafael Blanco</td>
                           <td align="right">
-                            <span style="display:inline-block;padding:6px 12px;border-radius:999px;background:${reasonColor[input.reason]};font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.08em;text-transform:uppercase;color:${C.ink};">${escapeHtml(reason)}</span>
+                            ${reason ? `<span style="display:inline-block;padding:6px 12px;border-radius:999px;background:${input.reason ? reasonColor[input.reason] : C.line};font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.08em;text-transform:uppercase;color:${C.ink};">${escapeHtml(reason)}</span>` : ""}
                           </td>
                         </tr>
                       </table>
@@ -336,7 +348,7 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
 </html>`;
 
   return {
-    subject: `[${reason}] ${subject} · ${name}${company ? ` (${company})` : ""}`,
+    subject: `${reason ? `[${reason}] ` : ""}${subject} · ${name}${company ? ` (${company})` : ""}`,
     text,
     html,
     replyTo: email,

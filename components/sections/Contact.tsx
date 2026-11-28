@@ -14,7 +14,10 @@ import {
   IconDots,
   IconHeartHandshake,
   IconId,
+  IconLink,
+  IconMapPin,
   IconMessage2,
+  IconPencil,
   IconPhone,
   IconRocket,
   IconSend,
@@ -43,10 +46,74 @@ const reasonIcons: Record<ContactReason, FieldIcon> = {
 
 const MESSAGE_MAX = 4000;
 
-const socials = [
-  { href: "https://www.linkedin.com/in/rafael-henrique-blanco-0455b12a6/", label: "LinkedIn", Icon: IconBrandLinkedin },
-  { href: "https://github.com/devrafcks", label: "GitHub", Icon: IconBrandGithub },
+/**
+ * Máscara do telefone enquanto digita. Sem "+", formata como número brasileiro:
+ * (11) 91234-5678 ou (11) 1234-5678. Com "+", agrupa o internacional: +55 11 91234-5678.
+ */
+function maskPhone(raw: string) {
+  const intl = raw.trim().startsWith("+");
+  const d = raw.replace(/\D/g, "").slice(0, intl ? 15 : 11);
+  if (intl) {
+    if (!d) return "+";
+    if (d.startsWith("55")) {
+      const [cc, ddd, rest] = [d.slice(0, 2), d.slice(2, 4), d.slice(4)];
+      const tail = rest.length > 8 ? `${rest.slice(0, 5)}-${rest.slice(5)}` : rest.length > 4 ? `${rest.slice(0, 4)}-${rest.slice(4)}` : rest;
+      return ["+" + cc, ddd, tail].filter(Boolean).join(" ");
+    }
+    // outros países: código do país e o resto em blocos de 3, fechando com 4
+    const cc = d.slice(0, d.length > 11 ? 3 : d.length > 10 ? 2 : 1);
+    const rest = d.slice(cc.length);
+    const blocks: string[] = [];
+    for (let i = 0; i < rest.length; ) {
+      const size = rest.length - i <= 4 ? 4 : 3;
+      blocks.push(rest.slice(i, i + size));
+      i += size;
+    }
+    return ["+" + cc, ...blocks].join(" ").trim();
+  }
+  if (d.length <= 2) return d ? `(${d}` : "";
+  const ddd = d.slice(0, 2);
+  const n = d.slice(2);
+  if (n.length <= 4) return `(${ddd}) ${n}`;
+  const cut = n.length > 8 ? 5 : 4;
+  return `(${ddd}) ${n.slice(0, cut)}-${n.slice(cut)}`;
+}
+
+/** Campo extra que desliza para dentro quando "Outro" é escolhido. */
+function SlideIn({ open, children }: { open: boolean; children: ReactNode }) {
+  return (
+    <div
+      inert={!open}
+      className={`grid transition-[grid-template-rows,opacity,margin] duration-500 ease-[cubic-bezier(0.22,1,0.36,1)] ${open ? "mt-3 grid-rows-[1fr] opacity-100" : "mt-0 grid-rows-[0fr] opacity-0"}`}
+    >
+      <div className="overflow-hidden p-0.5">{children}</div>
+    </div>
+  );
+}
+
+const channels = [
+  { href: "https://www.linkedin.com/in/rafael-henrique-blanco-0455b12a6/", label: "LinkedIn", host: "linkedin.com/in/rafael-henrique-blanco", Icon: IconBrandLinkedin },
+  { href: "https://github.com/devrafcks", label: "GitHub", host: "github.com/devrafcks", Icon: IconBrandGithub },
+  { href: "https://devrafcks.github.io/Linkbio/", label: "LinkBio", host: "devrafcks.github.io/Linkbio", Icon: IconLink },
 ];
+
+const WireGlobe = dynamic(() => import("@/components/ui/WireGlobe").then((mod) => mod.WireGlobe), { ssr: false });
+
+/** Separador pontilhado que some nas pontas, como o da referência. */
+function DottedRule() {
+  return (
+    <div
+      aria-hidden="true"
+      className="h-2 w-full text-ink/30 dark:text-white/25"
+      style={{
+        backgroundImage: "radial-gradient(circle, currentColor 1px, transparent 1.2px)",
+        backgroundSize: "7px 100%",
+        maskImage: "linear-gradient(to right, transparent, #000 10%, #000 90%, transparent)",
+        WebkitMaskImage: "linear-gradient(to right, transparent, #000 10%, #000 90%, transparent)",
+      }}
+    />
+  );
+}
 
 /** Rótulo pequeno no estilo das etiquetas do site (Montserrat itálico, caixa alta). */
 const labelClass = "font-label text-[0.68rem] font-extrabold tracking-[0.08em] text-ink/75 uppercase italic dark:text-white/75";
@@ -59,7 +126,9 @@ const boxClass =
   "group/field relative flex rounded-2xl bg-cream ring-1 ring-ink/12 transition-[box-shadow,background-color] duration-300 focus-within:bg-paper focus-within:ring-2 focus-within:ring-sun has-[:user-invalid]:ring-2 has-[:user-invalid]:ring-ember dark:bg-night-2 dark:ring-white/12 dark:focus-within:bg-night";
 
 const inputClass =
-  "w-full min-w-0 border-0 bg-transparent py-3.5 pr-4 pl-11 text-ink shadow-none outline-none placeholder:text-ink/35 focus:shadow-none focus:ring-0 focus:outline-none disabled:opacity-60 dark:text-white dark:placeholder:text-white/35";
+  "w-full min-w-0 border-0 bg-transparent py-3.5 pr-4 pl-11 text-ink shadow-none outline-none placeholder:text-ink/35 focus:shadow-none focus:ring-0 focus:outline-none focus-visible:outline-none disabled:opacity-60 dark:text-white dark:placeholder:text-white/35";
+
+const optionalClass = "ml-1.5 font-sans text-[0.7rem] font-normal tracking-normal normal-case not-italic opacity-70";
 
 const iconClass =
   "pointer-events-none absolute top-[0.95rem] left-4 text-ink/40 transition-colors duration-300 group-focus-within/field:text-ember-ink dark:text-white/40";
@@ -71,6 +140,7 @@ function Field({
   Icon,
   optional,
   aside,
+  after,
   className = "",
   children,
 }: {
@@ -79,6 +149,7 @@ function Field({
   Icon: FieldIcon;
   optional?: string;
   aside?: ReactNode;
+  after?: ReactNode;
   className?: string;
   children: ReactNode;
 }) {
@@ -87,7 +158,7 @@ function Field({
       <div className="flex items-baseline justify-between gap-3">
         <label htmlFor={id} className={labelClass}>
           {label}
-          {optional ? <span className="ml-1.5 font-sans text-[0.7rem] font-normal tracking-normal normal-case not-italic opacity-70">({optional})</span> : null}
+          {optional ? <span className={optionalClass}>({optional})</span> : null}
         </label>
         {aside}
       </div>
@@ -95,6 +166,7 @@ function Field({
         <Icon size={20} stroke={1.75} aria-hidden="true" className={iconClass} />
         {children}
       </div>
+      {after}
     </div>
   );
 }
@@ -106,6 +178,9 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
   const [status, setStatus] = useState<"idle" | "success" | "error">("idle");
   const [error, setError] = useState("");
   const [length, setLength] = useState(0);
+  const [reason, setReason] = useState("");
+  const [role, setRole] = useState("");
+  const [phone, setPhone] = useState("");
 
   async function onSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
@@ -125,7 +200,9 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
           phone: data.get("phone"),
           company: data.get("company"),
           role: data.get("role"),
+          roleOther: data.get("roleOther"),
           reason: data.get("reason"),
+          reasonOther: data.get("reasonOther"),
           subject: data.get("subject"),
           message: data.get("message"),
           website: data.get("website"),
@@ -137,6 +214,9 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
       if (response.ok) {
         form.reset();
         setLength(0);
+        setReason("");
+        setRole("");
+        setPhone("");
         setStatus("success");
         return;
       }
@@ -169,57 +249,100 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
         </div>
       </div>
 
-      <div className="mx-auto max-w-3xl px-5 sm:px-10">
+      <div className="mx-auto max-w-6xl px-5 sm:px-10">
         <Reveal delay={0.2}>
           <p className="mx-auto max-w-xl text-center text-[clamp(1rem,0.95rem+0.2vw,1.125rem)] leading-relaxed text-ink/85 dark:text-white/80">{c.text}</p>
-          <div className="mt-6 flex flex-wrap justify-center gap-2">
-            {socials.map(({ href, label, Icon }) => (
-              <a
-                key={label}
-                href={href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group inline-flex items-center gap-2 rounded-full bg-ink px-4 py-2 font-label text-[0.72rem] font-extrabold tracking-[0.06em] text-paper uppercase italic transition-colors duration-300 hover:bg-sun hover:text-ink dark:bg-white dark:text-ink dark:hover:bg-sun"
-              >
-                <Icon size={17} stroke={1.75} aria-hidden="true" className="text-sun transition-colors duration-300 group-hover:text-ink dark:text-ink" />
-                {label}
-              </a>
-            ))}
-          </div>
         </Reveal>
 
-        <Reveal delay={0.3} amount={0.1}>
+        <div className="mt-12 grid items-start gap-10 lg:grid-cols-[0.82fr_1.18fr] lg:gap-14">
+          {/* coluna dos canais: título, links e o globo com São Paulo marcado */}
+          <Reveal delay={0.25} x={-24} y={0} className="lg:sticky lg:top-24">
+            <h3 className="font-display text-[clamp(1.4rem,1.15rem+0.8vw,1.9rem)] leading-tight font-semibold tracking-[-0.03em]">{c.channelsTitle}</h3>
+            <p className="mt-3 max-w-sm leading-relaxed text-ink/80 dark:text-white/75">{c.channelsText}</p>
+            <ul className="mt-6 flex flex-col gap-3">
+              {channels.map(({ href, label, host, Icon }) => (
+                <li key={label}>
+                  <a href={href} target="_blank" rel="noopener noreferrer" className="group inline-flex items-center gap-3">
+                    <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-cream text-ink/70 ring-1 ring-ink/12 transition-[background-color,color,transform] duration-300 group-hover:-rotate-6 group-hover:bg-sun group-hover:text-ink dark:bg-night-2 dark:text-white/70 dark:ring-white/12">
+                      <Icon size={20} stroke={1.75} aria-hidden="true" />
+                    </span>
+                    <span className="min-w-0">
+                      <span className="block font-label text-[0.7rem] font-extrabold tracking-[0.08em] text-ink uppercase italic dark:text-white">{label}</span>
+                      <span className="block truncate text-sm text-ink/70 transition-colors duration-300 group-hover:text-ember-ink dark:text-white/65">{host}</span>
+                    </span>
+                  </a>
+                </li>
+              ))}
+            </ul>
+
+            <div className="relative mx-auto mt-8 h-64 max-w-sm overflow-hidden sm:h-72 lg:mx-0">
+              <NearView className="absolute inset-x-0 top-0" fallback={<div className="aspect-square w-full" />}>
+                <WireGlobe />
+              </NearView>
+              {/* o globo some na base, como na referência, no papel do site */}
+              <div aria-hidden="true" className="pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-paper to-transparent dark:from-night" />
+              <p className="absolute bottom-2 left-1/2 inline-flex -translate-x-1/2 items-center gap-2 rounded-full bg-paper/90 px-3 py-1.5 font-label text-[0.66rem] font-extrabold tracking-[0.06em] whitespace-nowrap text-ink uppercase italic ring-1 ring-ink/12 backdrop-blur-sm dark:bg-night/90 dark:text-white dark:ring-white/12">
+                <IconMapPin size={14} stroke={2} aria-hidden="true" className="text-ember-ink" />
+                {c.location}
+              </p>
+            </div>
+          </Reveal>
+
+          <Reveal delay={0.35} x={24} y={0} amount={0.1}>
           <form
             onSubmit={onSubmit}
-            className="relative mt-10 grid gap-5 rounded-[1.75rem] bg-paper p-5 shadow-[0_30px_60px_-30px_rgba(43,30,32,0.35)] ring-1 ring-ink/10 sm:grid-cols-2 sm:p-8 dark:bg-night dark:ring-white/12"
+            className="relative grid gap-5 rounded-[1.75rem] bg-paper p-5 shadow-[0_30px_60px_-30px_rgba(43,30,32,0.35)] ring-1 ring-ink/10 sm:grid-cols-2 sm:p-8 dark:bg-night dark:ring-white/12"
           >
             {/* faixa cor de sol no topo do cartão, o mesmo toque das fitas do site */}
             <span aria-hidden="true" className="pointer-events-none absolute inset-x-8 top-0 h-1 rounded-b-full bg-gradient-to-r from-sun via-sun to-ember" />
 
+            <div className="sm:col-span-2">
+              <h3 className="font-display text-xl font-semibold tracking-[-0.03em]">{c.formTitle}</h3>
+              <p className="mt-1.5 text-sm leading-relaxed text-ink/75 dark:text-white/70">{c.formText}</p>
+              <DottedRule />
+            </div>
+
             {/* motivo do contato: botões de rádio com cara de etiqueta */}
             <fieldset className="sm:col-span-2" disabled={sending}>
-              <legend className={labelClass}>{c.fields.reason}</legend>
+              <legend className={labelClass}>
+                {c.fields.reason}
+                <span className={optionalClass}>({c.optional})</span>
+              </legend>
               <div className="mt-3 flex flex-wrap gap-2">
-                {contactReasons.map((reason, index) => {
-                  const Icon = reasonIcons[reason];
+                {contactReasons.map((item) => {
+                  const Icon = reasonIcons[item];
                   return (
-                    <label key={reason} className="group relative cursor-pointer">
-                      <input type="radio" name="reason" value={reason} required={index === 0} className="peer sr-only" />
+                    <label key={item} className="group relative cursor-pointer">
+                      <input type="radio" name="reason" value={item} checked={reason === item} onChange={() => setReason(item)} className="peer sr-only" />
                       <span className="inline-flex items-center gap-2 rounded-full bg-cream px-4 py-2.5 font-label text-[0.72rem] font-extrabold tracking-[0.06em] text-ink/80 uppercase italic ring-1 ring-ink/12 transition-[background-color,color,box-shadow,transform] duration-300 group-hover:ring-ink/35 peer-checked:bg-ink peer-checked:text-sun peer-checked:ring-ink peer-focus-visible:ring-2 peer-focus-visible:ring-sun active:scale-95 dark:bg-night-2 dark:text-white/80 dark:ring-white/12 dark:peer-checked:bg-sun dark:peer-checked:text-ink">
                         <Icon size={16} stroke={2} aria-hidden="true" />
-                        {c.reasons[reason]}
+                        {c.reasons[item]}
                       </span>
                     </label>
                   );
                 })}
               </div>
+              <SlideIn open={reason === "other"}>
+                <div className={boxClass}>
+                  <IconPencil size={20} stroke={1.75} aria-hidden="true" className={iconClass} />
+                  <input
+                    name="reasonOther"
+                    type="text"
+                    maxLength={60}
+                    aria-label={`${c.fields.reason}: ${c.reasons.other}`}
+                    placeholder={c.placeholders.reasonOther}
+                    disabled={sending || reason !== "other"}
+                    className={inputClass}
+                  />
+                </div>
+              </SlideIn>
             </fieldset>
 
             <Field id="nome" label={c.fields.name} Icon={IconUser}>
-              <input id="nome" name="name" type="text" required minLength={2} maxLength={80} autoComplete="name" disabled={sending} className={inputClass} />
+              <input id="nome" name="name" type="text" required minLength={2} maxLength={80} autoComplete="name" placeholder={c.placeholders.name} disabled={sending} className={inputClass} />
             </Field>
             <Field id="email" label={c.fields.email} Icon={IconAt}>
-              <input id="email" name="email" type="email" required maxLength={160} autoComplete="email" disabled={sending} className={inputClass} />
+              <input id="email" name="email" type="email" required maxLength={160} autoComplete="email" placeholder={c.placeholders.email} disabled={sending} className={inputClass} />
             </Field>
 
             <Field id="telefone" label={c.fields.phone} Icon={IconPhone} optional={c.optional}>
@@ -231,25 +354,48 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
                 autoComplete="tel"
                 inputMode="tel"
                 pattern="[+0-9 ().\-]{8,30}"
-                placeholder="+55 11 91234-5678"
+                placeholder={c.placeholders.phone}
+                value={phone}
+                onChange={(event) => setPhone(maskPhone(event.currentTarget.value))}
                 disabled={sending}
                 className={inputClass}
               />
             </Field>
             <Field id="empresa" label={c.fields.company} Icon={IconBuilding} optional={c.optional}>
-              <input id="empresa" name="company" type="text" maxLength={120} autoComplete="organization" disabled={sending} className={inputClass} />
+              <input id="empresa" name="company" type="text" maxLength={120} autoComplete="organization" placeholder={c.placeholders.company} disabled={sending} className={inputClass} />
             </Field>
 
-            <Field id="cargo" label={c.fields.role} Icon={IconId}>
+            <Field
+              id="cargo"
+              label={c.fields.role}
+              Icon={IconId}
+              optional={c.optional}
+              after={
+                <SlideIn open={role === "other"}>
+                  <div className={boxClass}>
+                    <IconPencil size={20} stroke={1.75} aria-hidden="true" className={iconClass} />
+                    <input
+                      name="roleOther"
+                      type="text"
+                      maxLength={60}
+                      aria-label={`${c.fields.role}: ${c.roles.other}`}
+                      placeholder={c.placeholders.roleOther}
+                      disabled={sending || role !== "other"}
+                      className={inputClass}
+                    />
+                  </div>
+                </SlideIn>
+              }
+            >
               <select
                 id="cargo"
                 name="role"
-                required
-                defaultValue=""
+                value={role}
+                onChange={(event) => setRole(event.currentTarget.value)}
                 disabled={sending}
-                className={`${inputClass} cursor-pointer appearance-none pr-10 invalid:text-ink/40 dark:invalid:text-white/40`}
+                className={`${inputClass} cursor-pointer appearance-none pr-10 ${role ? "" : "text-ink/40 dark:text-white/40"}`}
               >
-                <option value="" disabled>
+                <option value="" className="text-ink">
                   {c.selectRole}
                 </option>
                 {contactRoles.map((role) => (
@@ -261,7 +407,7 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
               <IconChevronDown size={18} stroke={2} aria-hidden="true" className="pointer-events-none absolute top-[1.05rem] right-4 text-ink/45 dark:text-white/45" />
             </Field>
             <Field id="assunto" label={c.fields.subject} Icon={IconTag}>
-              <input id="assunto" name="subject" type="text" required minLength={2} maxLength={120} autoComplete="off" disabled={sending} className={inputClass} />
+              <input id="assunto" name="subject" type="text" required minLength={2} maxLength={120} autoComplete="off" placeholder={c.placeholders.subject} disabled={sending} className={inputClass} />
             </Field>
 
             <Field
@@ -285,6 +431,7 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
                 minLength={10}
                 rows={5}
                 maxLength={MESSAGE_MAX}
+                placeholder={c.placeholders.message}
                 disabled={sending}
                 onChange={(event) => setLength(event.currentTarget.value.length)}
                 className={`${inputClass} min-h-36 resize-y`}
@@ -326,7 +473,8 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
               </p>
             </div>
           </form>
-        </Reveal>
+          </Reveal>
+        </div>
       </div>
     </section>
   );
