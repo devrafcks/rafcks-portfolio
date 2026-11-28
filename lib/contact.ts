@@ -296,7 +296,7 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
                     <td style="padding:18px 20px 0;">
                       <table role="presentation" class="email-message" width="100%" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td class="email-message" bgcolor="${C.paper}" style="background:${C.paper};border-left:4px solid ${C.sun};border-radius:14px;padding:18px 20px;">
+                          <td class="email-message" bgcolor="${C.paper}" style="background:${C.paper};border:1px solid ${C.line};border-radius:14px;padding:18px 20px;">
                             <p class="email-label" style="margin:0 0 6px;font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:${C.ember};">${escapeHtml(subject)}</p>
                             <p class="email-ink" style="margin:0;font-family:${FONT_TEXT};font-size:16px;line-height:1.6;color:${C.ink};word-break:break-word;">${messageHtml(input.message)}</p>
                           </td>
