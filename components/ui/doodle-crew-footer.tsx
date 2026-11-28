@@ -582,7 +582,16 @@ export default function DoodleCrewFooter({
   const rootRef = React.useRef(null as HTMLElement | null)
   const svgRef = React.useRef(null as SVGSVGElement | null)
   const worldRef = React.useRef(null as HTMLDivElement | null)
-  const crewLayerRefs = React.useRef([] as (SVGGElement | null)[])
+  /**
+   * Grupos que recebem o filtro de "tremido". Antes o filtro ficava na camada inteira (largura do
+   * letreiro todo); como o fantasma, o menino e o gato se mexem o tempo todo, o navegador refazia o
+   * ruído nessa área enorme a cada quadro. Por personagem, cada repintura cobre só a caixa dele.
+   * Os grupos não têm transform, então o ruído cai nas mesmas coordenadas de antes: o traço fica igual.
+   */
+  const boilRefs = React.useRef(new Set<SVGGElement>())
+  const boilRef = React.useCallback((el: SVGGElement | null) => {
+    if (el) boilRefs.current.add(el)
+  }, [])
   const eyeRefs = React.useRef([] as { blink: SVGGElement | null; pupil: SVGGElement | null }[][])
   const doodleRefs = React.useRef([] as (HTMLDivElement | null)[])
 
@@ -914,7 +923,8 @@ export default function DoodleCrewFooter({
         boilAt = now
         boil = (boil + 1) % 3
         const f = "url(#" + uid + "-boil" + boil + ")"
-        for (const el of crewLayerRefs.current) if (el) el.setAttribute("filter", f)
+        for (const el of boilRefs.current) if (el.isConnected) el.setAttribute("filter", f)
+          else boilRefs.current.delete(el)
       }
     }
     const kick = () => {
@@ -994,7 +1004,8 @@ export default function DoodleCrewFooter({
   const pct = (v: number, base: number, span: number) => (((v - base) / span) * 100).toFixed(3) + "%"
 
   const renderCrew = (p: (typeof placed)[number], part: "body" | "front") => (
-    <g key={p.i + part} transform={"translate(" + p.x.toFixed(2) + " " + p.y.toFixed(2) + ") scale(" + (p.scale * p.flip).toFixed(4) + " " + p.scale.toFixed(4) + ")"}>
+    <g key={p.i + part} ref={boilRef}>
+    <g transform={"translate(" + p.x.toFixed(2) + " " + p.y.toFixed(2) + ") scale(" + (p.scale * p.flip).toFixed(4) + " " + p.scale.toFixed(4) + ")"}>
       <g className={"dcf-arrive dcf-arrive-" + p.seat} style={{ "--d": tl.member(p.i) + "ms" } as React.CSSProperties}>
         <g className={"dcf-hopper" + (hopping === p.i ? " is-hop" : "")}>
           <g className={"dcf-art" + (p.art.idle ? " " + p.art.idle : "")} style={{ "--i": p.i } as React.CSSProperties}>
@@ -1026,6 +1037,7 @@ export default function DoodleCrewFooter({
           </g>
         </g>
       </g>
+    </g>
     </g>
   )
 
@@ -1096,8 +1108,8 @@ export default function DoodleCrewFooter({
               </filter>
             </defs>
 
-            <g ref={(el) => void (crewLayerRefs.current[0] = el)}>
-              <g className="dcf-ground">
+            <g>
+              <g className="dcf-ground" ref={boilRef}>
                 <path className="dcf-draw" pathLength={1} d={ground.d} style={{ "--d": tl.ground + "ms" } as React.CSSProperties} />
                 <path className="dcf-tufts dcf-fade" d={ground.tufts} style={{ "--d": tl.ground + 500 + "ms" } as React.CSSProperties} />
                 {ground.pebbles.map((pb, k) => (
@@ -1137,7 +1149,7 @@ export default function DoodleCrewFooter({
             role="group"
             aria-label={wordmark + " — " + crewLabel}
           >
-            <g ref={(el) => void (crewLayerRefs.current[1] = el)}>
+            <g>
               {placed.filter((p) => p.seat === "behind").map((p) => renderCrew(p, "front"))}
               {placed.filter((p) => p.seat !== "behind").map((p) => renderCrew(p, "body"))}
             </g>
@@ -1319,10 +1331,10 @@ const CSS =
   ".dcf-hit:focus-visible{stroke:var(--dcf-ink);stroke-width:2.5;stroke-dasharray:6 6}" +
   ".dcf-glyph{transform-box:fill-box;transform-origin:50% 100%}" +
   ".dcf[data-interactive='1'] .dcf-glyph:hover{animation:dcf-jiggle .6s cubic-bezier(.3,1.5,.5,1)}" +
-  ".dcf-art.dcf-bob{animation:dcf-bob 3.2s ease-in-out infinite}" +
-  ".dcf-art.dcf-sway{transform-box:fill-box;transform-origin:50% 100%;animation:dcf-swing 4s ease-in-out infinite}" +
+  ".dcf-art.dcf-bob{animation:dcf-bob 3.2s steps(19) infinite}" +
+  ".dcf-art.dcf-sway{transform-box:fill-box;transform-origin:50% 100%;animation:dcf-swing 4s steps(24) infinite}" +
   ".dcf-art.dcf-peck{transform-box:fill-box;transform-origin:50% 100%;animation:dcf-peck 5.5s ease-in-out infinite}" +
-  ".dcf-tail{transform-box:fill-box;transform-origin:0% 100%;animation:dcf-tail 2.8s ease-in-out infinite}" +
+  ".dcf-tail{transform-box:fill-box;transform-origin:0% 100%;animation:dcf-tail 2.8s steps(17) infinite}" +
   ".dcf-hopper{transform-box:fill-box;transform-origin:50% 100%}" +
   ".dcf-hopper.is-hop{animation:dcf-hop .62s cubic-bezier(.3,.7,.4,1)}" +
   ".dcf-arrive{transform-box:fill-box;transform-origin:50% 100%}" +

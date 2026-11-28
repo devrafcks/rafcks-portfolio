@@ -234,6 +234,10 @@ export function createHatScene(host: HTMLElement, { reduceMotion }: { reduceMoti
   shadow.position.y = -0.85;
   scene.add(shadow);
 
+  /** Última pose desenhada e o aviso de "redesenhe mesmo assim" (o canvas foi limpo por mudar de tamanho). */
+  const lastPose = new Array<number>(8).fill(Number.NaN);
+  let dirty = true;
+
   // tamanho
   const resize = () => {
     // clientWidth ignora o scale do transform da camada que viaja
@@ -243,6 +247,8 @@ export function createHatScene(host: HTMLElement, { reduceMotion }: { reduceMoti
     renderer.setSize(width, height, false);
     camera.aspect = width / height;
     camera.updateProjectionMatrix();
+    // mudar o tamanho limpa o canvas: o próximo quadro precisa desenhar
+    dirty = true;
   };
   resize();
   const ro = new ResizeObserver(resize);
@@ -327,7 +333,17 @@ export function createHatScene(host: HTMLElement, { reduceMotion }: { reduceMoti
 
     // voando, desenha a 30 quadros por segundo: o movimento da camada continua a 60 pelo transform
     skip = fly > 0.5 && land < 0.5 ? !skip : false;
-    if (!skip) draw();
+    // parado (pousado no "B" e sem o cursor mexendo), a imagem não muda: não redesenha a cena à toa
+    const pose = [hat.rotation.x, hat.rotation.y, hat.rotation.z, hat.position.x, hat.position.y, camera.position.x, camera.position.y, camera.position.z];
+    let moved = false;
+    for (let i = 0; i < pose.length; i++) {
+      if (Math.abs(pose[i] - lastPose[i]) > 1e-4) moved = true;
+      lastPose[i] = pose[i];
+    }
+    if (!skip && (moved || dirty)) {
+      draw();
+      dirty = false;
+    }
     frame = requestAnimationFrame(tick);
   };
 
