@@ -806,6 +806,8 @@ export default function DoodleCrewFooter({
     let last = performance.now()
     let boilAt = 0
     let boil = 0
+    // último transform escrito em cada pupila/pálpebra
+    const written = new WeakMap<Element, string>()
     const rand = () => {
       s.seed = (s.seed * 16807) % 2147483647
       return s.seed / 2147483647
@@ -876,8 +878,22 @@ export default function DoodleCrewFooter({
           const nx = prev.x + (o.x * p.flip - prev.x) * ease
           const ny = prev.y + (o.y - prev.y) * ease
           ;(g as unknown as { [k: string]: { x: number; y: number } })[key] = { x: nx, y: ny }
-          if (ref.pupil) ref.pupil.setAttribute("transform", "translate(" + nx.toFixed(2) + " " + ny.toFixed(2) + ")")
-          if (ref.blink) ref.blink.setAttribute("transform", "translate(0 " + (eye.y * (1 - lid)).toFixed(2) + ") scale(1 " + lid.toFixed(3) + ")")
+          // só escreve quando muda: com o olhar parado, nada é redesenhado
+          if (ref.pupil) {
+            const v = "translate(" + nx.toFixed(1) + " " + ny.toFixed(1) + ")"
+            if (written.get(ref.pupil) !== v) {
+              written.set(ref.pupil, v)
+              ref.pupil.setAttribute("transform", v)
+            }
+          }
+          if (ref.blink) {
+            const v = lid >= 1 ? "" : "translate(0 " + (eye.y * (1 - lid)).toFixed(2) + ") scale(1 " + lid.toFixed(3) + ")"
+            if (written.get(ref.blink) !== v) {
+              written.set(ref.blink, v)
+              if (v) ref.blink.setAttribute("transform", v)
+              else ref.blink.removeAttribute("transform")
+            }
+          }
         }
       }
 
@@ -974,6 +990,7 @@ export default function DoodleCrewFooter({
     minHeight: height,
   } as React.CSSProperties
 
+  const viewBox = view.x.toFixed(1) + " " + view.y.toFixed(1) + " " + view.w.toFixed(1) + " " + view.h.toFixed(1)
   const pct = (v: number, base: number, span: number) => (((v - base) / span) * 100).toFixed(3) + "%"
 
   const renderCrew = (p: (typeof placed)[number], part: "body" | "front") => (
@@ -1052,13 +1069,11 @@ export default function DoodleCrewFooter({
       <div className="dcf-world" ref={worldRef}>
         <div className="dcf-stage">
           <h2 className="dcf-sr">{wordmark}</h2>
-          <svg
-            ref={svgRef}
-            className="dcf-svg"
-            viewBox={view.x.toFixed(1) + " " + view.y.toFixed(1) + " " + view.w.toFixed(1) + " " + view.h.toFixed(1)}
-            role="group"
-            aria-label={wordmark + " — " + crewLabel}
-          >
+          {/* Três SVGs empilhados com o mesmo viewBox: (A) chão e o corpo de quem fica atrás,
+              (B) o letreiro com o filtro de tinta e (C) quem fica na frente e as áreas clicáveis.
+              O filtro do letreiro é caro; separado, ele é desenhado uma vez e fica em cache,
+              em vez de ser refeito a cada quadro em que um olho ou um rabo se mexe. */}
+          <svg className="dcf-svg" viewBox={viewBox} aria-hidden="true">
             <defs>
               <pattern id={uid + "-hatch"} width="4.6" height="4.6" patternUnits="userSpaceOnUse" patternTransform="rotate(38)">
                 <line x1="0" y1="0" x2="0" y2="4.6" style={{ stroke: "var(--dcf-ink)" }} strokeWidth="1.25" />
@@ -1091,7 +1106,9 @@ export default function DoodleCrewFooter({
               </g>
               {placed.filter((p) => p.seat === "behind").map((p) => renderCrew(p, "body"))}
             </g>
+          </svg>
 
+          <svg className="dcf-svg dcf-svg-letters" viewBox={viewBox} aria-hidden="true">
             <g filter={"url(#" + uid + "-ink)"}>
             {chars.map((c, i) =>
               c === " " ? null : (
@@ -1111,7 +1128,15 @@ export default function DoodleCrewFooter({
               ),
             )}
             </g>
+          </svg>
 
+          <svg
+            ref={svgRef}
+            className="dcf-svg dcf-svg-front"
+            viewBox={viewBox}
+            role="group"
+            aria-label={wordmark + " — " + crewLabel}
+          >
             <g ref={(el) => void (crewLayerRefs.current[1] = el)}>
               {placed.filter((p) => p.seat === "behind").map((p) => renderCrew(p, "front"))}
               {placed.filter((p) => p.seat !== "behind").map((p) => renderCrew(p, "body"))}
@@ -1273,6 +1298,13 @@ const CSS =
   ".dcf-world{position:relative;flex:1;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(22px,4vw,48px) var(--dcf-pad) 0;max-width:1360px;width:100%;margin:0 auto}" +
   ".dcf-stage{position:relative;z-index:1}" +
   ".dcf-svg{display:block;width:100%;height:auto;user-select:none;-webkit-user-select:none}" +
+  // B e C ficam exatamente sobre A (mesmo viewBox, mesma caixa). O letreiro ganha camada própria
+  // para o navegador guardar o resultado do filtro; C deixa o mouse passar até as letras (o pulinho
+  // no hover), menos nas áreas clicáveis dos personagens.
+  ".dcf-svg-letters,.dcf-svg-front{position:absolute;inset:0;width:100%;height:100%}" +
+  ".dcf-svg-letters{will-change:transform;contain:paint}" +
+  ".dcf-svg-front{pointer-events:none}" +
+  ".dcf-svg-front .dcf-hit{pointer-events:auto}" +
   ".dcf-svg text{fill:var(--dcf-ink)}" +
   ".dcf-art{fill:var(--dcf-bg);stroke:var(--dcf-ink);stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}" +
   ".dcf-art .n{fill:none}.dcf-art .k{fill:var(--dcf-ink)}.dcf-art .a{fill:var(--dcf-accent)}.dcf-art .o{fill:#ffbc00}.dcf-art .r{fill:#ff7f1a}" +
