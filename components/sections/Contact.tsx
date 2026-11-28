@@ -353,7 +353,6 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
                 maxLength={30}
                 autoComplete="tel"
                 inputMode="tel"
-                pattern="[+0-9 ().\-]{8,30}"
                 placeholder={c.placeholders.phone}
                 value={phone}
                 onChange={(event) => setPhone(maskPhone(event.currentTarget.value))}

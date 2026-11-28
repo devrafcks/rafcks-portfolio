@@ -54,7 +54,8 @@ export function WireGlobe({ className = "" }: { className?: string }) {
     };
 
     function draw(now: number) {
-      if (!size) return;
+      // tamanho ainda não medido (ou minúsculo): nada a desenhar
+      if (size < 24) return;
       // a cor da tinta segue o tema (claro/escuro); relida de vez em quando, não a cada quadro
       if (now - inkAt > 500) {
         ink = getComputedStyle(canvas!).color || ink;
