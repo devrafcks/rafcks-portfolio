@@ -129,7 +129,11 @@ export const ko: Dict = {
   contact: {
     title: "함께 무언가 만들어 볼까요?",
     text: "시작하고 싶은 프로덕트, 처음부터 끝까지 맡아 줄 사람이 필요한 시스템, 혹은 제게 맞는 자리가 있나요? 여기로 메시지를 보내 주세요. LinkedIn으로 연락하셔도 됩니다.",
-    fields: { name: "이름", email: "이메일", subject: "제목", message: "메시지", company: "회사" },
+    fields: { name: "이름", email: "이메일", subject: "제목", message: "메시지", company: "회사", phone: "WhatsApp 또는 전화번호", role: "직책", reason: "연락 목적" },
+    optional: "선택",
+    selectRole: "선택하세요",
+    roles: { founder: "창업자 또는 CEO", recruiter: "채용 담당자 또는 HR", product: "프로덕트 또는 관리", developer: "개발자", designer: "디자이너", other: "기타" },
+    reasons: { project: "프로젝트", job: "채용 제안", freelance: "프리랜스", partnership: "파트너십", other: "기타" },
     send: "메시지 보내기",
     sending: "보내는 중...",
     success: "메시지를 보냈습니다. 곧 답장 드릴게요.",
@@ -149,6 +153,10 @@ export const ko: Dict = {
     tooMany: "짧은 시간에 메시지가 너무 많습니다. 잠시 기다렸다가 다시 시도해 주세요.",
     unreadable: "메시지를 읽을 수 없었습니다.",
     sendFailed: "지금은 이메일을 보낼 수 없었습니다.",
+    phoneMax: "전화번호 형식이 올바르지 않은 것 같습니다.",
+    companyMax: "회사 이름은 최대 120자까지 입력할 수 있습니다.",
+    role: "직책을 선택해 주세요.",
+    reason: "연락 목적을 선택해 주세요.",
   },
   footer: {
     blurb: "풀스택 개발자 · SaaS와 디지털 프로덕트",

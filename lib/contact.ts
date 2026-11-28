@@ -1,46 +1,55 @@
 import { z } from "zod";
+import { isLocale } from "@/lib/i18n/config";
+import { pt } from "@/lib/i18n/dictionaries/pt";
 
 const WINDOW_MS = 15 * 60 * 1000;
 const MAX_HITS = 5;
 
 const hits = new Map<string, number[]>();
 
-export type ContactMessages = { name: string; nameMax: string; email: string; emailMax: string; subject: string; subjectMax: string; message: string; messageMax: string };
+import { contactReasons, contactRoles, type ContactReason } from "@/lib/contact-options";
 
-export const contactSchemaFor = (m: ContactMessages) => z.object({
-  name: z
-    .string()
-    .trim()
-    .min(2, m.name)
-    .max(80, m.nameMax),
-  email: z
-    .string()
-    .trim()
-    .max(160, m.emailMax)
-    .email(m.email),
-  subject: z
-    .string()
-    .trim()
-    .min(2, m.subject)
-    .max(120, m.subjectMax),
-  message: z
-    .string()
-    .trim()
-    .min(10, m.message)
-    .max(4000, m.messageMax),
-  company: z.string().trim().max(200).optional().default(""),
-});
+export { contactReasons, contactRoles };
 
-export const contactSchema = contactSchemaFor({
-  name: "Diz como você se chama.",
-  nameMax: "O nome pode ter no máximo 80 caracteres.",
-  email: "Esse e-mail não parece válido.",
-  emailMax: "O e-mail pode ter no máximo 160 caracteres.",
-  subject: "Escreve um assunto.",
-  subjectMax: "O assunto pode ter no máximo 120 caracteres.",
-  message: "Conta um pouco mais na mensagem.",
-  messageMax: "A mensagem pode ter no máximo 4.000 caracteres.",
-});
+export type ContactMessages = {
+  name: string;
+  nameMax: string;
+  email: string;
+  emailMax: string;
+  subject: string;
+  subjectMax: string;
+  message: string;
+  messageMax: string;
+  phoneMax: string;
+  companyMax: string;
+  role: string;
+  reason: string;
+};
+
+/** Telefone opcional: só dígitos, espaço, +, -, ponto e parênteses, com 8 a 15 dígitos. */
+const phoneOk = (value: string) => {
+  if (!value) return true;
+  if (!/^[+\d\s().-]+$/.test(value)) return false;
+  const digits = value.replace(/\D/g, "").length;
+  return digits >= 8 && digits <= 15;
+};
+
+export const contactSchemaFor = (m: ContactMessages) =>
+  z.object({
+    name: z.string().trim().min(2, m.name).max(80, m.nameMax),
+    email: z.string().trim().max(160, m.emailMax).email(m.email),
+    phone: z.string().trim().max(30, m.phoneMax).optional().default("").refine(phoneOk, m.phoneMax),
+    company: z.string().trim().max(120, m.companyMax).optional().default(""),
+    role: z.enum(contactRoles, { message: m.role }),
+    reason: z.enum(contactReasons, { message: m.reason }),
+    subject: z.string().trim().min(2, m.subject).max(120, m.subjectMax),
+    message: z.string().trim().min(10, m.message).max(4000, m.messageMax),
+    lang: z.string().optional().default("pt"),
+    /** Campo escondido: só robô preenche. */
+    website: z.string().trim().max(200).optional().default(""),
+  });
+
+export const contactSchema = contactSchemaFor(pt.api);
 
 export type ContactInput = z.infer<typeof contactSchema>;
 
@@ -78,6 +87,21 @@ export function singleLine(value: string) {
 
 const SITE = "https://rafaelblanco.vercel.app";
 
+/** Cores da marca: tinta, papel, creme, sol, brasa. */
+const C = { ink: "#2b1e20", paper: "#fffbf2", cream: "#fff6e0", sun: "#ffbc00", ember: "#b45309", muted: "#5c4a4d", line: "#f0e3c4" };
+const FONT_LABEL = "'Montserrat',Arial,Helvetica,sans-serif";
+const FONT_TEXT = "'Inter',Arial,Helvetica,sans-serif";
+const FONT_DISPLAY = "'Unbounded','Arial Black',Arial,sans-serif";
+
+/** Etiqueta curta e colorida para o motivo do contato, para bater o olho na caixa de entrada. */
+const reasonColor: Record<ContactReason, string> = {
+  project: "#ffbc00",
+  job: "#ff7f1a",
+  freelance: "#ffd23f",
+  partnership: "#f6c78b",
+  other: "#f0e3c4",
+};
+
 function formatWhen(date: Date) {
   return new Intl.DateTimeFormat("pt-BR", {
     timeZone: "America/Sao_Paulo",
@@ -103,44 +127,90 @@ function replyHref(email: string, subject: string) {
   return `mailto:${safeMailto(email)}?subject=${encodeURIComponent(replySubject)}`;
 }
 
+/** Link do WhatsApp a partir do telefone. Número brasileiro sem DDI (10 ou 11 dígitos) ganha o 55. */
+function whatsappHref(phone: string, name: string) {
+  let digits = phone.replace(/\D/g, "");
+  if (!digits) return "";
+  if (!phone.trim().startsWith("+") && (digits.length === 10 || digits.length === 11)) digits = `55${digits}`;
+  const hello = `Oi, ${name.split(" ")[0]}! Aqui é o Rafael, vi sua mensagem pelo portfólio.`;
+  return `https://wa.me/${digits}?text=${encodeURIComponent(hello)}`;
+}
+
+function detailRow(label: string, valueHtml: string, first = false) {
+  return `<tr>
+                          <td class="email-label" style="padding:${first ? 18 : 12}px 22px 0;font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:${C.ember};">${label}</td>
+                        </tr>
+                        <tr>
+                          <td class="email-ink" style="padding:4px 22px 0;font-family:${FONT_TEXT};font-size:16px;line-height:1.45;color:${C.ink};word-break:break-word;">${valueHtml}</td>
+                        </tr>`;
+}
+
+function button(href: string, label: string, primary: boolean) {
+  const bg = primary ? C.sun : C.ink;
+  const fg = primary ? C.ink : C.paper;
+  return `<td class="${primary ? "email-btn" : "email-btn-dark"}" bgcolor="${bg}" style="background:${bg};border-radius:999px;">
+                            <a href="${escapeHtml(href)}" style="display:inline-block;padding:13px 24px;font-family:${FONT_LABEL};font-size:12px;font-weight:800;font-style:italic;letter-spacing:0.06em;text-transform:uppercase;color:${fg};text-decoration:none;">${label}</a>
+                          </td>`;
+}
+
 export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
+  const labels = pt.contact;
   const name = singleLine(input.name);
   const email = singleLine(input.email);
   const subject = singleLine(input.subject);
+  const phone = singleLine(input.phone);
+  const company = singleLine(input.company);
+  const role = labels.roles[input.role];
+  const reason = labels.reasons[input.reason];
+  const lang = isLocale(input.lang) ? pt.nav.languageNames[input.lang] : input.lang;
   const when = formatWhen(sentAt);
   const href = replyHref(email, subject);
-  const addressHref = `mailto:${safeMailto(email)}`;
-  const safeName = escapeHtml(name);
-  const safeEmail = escapeHtml(email);
-  const safeSubject = escapeHtml(subject);
-  const safeHref = escapeHtml(href);
-  const safeAddressHref = escapeHtml(addressHref);
-  const safeMessage = messageHtml(input.message);
-  const subjectRow = subject
-    ? `<tr>
-                <td class="email-label" style="padding:14px 22px 0;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:#b45309;">Assunto</td>
-              </tr>
-              <tr>
-                <td class="email-ink" style="padding:4px 22px 0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.45;color:#2b1e20;">${safeSubject}</td>
-              </tr>`
-    : "";
+  const wa = phone ? whatsappHref(phone, name) : "";
+  const who = [role, company].filter(Boolean).join(" · ");
+
+  const rows = [
+    detailRow("E-mail", `<a class="email-ink" href="${escapeHtml(`mailto:${safeMailto(email)}`)}" style="color:${C.ember};text-decoration:underline;">${escapeHtml(email)}</a>`, true),
+    phone
+      ? detailRow(
+          escapeHtml(labels.fields.phone),
+          wa
+            ? `<a class="email-ink" href="${escapeHtml(wa)}" style="color:${C.ember};text-decoration:underline;">${escapeHtml(phone)}</a>`
+            : escapeHtml(phone),
+        )
+      : "",
+    company ? detailRow("Empresa", escapeHtml(company)) : "",
+    detailRow("Cargo", escapeHtml(role)),
+    detailRow("Idioma do site", escapeHtml(lang)),
+  ].join("\n                        ");
 
   const text = [
-    "Nova mensagem pelo portfólio",
-    "Rafael Blanco",
+    `Nova mensagem pelo portfólio · ${reason}`,
     "",
     `Recebida em ${when} (horário de São Paulo).`,
     "",
-    `Nome: ${input.name}`,
-    `E-mail: ${input.email}`,
-    ...(subject ? [`Assunto: ${input.subject}`] : []),
+    `Nome: ${name}`,
+    `E-mail: ${email}`,
+    ...(phone ? [`${labels.fields.phone}: ${phone}`] : []),
+    ...(company ? [`Empresa: ${company}`] : []),
+    `Cargo: ${role}`,
+    `Motivo: ${reason}`,
+    `Assunto: ${subject}`,
+    `Idioma do site: ${lang}`,
     "",
     "Mensagem:",
     input.message,
     "",
     `Responder: ${href}`,
+    ...(wa ? [`WhatsApp: ${wa}`] : []),
     `Site: ${SITE}`,
   ].join("\n");
+
+  const initials = name
+    .split(" ")
+    .filter(Boolean)
+    .slice(0, 2)
+    .map((part) => part[0]?.toUpperCase() ?? "")
+    .join("");
 
   const html = `<!doctype html>
 <html lang="pt-BR" xmlns="http://www.w3.org/1999/xhtml">
@@ -157,48 +227,75 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
         .email-card { background-color: #2b1e20 !important; }
         .email-ink, .email-ink a { color: #fffbf2 !important; }
         .email-muted { color: #fff6e0 !important; }
-        .email-panel { background-color: #1e1416 !important; }
-        .email-message { background-color: #1e1416 !important; color: #fffbf2 !important; }
+        .email-panel, .email-message { background-color: #1e1416 !important; color: #fffbf2 !important; }
         .email-btn { background-color: #ffbc00 !important; }
         .email-btn a { color: #2b1e20 !important; }
+        .email-btn-dark { background-color: #fffbf2 !important; }
+        .email-btn-dark a { color: #2b1e20 !important; }
+      }
+      @media (max-width: 480px) {
+        .email-pad { padding-left: 20px !important; padding-right: 20px !important; }
+        .email-stack { display: block !important; width: 100% !important; padding: 0 0 10px !important; }
       }
     </style>
   </head>
-  <body class="email-bg" style="margin:0;padding:0;background:#fffbf2;color:#2b1e20;">
-    <table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fffbf2" style="background:#fffbf2;">
+  <body class="email-bg" style="margin:0;padding:0;background:${C.paper};color:${C.ink};">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">${escapeHtml(`${reason} · ${name}${company ? ` (${company})` : ""}: ${subject}`)}</div>
+    <table role="presentation" class="email-bg" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.paper}" style="background:${C.paper};">
       <tr>
         <td align="center" style="padding:28px 12px;">
           <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="max-width:600px;width:100%;">
             <tr>
-              <td class="email-card" bgcolor="#fff6e0" style="background:#fff6e0;border-radius:20px;overflow:hidden;">
+              <td class="email-card" bgcolor="${C.cream}" style="background:${C.cream};border-radius:22px;overflow:hidden;">
                 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                   <tr>
-                    <td bgcolor="#ffbc00" height="8" style="background:#ffbc00;font-size:0;line-height:0;">&nbsp;</td>
+                    <td height="8" style="background:${C.sun};background-image:linear-gradient(90deg,${C.sun},#ff7f1a);font-size:0;line-height:0;">&nbsp;</td>
                   </tr>
                   <tr>
-                    <td style="padding:28px 28px 8px;">
-                      <p class="email-label" style="margin:0;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:12px;font-weight:800;font-style:italic;letter-spacing:0.14em;text-transform:uppercase;color:#b45309;">Portfólio</p>
-                      <p class="email-ink" style="margin:8px 0 0;font-family:'Unbounded','Arial Black',Arial,sans-serif;font-size:28px;line-height:1.05;font-weight:700;color:#2b1e20;">Rafael Blanco</p>
-                      <h1 class="email-ink" style="margin:18px 0 0;font-family:'Unbounded','Arial Black',Arial,sans-serif;font-size:22px;line-height:1.2;font-weight:700;color:#2b1e20;">Nova mensagem pelo portfólio</h1>
-                      <p class="email-muted" style="margin:10px 0 0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:13px;line-height:1.45;color:#5c4a4d;">Recebida em ${escapeHtml(when)} (horário de São Paulo).</p>
+                    <td class="email-pad" style="padding:26px 28px 6px;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
+                        <tr>
+                          <td style="font-family:${FONT_LABEL};font-size:12px;font-weight:800;font-style:italic;letter-spacing:0.14em;text-transform:uppercase;color:${C.ember};">Portfólio · Rafael Blanco</td>
+                          <td align="right">
+                            <span style="display:inline-block;padding:6px 12px;border-radius:999px;background:${reasonColor[input.reason]};font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.08em;text-transform:uppercase;color:${C.ink};">${escapeHtml(reason)}</span>
+                          </td>
+                        </tr>
+                      </table>
+                      <h1 class="email-ink" style="margin:18px 0 0;font-family:${FONT_DISPLAY};font-size:24px;line-height:1.2;font-weight:700;color:${C.ink};">Nova mensagem pelo portfólio</h1>
+                      <p class="email-muted" style="margin:8px 0 0;font-family:${FONT_TEXT};font-size:13px;line-height:1.45;color:${C.muted};">Recebida em ${escapeHtml(when)} (horário de São Paulo).</p>
                     </td>
                   </tr>
                   <tr>
-                    <td style="padding:16px 20px 0;">
-                      <table role="presentation" class="email-panel" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#fffbf2" style="background:#fffbf2;border-radius:16px;">
+                    <td class="email-pad" style="padding:18px 28px 0;">
+                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td class="email-label" style="padding:18px 22px 0;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:#b45309;">Nome</td>
+                          <td width="56" valign="middle" style="width:56px;">
+                            <div style="width:48px;height:48px;border-radius:999px;background:${C.ink};border:2px solid ${C.sun};color:${C.sun};font-family:${FONT_DISPLAY};font-size:18px;font-weight:700;line-height:48px;text-align:center;">${escapeHtml(initials || "?")}</div>
+                          </td>
+                          <td valign="middle" style="padding-left:14px;">
+                            <p class="email-ink" style="margin:0;font-family:${FONT_DISPLAY};font-size:20px;line-height:1.2;font-weight:700;color:${C.ink};word-break:break-word;">${escapeHtml(name)}</p>
+                            ${who ? `<p class="email-muted" style="margin:4px 0 0;font-family:${FONT_TEXT};font-size:14px;line-height:1.4;color:${C.muted};">${escapeHtml(who)}</p>` : ""}
+                          </td>
                         </tr>
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:18px 20px 0;">
+                      <table role="presentation" class="email-message" width="100%" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td class="email-ink" style="padding:4px 22px 0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.45;color:#2b1e20;word-break:break-word;">${safeName}</td>
+                          <td class="email-message" bgcolor="${C.paper}" style="background:${C.paper};border-left:4px solid ${C.sun};border-radius:14px;padding:18px 20px;">
+                            <p class="email-label" style="margin:0 0 6px;font-family:${FONT_LABEL};font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:${C.ember};">${escapeHtml(subject)}</p>
+                            <p class="email-ink" style="margin:0;font-family:${FONT_TEXT};font-size:16px;line-height:1.6;color:${C.ink};word-break:break-word;">${messageHtml(input.message)}</p>
+                          </td>
                         </tr>
-                        <tr>
-                          <td class="email-label" style="padding:14px 22px 0;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:#b45309;">E-mail</td>
-                        </tr>
-                        <tr>
-                          <td style="padding:4px 22px 0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.45;word-break:break-word;"><a class="email-ink" href="${safeAddressHref}" style="color:#b45309;text-decoration:underline;">${safeEmail}</a></td>
-                        </tr>
-                        ${subjectRow}
+                      </table>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:14px 20px 0;">
+                      <table role="presentation" class="email-panel" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="${C.paper}" style="background:${C.paper};border-radius:16px;">
+                        ${rows}
                         <tr>
                           <td style="height:18px;font-size:0;line-height:0;">&nbsp;</td>
                         </tr>
@@ -206,31 +303,26 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
                     </td>
                   </tr>
                   <tr>
-                    <td style="padding:16px 20px 0;">
-                      <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0">
-                        <tr>
-                          <td class="email-message" bgcolor="#fffbf2" style="background:#fffbf2;border-left:4px solid #ffbc00;border-radius:12px;padding:16px 18px;">
-                            <p class="email-label" style="margin:0 0 8px;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:11px;font-weight:800;font-style:italic;letter-spacing:0.12em;text-transform:uppercase;color:#b45309;">Mensagem</p>
-                            <p class="email-ink" style="margin:0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:16px;line-height:1.6;color:#2b1e20;word-break:break-word;">${safeMessage}</p>
-                          </td>
-                        </tr>
-                      </table>
-                    </td>
-                  </tr>
-                  <tr>
-                    <td style="padding:22px 28px 8px;">
+                    <td class="email-pad" style="padding:22px 28px 6px;">
                       <table role="presentation" cellpadding="0" cellspacing="0" border="0">
                         <tr>
-                          <td class="email-btn" bgcolor="#ffbc00" style="background:#ffbc00;border-radius:999px;">
-                            <a href="${safeHref}" style="display:inline-block;padding:14px 28px;font-family:'Montserrat',Arial,Helvetica,sans-serif;font-size:13px;font-weight:800;font-style:italic;letter-spacing:0.06em;text-transform:uppercase;color:#2b1e20;text-decoration:none;">Responder</a>
+                          <td class="email-stack" style="padding-right:10px;">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>${button(href, "Responder por e-mail", true)}</tr></table>
                           </td>
+                          ${
+                            wa
+                              ? `<td class="email-stack">
+                            <table role="presentation" cellpadding="0" cellspacing="0" border="0"><tr>${button(wa, "Chamar no WhatsApp", false)}</tr></table>
+                          </td>`
+                              : ""
+                          }
                         </tr>
                       </table>
                     </td>
                   </tr>
                   <tr>
-                    <td style="padding:8px 28px 26px;">
-                      <p class="email-muted" style="margin:0;font-family:'Inter',Arial,Helvetica,sans-serif;font-size:12px;line-height:1.5;color:#5c4a4d;">Enviado pelo formulário de <a class="email-ink" href="${SITE}" style="color:#b45309;text-decoration:underline;">rafaelblanco.vercel.app</a></p>
+                    <td class="email-pad" style="padding:14px 28px 26px;border-top:1px solid ${C.line};">
+                      <p class="email-muted" style="margin:12px 0 0;font-family:${FONT_TEXT};font-size:12px;line-height:1.5;color:${C.muted};">Enviado pelo formulário de <a class="email-ink" href="${SITE}" style="color:${C.ember};text-decoration:underline;">rafaelblanco.vercel.app</a>. Responder a este e-mail vai direto para ${escapeHtml(email)}.</p>
                     </td>
                   </tr>
                 </table>
@@ -244,7 +336,7 @@ export function contactBodies(input: ContactInput, sentAt: Date = new Date()) {
 </html>`;
 
   return {
-    subject: `Contato pelo portfólio: ${name}`,
+    subject: `[${reason}] ${subject} · ${name}${company ? ` (${company})` : ""}`,
     text,
     html,
     replyTo: email,

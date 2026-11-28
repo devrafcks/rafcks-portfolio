@@ -129,7 +129,11 @@ export const pt = {
   contact: {
     title: "Vamos construir alguma coisa?",
     text: "Tem um produto para tirar do papel, um sistema que precisa de alguém de ponta a ponta ou uma vaga em que eu me encaixo? Me manda uma mensagem por aqui. Se preferir, me chama no LinkedIn.",
-    fields: { name: "Nome", email: "E-mail", subject: "Assunto", message: "Mensagem", company: "Empresa" },
+    fields: { name: "Nome", email: "E-mail", subject: "Assunto", message: "Mensagem", company: "Empresa", phone: "WhatsApp ou telefone", role: "Seu cargo", reason: "Motivo do contato" },
+    optional: "opcional",
+    selectRole: "Selecione",
+    roles: { founder: "Fundador(a) ou CEO", recruiter: "Recrutador(a) ou RH", product: "Produto ou gestão", developer: "Desenvolvedor(a)", designer: "Designer", other: "Outro" },
+    reasons: { project: "Projeto", job: "Vaga de emprego", freelance: "Freela", partnership: "Parceria", other: "Outro" },
     send: "Enviar mensagem",
     sending: "Enviando...",
     success: "Mensagem enviada. Vou responder em breve.",
@@ -149,6 +153,10 @@ export const pt = {
     tooMany: "Muitas mensagens em pouco tempo. Espera um pouco e tenta de novo.",
     unreadable: "Não consegui ler a mensagem.",
     sendFailed: "Não consegui enviar o e-mail agora.",
+    phoneMax: "Esse telefone não parece válido.",
+    companyMax: "O nome da empresa pode ter no máximo 120 caracteres.",
+    role: "Escolhe o seu cargo.",
+    reason: "Escolhe o motivo do contato.",
   },
   footer: {
     blurb: "Desenvolvedor full stack · SaaS e produtos digitais",

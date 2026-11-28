@@ -129,7 +129,11 @@ export const zh: Dict = {
   contact: {
     title: "一起做点什么吧？",
     text: "有想要启动的产品、需要有人端到端负责的系统，或者适合我的职位吗？在这里给我留言。也可以通过 LinkedIn 联系我。",
-    fields: { name: "姓名", email: "邮箱", subject: "主题", message: "留言", company: "公司" },
+    fields: { name: "姓名", email: "邮箱", subject: "主题", message: "留言", company: "公司", phone: "WhatsApp 或电话", role: "你的职位", reason: "联系原因" },
+    optional: "选填",
+    selectRole: "请选择",
+    roles: { founder: "创始人或 CEO", recruiter: "招聘或人事", product: "产品或管理", developer: "开发者", designer: "设计师", other: "其他" },
+    reasons: { project: "项目", job: "职位机会", freelance: "自由职业", partnership: "合作", other: "其他" },
     send: "发送留言",
     sending: "发送中...",
     success: "留言已发送，我会尽快回复。",
@@ -149,6 +153,10 @@ export const zh: Dict = {
     tooMany: "短时间内留言过多，请稍等后重试。",
     unreadable: "无法读取留言。",
     sendFailed: "暂时无法发送邮件。",
+    phoneMax: "这个电话号码看起来无效。",
+    companyMax: "公司名称最多 120 个字符。",
+    role: "请选择你的职位。",
+    reason: "请选择联系原因。",
   },
   footer: {
     blurb: "全栈开发者 · SaaS 与数字产品",

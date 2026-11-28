@@ -129,7 +129,11 @@ export const ja: Dict = {
   contact: {
     title: "一緒に何か作りませんか？",
     text: "立ち上げたいプロダクト、最初から最後まで任せられる人が必要なシステム、あるいは私に合いそうなポジションはありますか？ こちらからメッセージをどうぞ。LinkedIn からでも大丈夫です。",
-    fields: { name: "お名前", email: "メールアドレス", subject: "件名", message: "メッセージ", company: "会社名" },
+    fields: { name: "お名前", email: "メールアドレス", subject: "件名", message: "メッセージ", company: "会社名", phone: "WhatsApp または電話番号", role: "役職", reason: "お問い合わせの目的" },
+    optional: "任意",
+    selectRole: "選択してください",
+    roles: { founder: "創業者・CEO", recruiter: "採用担当・人事", product: "プロダクト・マネジメント", developer: "開発者", designer: "デザイナー", other: "その他" },
+    reasons: { project: "プロジェクト", job: "求人", freelance: "フリーランス案件", partnership: "協業", other: "その他" },
     send: "送信する",
     sending: "送信中...",
     success: "送信しました。近いうちにお返事します。",
@@ -149,6 +153,10 @@ export const ja: Dict = {
     tooMany: "短時間にメッセージが多すぎます。少し待ってからもう一度お試しください。",
     unreadable: "メッセージを読み取れませんでした。",
     sendFailed: "今はメールを送信できませんでした。",
+    phoneMax: "電話番号が正しくないようです。",
+    companyMax: "会社名は120文字以内で入力してください。",
+    role: "役職を選んでください。",
+    reason: "お問い合わせの目的を選んでください。",
   },
   footer: {
     blurb: "フルスタック開発者 · SaaS とデジタルプロダクト",

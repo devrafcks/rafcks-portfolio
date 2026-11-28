@@ -129,7 +129,11 @@ export const it: Dict = {
   contact: {
     title: "Costruiamo qualcosa?",
     text: "Hai un prodotto da far partire, un sistema che ha bisogno di qualcuno da cima a fondo o un ruolo adatto a me? Scrivimi qui. Se preferisci, trovami su LinkedIn.",
-    fields: { name: "Nome", email: "Email", subject: "Oggetto", message: "Messaggio", company: "Azienda" },
+    fields: { name: "Nome", email: "Email", subject: "Oggetto", message: "Messaggio", company: "Azienda", phone: "WhatsApp o telefono", role: "Il tuo ruolo", reason: "Motivo del contatto" },
+    optional: "facoltativo",
+    selectRole: "Seleziona",
+    roles: { founder: "Fondatore/fondatrice o CEO", recruiter: "Recruiter o HR", product: "Prodotto o management", developer: "Sviluppatore/sviluppatrice", designer: "Designer", other: "Altro" },
+    reasons: { project: "Progetto", job: "Offerta di lavoro", freelance: "Freelance", partnership: "Collaborazione", other: "Altro" },
     send: "Invia messaggio",
     sending: "Invio in corso...",
     success: "Messaggio inviato. Ti rispondo presto.",
@@ -149,6 +153,10 @@ export const it: Dict = {
     tooMany: "Troppi messaggi in poco tempo. Aspetta un po' e riprova.",
     unreadable: "Non sono riuscito a leggere il messaggio.",
     sendFailed: "Non sono riuscito a inviare l'email ora.",
+    phoneMax: "Questo numero non sembra valido.",
+    companyMax: "Il nome dell'azienda può avere al massimo 120 caratteri.",
+    role: "Scegli il tuo ruolo.",
+    reason: "Scegli il motivo del contatto.",
   },
   footer: {
     blurb: "Sviluppatore full stack · SaaS e prodotti digitali",

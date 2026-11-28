@@ -129,7 +129,11 @@ export const nl: Dict = {
   contact: {
     title: "Zullen we iets bouwen?",
     text: "Heb je een product dat van de grond moet, een systeem dat iemand van begin tot eind nodig heeft of een functie die bij me past? Stuur me hier een bericht. Liever via LinkedIn? Dat kan ook.",
-    fields: { name: "Naam", email: "E-mail", subject: "Onderwerp", message: "Bericht", company: "Bedrijf" },
+    fields: { name: "Naam", email: "E-mail", subject: "Onderwerp", message: "Bericht", company: "Bedrijf", phone: "WhatsApp of telefoon", role: "Je functie", reason: "Reden van contact" },
+    optional: "optioneel",
+    selectRole: "Kies",
+    roles: { founder: "Oprichter of CEO", recruiter: "Recruiter of HR", product: "Product of management", developer: "Developer", designer: "Designer", other: "Anders" },
+    reasons: { project: "Project", job: "Vacature", freelance: "Freelance", partnership: "Samenwerking", other: "Anders" },
     send: "Bericht versturen",
     sending: "Versturen...",
     success: "Bericht verstuurd. Ik reageer snel.",
@@ -149,6 +153,10 @@ export const nl: Dict = {
     tooMany: "Te veel berichten in korte tijd. Wacht even en probeer het opnieuw.",
     unreadable: "Het bericht kon niet worden gelezen.",
     sendFailed: "De e-mail kon nu niet worden verstuurd.",
+    phoneMax: "Dit telefoonnummer lijkt niet geldig.",
+    companyMax: "De bedrijfsnaam mag maximaal 120 tekens hebben.",
+    role: "Kies je functie.",
+    reason: "Kies de reden van contact.",
   },
   footer: {
     blurb: "Full stack developer · SaaS en digitale producten",

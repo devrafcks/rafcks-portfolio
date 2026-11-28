@@ -43,7 +43,7 @@ export async function POST(request: Request) {
     );
   }
 
-  if (parsed.data.company) {
+  if (parsed.data.website) {
     return NextResponse.json({ ok: true });
   }
 
