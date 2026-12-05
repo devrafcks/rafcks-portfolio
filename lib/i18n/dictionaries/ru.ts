@@ -95,6 +95,7 @@ export const ru: Dict = {
       SaaS: "SaaS",
       "E-commerce": "Интернет-магазины",
       Sistemas: "Системы",
+      APIs: "APIs",
       IA: "ИИ",
       Extensões: "Расширения",
       Jogos: "Игры",

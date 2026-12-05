@@ -95,6 +95,7 @@ export const ko: Dict = {
       SaaS: "SaaS",
       "E-commerce": "이커머스",
       Sistemas: "시스템",
+      APIs: "APIs",
       IA: "AI",
       Extensões: "확장 프로그램",
       Jogos: "게임",

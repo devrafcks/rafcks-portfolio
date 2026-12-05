@@ -7,6 +7,7 @@ export type ProjectTag =
   | "SaaS"
   | "E-commerce"
   | "Sistemas"
+  | "APIs"
   | "IA"
   | "Extensões"
   | "Jogos";

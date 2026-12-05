@@ -95,6 +95,7 @@ export const pt = {
       SaaS: "SaaS",
       "E-commerce": "E-commerce",
       Sistemas: "Sistemas",
+      APIs: "APIs",
       IA: "IA",
       Extensões: "Extensões",
       Jogos: "Jogos",

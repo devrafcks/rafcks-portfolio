@@ -95,6 +95,7 @@ export const zh: Dict = {
       SaaS: "SaaS",
       "E-commerce": "电商",
       Sistemas: "系统",
+      APIs: "APIs",
       IA: "AI",
       Extensões: "扩展",
       Jogos: "游戏",

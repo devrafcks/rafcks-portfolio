@@ -95,6 +95,7 @@ export const ja: Dict = {
       SaaS: "SaaS",
       "E-commerce": "EC",
       Sistemas: "システム",
+      APIs: "APIs",
       IA: "AI",
       Extensões: "拡張機能",
       Jogos: "ゲーム",

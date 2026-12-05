@@ -95,6 +95,7 @@ export const de: Dict = {
       SaaS: "SaaS",
       "E-commerce": "E-Commerce",
       Sistemas: "Systeme",
+      APIs: "APIs",
       IA: "KI",
       Extensões: "Erweiterungen",
       Jogos: "Spiele",
