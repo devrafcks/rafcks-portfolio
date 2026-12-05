@@ -18,11 +18,14 @@ export const nl: ContentText = {
       ],
     },
     "t2-blog": {
-      summary: "Openbare blog van T2 met artikelen en gidsen over financiële certificeringen, carrières en de markt, gemaakt om op de telefoon te lezen en in Google te vinden.",
+      summary:
+        "Openbare blog van T2 met artikelen en gidsen over financiële certificeringen, carrière en markt, met een redactionele uitgelichte post, zoekfunctie, filter per certificering en prettig lezen op de telefoon. Gebouwd in Next.js 16 met sterke technische SEO.",
       points: [
-        "De blog is de belangrijkste bron van organisch verkeer voor T2. Hij had sterke technische SEO nodig, prettig lezen op de telefoon en een eenvoudige publicatieflow voor het team.",
-        "Ik bouwde de front-end in Next.js met Ghost als headless CMS. De homepage licht onderwerpen uit, zoals het C-Pro R-examen, en elk artikel toont auteur en datum.",
-        "Technische SEO en GA4 volgen elk bericht. De screenshots tonen alleen openbare redactionele inhoud.",
+        "De blog is de belangrijkste organische ingang van T2. Hij had sterke technische SEO nodig, prettig lezen op de telefoon en een eenvoudige werkwijze voor het team om te publiceren.",
+        "De homepage opent met een redactionele uitgelichte post, de zoekbalk \"Wat wil je leren?\", de lijst met de nieuwste posts en een raster met artikelen met filter per certificering (CPA, CPRO-R, CPRO-I, CFP en ANCORD) en paginering.",
+        "Elk artikel heeft een inhoudsopgave aan de zijkant (\"Ga direct naar het onderwerp\"), auteur, datum en leestijd, met JSON-LD-schema en Open Graph zodat het goed zichtbaar is op Google en sociale netwerken.",
+        "Posts worden geschreven en gepubliceerd in het interne paneel van T2, en de blog valideert pagina's op aanvraag opnieuw: een artikel staat binnen seconden online en blijft snel als statische pagina.",
+        "Ik heb de front-end gebouwd in Next.js 16 met Tailwind CSS 4, de posts komen uit Supabase en GA4 volgt elke publicatie. De screenshots tonen alleen openbare redactionele inhoud.",
       ],
     },
     "t2-docs": {

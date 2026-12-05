@@ -19,11 +19,13 @@ export const de: ContentText = {
     },
     "t2-blog": {
       summary:
-        "Öffentlicher Blog von T2 mit Artikeln und Leitfäden zu Finanzzertifizierungen, Karriere und Markt, gemacht, um auf dem Handy gelesen und bei Google gefunden zu werden.",
+        "Öffentlicher Blog von T2 mit Artikeln und Leitfäden zu Finanzzertifizierungen, Karriere und Markt, mit redaktionellem Highlight, Suche, Filter nach Zertifizierung und angenehmem Lesen auf dem Handy. Gebaut in Next.js 16 mit starkem technischem SEO.",
       points: [
-        "Der Blog ist die wichtigste Quelle für organischen Traffic von T2. Er brauchte starkes technisches SEO, angenehmes Lesen auf dem Handy und einen einfachen Veröffentlichungsablauf für das Team.",
-        "Ich habe das Frontend in Next.js mit Ghost als Headless-CMS gebaut. Die Startseite hebt Themen wie die C-Pro-R-Prüfung hervor, und jeder Artikel zeigt Autor und Datum.",
-        "Technisches SEO und GA4 begleiten jeden Beitrag. Die Screenshots zeigen nur öffentliche redaktionelle Inhalte.",
+        "Der Blog ist die wichtigste organische Eintrittstür von T2. Er brauchte starkes technisches SEO, angenehmes Lesen auf dem Handy und einen einfachen Ablauf zum Veröffentlichen für das Team.",
+        "Die Startseite beginnt mit einem redaktionellen Highlight, der Suche „Was möchtest du lernen?“, der Liste der neuesten Beiträge und einem Artikelraster mit Filter nach Zertifizierung (CPA, CPRO-R, CPRO-I, CFP und ANCORD) und Seitennavigation.",
+        "Jeder Artikel hat ein seitliches Inhaltsverzeichnis („Direkt zum Thema“), Autor, Datum und Lesezeit, mit JSON-LD-Schema und Open Graph, damit er bei Google und in sozialen Netzwerken gut aussieht.",
+        "Die Beiträge werden im internen Panel von T2 geschrieben und veröffentlicht, und der Blog validiert die Seiten bei Bedarf neu: Ein Artikel ist in Sekunden online und bleibt als statische Seite schnell.",
+        "Das Frontend habe ich in Next.js 16 mit Tailwind CSS 4 gebaut, die Beiträge kommen aus Supabase, und GA4 misst jeden Beitrag. Die Screenshots zeigen nur öffentliche redaktionelle Inhalte.",
       ],
     },
     "t2-docs": {

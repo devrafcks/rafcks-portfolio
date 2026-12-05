@@ -19,11 +19,13 @@ export const it: ContentText = {
     },
     "t2-blog": {
       summary:
-        "Blog pubblico di T2 con articoli e guide su certificazioni finanziarie, carriera e mercato, pensato per essere letto da telefono e trovato su Google.",
+        "Blog pubblico di T2 con articoli e guide su certificazioni finanziarie, carriera e mercato, con articolo in evidenza, ricerca, filtro per certificazione e lettura comoda su smartphone. Fatto in Next.js 16 con una SEO tecnica solida.",
       points: [
-        "Il blog è la principale fonte di traffico organico di T2. Servivano un SEO tecnico solido, una lettura comoda da telefono e un flusso di pubblicazione semplice per il team.",
-        "Ho costruito il front-end in Next.js con Ghost come CMS headless. La home mette in evidenza argomenti come l'esame C-Pro R, e ogni articolo mostra autore e data.",
-        "SEO tecnico e GA4 accompagnano ogni post. Gli screenshot mostrano solo contenuti editoriali pubblici.",
+        "Il blog è la principale porta d'ingresso organica di T2. Servivano una SEO tecnica solida, una lettura comoda su smartphone e un flusso semplice per far pubblicare il team.",
+        "La home si apre con un articolo in evidenza, la ricerca «Cosa vuoi imparare?», l'elenco dei più recenti e una griglia di articoli con filtro per certificazione (CPA, CPRO-R, CPRO-I, CFP e ANCORD) e paginazione.",
+        "Ogni articolo ha un indice laterale («Vai dritto all'argomento»), autore, data e tempo di lettura, con schema JSON-LD e Open Graph per comparire bene su Google e sui social.",
+        "I post vengono scritti e pubblicati nel pannello interno di T2, e il blog rivalida le pagine su richiesta: l'articolo va online in pochi secondi e resta veloce come pagina statica.",
+        "Ho fatto il front end in Next.js 16 con Tailwind CSS 4, leggendo i post da Supabase, e GA4 monitora ogni pubblicazione. Gli screenshot mostrano solo contenuti editoriali pubblici.",
       ],
     },
     "t2-docs": {

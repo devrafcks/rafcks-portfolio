@@ -19,11 +19,13 @@ export const fr: ContentText = {
     },
     "t2-blog": {
       summary:
-        "Blog public de T2 avec des articles et des guides sur les certifications financières, les carrières et le marché, pensé pour être lu sur mobile et trouvé sur Google.",
+        "Blog public de T2 avec des articles et des guides sur les certifications financières, la carrière et le marché, avec une mise en avant éditoriale, une recherche, un filtre par certification et une lecture confortable sur mobile. Fait en Next.js 16 avec un SEO technique solide.",
       points: [
-        "Le blog est la principale source de trafic organique de T2. Il fallait un SEO technique solide, une lecture confortable sur mobile et un flux de publication simple pour l'équipe.",
-        "J'ai construit le front-end en Next.js avec Ghost comme CMS headless. La page d'accueil met en avant des sujets, comme l'examen C-Pro R, et chaque article affiche l'auteur et la date.",
-        "Le SEO technique et GA4 suivent chaque publication. Les captures ne montrent que du contenu éditorial public.",
+        "Le blog est la principale porte d'entrée organique de T2. Il fallait un SEO technique solide, une lecture confortable sur mobile et un parcours simple pour que l'équipe publie.",
+        "L'accueil s'ouvre sur une mise en avant éditoriale, la recherche « Que veux-tu apprendre ? », la liste des plus récents et une grille d'articles avec filtre par certification (CPA, CPRO-R, CPRO-I, CFP et ANCORD) et pagination.",
+        "Chaque article a un sommaire latéral (« Aller directement au sujet »), l'auteur, la date et le temps de lecture, avec un schéma JSON-LD et Open Graph pour bien apparaître sur Google et sur les réseaux.",
+        "Les articles sont rédigés et publiés dans le panneau interne de T2, et le blog revalide les pages à la demande : l'article est en ligne en quelques secondes et reste rapide en page statique.",
+        "J'ai fait le front en Next.js 16 avec Tailwind CSS 4, en lisant les articles depuis Supabase, et GA4 suit chaque publication. Les captures ne montrent que du contenu éditorial public.",
       ],
     },
     "t2-docs": {
