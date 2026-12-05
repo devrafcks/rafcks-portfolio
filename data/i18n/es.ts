@@ -3,6 +3,81 @@ import type { ContentText } from "./types";
 /** Contenido largo en español. Mismo orden que los archivos de data/. */
 export const es: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "Diario personal en Django para registrar los momentos del día, marcar quién estaba contigo y seguir tu rutina de escritura con gráficos de Chart.js. Está en línea en PythonAnywhere, con datos de demostración y tema claro y oscuro.",
+      points: [
+        "Diário de Momentos nació como un proyecto en Django y se rediseñó: paleta azul y morada, fondo con cuadrícula y degradado, tarjetas con imagen de ondas e iconos de Tabler Icons. Funciona en móvil y escritorio y tiene tema claro y oscuro, que sigue el sistema y se puede cambiar desde el menú.",
+        "El panel muestra los totales de anotaciones, anotaciones del mes, personas y etiquetas, un gráfico de barras con las anotaciones por mes y un gráfico de anillo con la distribución por persona, hechos con Chart.js, además de las anotaciones recientes.",
+        "Cada anotación tiene título, texto, etiquetas libres (con sugerencias de las ya usadas) y las personas que estaban contigo. El listado es en tarjetas, con búsqueda por título o texto, filtros por etiqueta y por persona y paginación de 6 en 6.",
+        "Personas: registro con foto opcional y conteo de momentos; al hacer clic en una persona se filtran sus anotaciones. La vista por día reúne todo lo escrito en una fecha y permite eliminar las anotaciones del día, con confirmación. Cada acción muestra un mensaje de éxito o de error.",
+        "Hecho con Python y Django 5.1 sobre SQLite, plantillas de Django y Tailwind CSS, con WhiteNoise para los archivos estáticos. Un comando propio, seed_demo, llena el diario con 10 personas ficticias y 48 momentos repartidos en el último año, y esos son los datos que muestra el sitio en línea, en el plan gratuito de PythonAnywhere.",
+      ],
+      alts: [
+        "Panel de Diário de Momentos, con los totales, el gráfico de anotaciones por mes y la distribución por persona",
+        "Lista de anotaciones en tarjetas, con búsqueda y filtros",
+        "Anotaciones filtradas por la etiqueta rotina",
+        "Formulario de nueva anotación, con etiquetas y las personas que estaban contigo",
+        "Registro de personas, con foto y conteo de momentos",
+        "Vista por día, con las anotaciones del 4 de diciembre de 2026",
+        "Panel en tema oscuro",
+        "Lista de anotaciones en tema oscuro",
+        "Personas en tema oscuro",
+        "Panel en el móvil",
+        "Anotaciones en el móvil",
+        "Nueva anotación en el móvil",
+        "Panel en el móvil, tema oscuro",
+        "Personas en el móvil, tema oscuro",
+      ],
+      coverAlt: "Inicio de Diário de Momentos, con el llamado a registrar los momentos que importan y los indicadores",
+    },
+    "api-nlw-connect": {
+      summary:
+        "API de recomendaciones del NLW Connect, de Rocketseat, en Node.js y TypeScript: Fastify con Zod y Swagger, PostgreSQL con Drizzle y Redis para el ranking y el conteo de clics. Cada persona se inscribe, recibe un enlace de invitación y sube en el ranking cuando alguien entra por su recomendación.",
+      points: [
+        "La API se hizo en el NLW Connect (Node.js), un evento de Rocketseat, y resuelve un programa de recomendación: la persona se inscribe en el evento, recibe un enlace de invitación y sigue clics, invitaciones aceptadas y posición en el ranking.",
+        "Son seis rutas: POST /subscriptions para inscribirse (con el id de quien recomendó, opcional), GET /invites/:subscriberId, que cuenta el clic y redirige al front-end, y cuatro consultas: GET /ranking y los totales de clics, invitaciones y posición de cada participante, en /subscribers/:subscriberId/ranking.",
+        "Las inscripciones están en PostgreSQL, con la tabla declarada y consultada mediante Drizzle ORM y el correo único: quien se inscribe de nuevo recibe el mismo id. Redis guarda lo que cambia a cada rato: un sorted set con los puntos de cada recomendador y un hash con los clics de cada enlace.",
+        "Fastify usa Zod como validador y serializador: el mismo schema valida el cuerpo, define la respuesta y genera la documentación interactiva de Swagger en /docs. CORS está habilitado para que el front-end acceda a la API.",
+        "PostgreSQL y Redis se levantan con Docker Compose. En desarrollo el código corre con tsx, el build se hace con tsup y el proyecto tiene Biome configurado.",
+        "Para generar las imágenes ejecuté la API en local con PostgreSQL y Redis reales: la documentación de Swagger, las llamadas con curl y el estado de Redis y de la base son reales, con datos ficticios. La API no tiene versión en línea.",
+      ],
+      alts: [
+        "Arquitectura de la API: Fastify, funciones, Drizzle con PostgreSQL e ioredis con Redis",
+        "Documentación de Swagger en /docs, con las seis rutas",
+        "Swagger: ruta POST /subscriptions con el cuerpo y las respuestas",
+        "Swagger: GET /ranking ejecutado, con la respuesta real",
+        "Terminal: dos inscripciones con POST /subscriptions, una de ellas con recomendación",
+        "Terminal: acceso al enlace de invitación con redirección y total de clics",
+        "Terminal: GET /ranking con los participantes y las puntuaciones",
+        "Terminal: posición en el ranking, invitaciones y clics de un participante",
+        "Validación con Zod: schema de la ruta y error 400 para un correo inválido",
+        "Estado de Redis (ranking y clics) y de la tabla subscriptions en PostgreSQL",
+        "Código de server.ts: Fastify, CORS, Zod, Swagger y las rutas",
+        "Código de la función que inscribe y da punto al recomendador",
+        "Código de la función del ranking, con Redis y Drizzle",
+        "Docker Compose con PostgreSQL y Redis y el schema de la tabla con Drizzle",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "Control del ratón con los ojos en Python: la cámara sigue el iris con MediaPipe, OpenCV dibuja los puntos y PyAutoGUI mueve el cursor. Parpadear simula el clic.",
+      points: [
+        "El proyecto muestra cómo controlar el ordenador sin manos usando solo una webcam y visión por computador. Es un único script, main.py, de unas 55 líneas.",
+        "Cada fotograma de la cámara se refleja y se convierte a RGB, y MediaPipe Face Mesh, con el refinamiento del iris activado, devuelve los puntos del rostro. Los landmarks 474 a 477 son los del iris, y OpenCV dibuja esos puntos sobre la imagen en una ventana.",
+        "La posición del iris se multiplica por el tamaño de la pantalla y por un factor de velocidad, se limita a los bordes y se suaviza con un promedio con el punto anterior antes de que PyAutoGUI mueva el cursor. El speed_factor (2.0) y el smoothing_factor (0.5) están al inicio del archivo.",
+        "El clic viene del parpadeo: el código mide la distancia vertical entre dos puntos del párpado del ojo izquierdo (landmarks 145 y 159). Cuando baja de 0.008, PyAutoGUI hace clic y espera un segundo para no repetir.",
+        "Las dependencias son solo OpenCV, MediaPipe y PyAutoGUI, con Python 3.6 o superior. Como el proyecto corre directamente sobre la cámara y el cursor, las imágenes aquí muestran el código, los parámetros y el flujo, en lugar de capturas de una interfaz.",
+      ],
+      alts: [
+        "Flujo del proyecto: de la cámara al cursor, con las ramas de movimiento y de clic",
+        "Código de main.py: cámara, Face Mesh y la función que suaviza el movimiento",
+        "Código de main.py: el bucle que lleva el iris hasta el cursor",
+        "Código de main.py: el parpadeo se vuelve clic y la ventana de OpenCV",
+        "Parámetros del código: velocidad, suavizado, umbral del parpadeo y landmarks",
+        "README del proyecto: funcionalidades, requisitos, instalación y uso",
+      ],
+    },
     coachup: {
       summary:
         "SaaS multi-tenant para gimnasios y personal trainers: cada uno recibe su propia app de entrenamiento con su marca, instalable en Android e iPhone sin tienda de apps. Planes según la cantidad de alumnos, Pix o tarjeta y 7 días gratis. Soy cofundador y CTO y construí todo el sistema.",
@@ -626,13 +701,30 @@ export const es: ContentText = {
     },
     velory: {
       summary:
-        "Proyecto final del curso Ingeniero Front-end de EBAC: catálogo de restaurantes con reseñas, carrito y checkout con entrega y pago simulado, en React y TypeScript.",
+        "Proyecto final del programa Engenheiro Front-end de EBAC: una app de delivery de restaurantes en React, TypeScript y Redux Toolkit, con carrito y checkout en cuatro pasos. Los datos son ficticios y el pago es simulado.",
       points: [
-        "El desafío final del curso era juntar todo lo que había estudiado en un producto completo de delivery.",
-        "El listado muestra restaurantes con categoría y nota, y cada uno tiene su menú. El carrito vive en Redux Toolkit, y el contador aparece arriba.",
-        "El checkout pasa por la revisión de los productos, la dirección de entrega, datos de tarjeta simulados y la confirmación del pedido. Los datos vienen de una API consumida con Axios, y las rutas usan React Router.",
+        "El desafío final del curso era reunir todo lo que había estudiado en un producto completo. Hice Velory, una SPA de delivery con aspecto oscuro, protagonismo para la imagen de cada restaurante y diseño responsive, del móvil al escritorio.",
+        "La home lista seis restaurantes ficticios, con categoría, puntuación, descripción y una insignia de destacado. Cada uno abre su propia página, con la portada del restaurante y los platos de la carta, y un modal muestra la descripción, la porción y el precio de cada plato.",
+        "El carrito vive en Redux Toolkit: añadir, quitar, abrir y cerrar, con el contador y el total siempre actualizados arriba y en el panel lateral.",
+        "El checkout tiene cuatro pasos en el mismo panel: revisión del carrito, datos de entrega, datos de pago y confirmación del pedido. Es una simulación: los campos no se validan ni se envían a ningún servidor.",
+        "Las rutas usan React Router, el estilo es con styled-components y el proyecto corre en Vite. Los restaurantes vienen de un archivo de datos dentro del propio front-end, sin API. El widget de accesibilidad SeeB, mi otro proyecto, va integrado en el sitio.",
       ],
-      alts: ["Catálogo de restaurantes de Velory", "Velory en el celular"],
+      alts: [
+        "Catálogo de restaurantes de Velory",
+        "Home completa de Velory, con los seis restaurantes y el pie de página",
+        "Página del restaurante La Dolce Vita Trattoria, con la portada y el plato de la carta",
+        "Modal del plato, con la descripción, la porción y el precio",
+        "Carrito lateral con el artículo añadido y el total",
+        "Checkout, paso de entrega: formulario de dirección",
+        "Checkout, paso de pago: datos de la tarjeta e importe a pagar",
+        "Pedido realizado: pantalla de confirmación",
+        "Velory en el móvil",
+        "Página del restaurante en el móvil",
+        "Modal del plato en el móvil",
+        "Carrito en el móvil",
+        "Paso de entrega en el móvil",
+        "Confirmación del pedido en el móvil",
+      ],
     },
     matemagika: {
       summary:

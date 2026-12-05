@@ -6,6 +6,40 @@ import type { ContentText } from "./types";
  */
 export const fr: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "Un journal personnel en Django pour noter les moments de la journée, indiquer qui était avec vous et suivre votre routine d'écriture avec des graphiques Chart.js. Il est en ligne sur PythonAnywhere, avec des données de démonstration et des thèmes clair et sombre.",
+      points: [
+        "Diário de Momentos est né comme un projet Django et a été redessiné : palette bleue et violette, fond avec grille et dégradé, cartes avec une image de vagues et des icônes Tabler Icons. Il fonctionne sur mobile et sur ordinateur et propose un thème clair et un thème sombre, qui suivent le système et se changent depuis le menu.",
+        "Le tableau de bord affiche les totaux d'entrées, d'entrées du mois, de personnes et de tags, un graphique en barres des entrées par mois et un graphique en anneau de la répartition par personne, réalisés avec Chart.js, ainsi que les dernières entrées.",
+        "Chaque entrée a un titre, un texte, des tags libres (avec des suggestions parmi ceux déjà utilisés) et les personnes qui étaient avec vous. La liste est faite de cartes, avec recherche par titre ou texte, filtres par tag et par personne et pagination de six en six.",
+        "Personnes : création avec photo facultative et nombre de moments ; cliquer sur une personne filtre ses entrées. La vue par jour réunit tout ce qui a été écrit à une date et permet de supprimer les entrées du jour, avec confirmation. Chaque action affiche un message de succès ou d'erreur.",
+        "Construit avec Python et Django 5.1 sur SQLite, des templates Django et Tailwind CSS, avec WhiteNoise pour les fichiers statiques. Une commande dédiée, seed_demo, remplit le journal avec 10 personnes fictives et 48 moments répartis sur la dernière année, et ce sont ces données que montre le site en ligne, sur l'offre gratuite de PythonAnywhere.",
+      ],
+    },
+    "api-nlw-connect": {
+      summary:
+        "API de parrainage du NLW Connect de Rocketseat, en Node.js et TypeScript : Fastify avec Zod et Swagger, PostgreSQL via Drizzle et Redis pour le classement et le comptage des clics. Chaque personne s'inscrit, reçoit un lien d'invitation et monte au classement quand quelqu'un entre grâce à lui.",
+      points: [
+        "L'API a été créée pendant le NLW Connect (Node.js), un événement de Rocketseat, et résout un programme de parrainage : la personne s'inscrit à l'événement, reçoit un lien d'invitation et suit les clics, les invitations acceptées et sa position au classement.",
+        "Il y a six routes : POST /subscriptions pour s'inscrire (avec l'identifiant du parrain, facultatif), GET /invites/:subscriberId, qui compte le clic et redirige vers le front-end, et quatre consultations : GET /ranking et les totaux de clics, d'invitations et de position de chaque participant, sous /subscribers/:subscriberId/ranking.",
+        "Les inscriptions sont dans PostgreSQL, avec la table déclarée et interrogée par Drizzle ORM et un e-mail unique : qui s'inscrit de nouveau reçoit le même identifiant. Redis garde ce qui change sans cesse : un sorted set avec les points de chaque parrain et un hash avec les clics de chaque lien.",
+        "Fastify utilise Zod comme validateur et sérialiseur : le même schéma valide le corps, définit la réponse et génère la documentation Swagger interactive sur /docs. Le CORS est activé pour que le front-end accède à l'API.",
+        "PostgreSQL et Redis démarrent avec Docker Compose. En développement le code tourne avec tsx, le build est fait avec tsup et le projet a Biome configuré.",
+        "Pour produire les images, j'ai lancé l'API en local avec un vrai PostgreSQL et un vrai Redis : la documentation Swagger, les appels curl et l'état de Redis et de la base sont réels, avec des données fictives. L'API n'a pas de version en ligne.",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "Contrôle de la souris avec les yeux en Python : la caméra suit l'iris avec MediaPipe, OpenCV dessine les points et PyAutoGUI déplace le curseur. Cligner de l'œil simule le clic.",
+      points: [
+        "Le projet montre comment contrôler un ordinateur sans les mains avec seulement une webcam et de la vision par ordinateur. C'est un seul script, main.py, d'environ 55 lignes.",
+        "Chaque image de la caméra est inversée en miroir et convertie en RVB, et MediaPipe Face Mesh, avec le raffinement de l'iris activé, renvoie les points du visage. Les landmarks 474 à 477 sont ceux de l'iris, et OpenCV dessine ces points sur l'image dans une fenêtre.",
+        "La position de l'iris est multipliée par la taille de l'écran et par un facteur de vitesse, limitée aux bords et lissée par moyenne avec le point précédent avant que PyAutoGUI ne déplace le curseur. Le speed_factor (2.0) et le smoothing_factor (0.5) sont en haut du fichier.",
+        "Le clic vient du clignement : le code mesure la distance verticale entre deux points de la paupière de l'œil gauche (landmarks 145 et 159). Quand elle passe sous 0.008, PyAutoGUI clique et fait une pause d'une seconde pour ne pas répéter.",
+        "Les dépendances sont seulement OpenCV, MediaPipe et PyAutoGUI, avec Python 3.6 ou supérieur. Comme le projet tourne directement sur la caméra et le curseur, les images ici montrent le code, les paramètres et le flux, plutôt que des captures d'une interface.",
+      ],
+    },
     coachup: {
       summary:
         "SaaS multi-tenant pour salles de sport et coachs personnels : chacun reçoit sa propre application d'entraînement à ses couleurs, installable sur Android et iPhone sans boutique d'applications. Forfaits selon le nombre d'élèves, Pix ou carte et 7 jours gratuits. Je suis cofondateur et CTO et j'ai construit tout le système.",
@@ -318,11 +352,13 @@ export const fr: ContentText = {
     },
     velory: {
       summary:
-        "Projet final du parcours Ingénieur Front-end de l'EBAC : un catalogue de restaurants avec notes, panier et paiement avec livraison et paiement simulé, en React et TypeScript.",
+        "Projet final du programme Engenheiro Front-end de l'EBAC : une application de livraison de restaurants en React, TypeScript et Redux Toolkit, avec panier et paiement en quatre étapes. Les données sont fictives et le paiement est simulé.",
       points: [
-        "Le défi final du cours était de réunir tout ce que j'avais étudié dans un produit de livraison complet.",
-        "La liste montre les restaurants avec catégorie et note, et chacun a son menu. Le panier vit dans Redux Toolkit, et le compteur apparaît en haut.",
-        "Le paiement passe par la revue des articles, l'adresse de livraison, des données de carte simulées et la confirmation de commande. Les données viennent d'une API consommée avec Axios, et le routage utilise React Router.",
+        "Le défi final du cours était de réunir tout ce que j'avais étudié dans un produit complet. J'ai créé Velory, une SPA de livraison au look sombre, avec l'image de chaque restaurant mise en avant et une mise en page responsive, du mobile au bureau.",
+        "L'accueil liste six restaurants fictifs, avec catégorie, note, description et un badge de mise en avant. Chacun ouvre sa propre page, avec la couverture du restaurant et les plats de la carte, et une fenêtre modale affiche la description, la portion et le prix de chaque plat.",
+        "Le panier vit dans Redux Toolkit : ajouter, retirer, ouvrir et fermer, avec le compteur et le total toujours à jour en haut et dans le panneau latéral.",
+        "Le paiement comporte quatre étapes dans le même panneau : revue du panier, données de livraison, données de paiement et confirmation de la commande. C'est une simulation : les champs ne sont ni validés ni envoyés à un serveur.",
+        "Les routes utilisent React Router, le style est fait avec styled-components et le projet tourne sur Vite. Les restaurants viennent d'un fichier de données dans le front-end lui-même, sans API. Le widget d'accessibilité SeeB, mon autre projet, est intégré au site.",
       ],
     },
     matemagika: {

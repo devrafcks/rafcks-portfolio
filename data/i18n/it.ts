@@ -6,6 +6,40 @@ import type { ContentText } from "./types";
  */
 export const it: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "Un diario personale in Django per registrare i momenti della giornata, segnare chi era con te e seguire la tua routine di scrittura con i grafici di Chart.js. È online su PythonAnywhere, con dati dimostrativi e temi chiaro e scuro.",
+      points: [
+        "Diário de Momentos è nato come progetto Django ed è stato ridisegnato: palette blu e viola, sfondo con griglia e sfumatura, card con immagine di onde e icone Tabler Icons. Funziona su telefono e desktop e ha temi chiaro e scuro, che seguono il sistema e si cambiano dal menu.",
+        "La dashboard mostra i totali di voci, voci del mese, persone e tag, un grafico a barre delle voci per mese e un grafico ad anello della distribuzione per persona, realizzati con Chart.js, oltre alle voci più recenti.",
+        "Ogni voce ha titolo, testo, tag liberi (con suggerimenti tra quelli già usati) e le persone che erano con te. L'elenco è fatto di card, con ricerca per titolo o testo, filtri per tag e per persona e paginazione da sei in sei.",
+        "Persone: registrazione con foto facoltativa e conteggio dei momenti; cliccando su una persona si filtrano le sue voci. La vista per giorno raccoglie tutto ciò che è stato scritto in una data e permette di eliminare le voci del giorno, con conferma. Ogni azione mostra un messaggio di successo o di errore.",
+        "Realizzato con Python e Django 5.1 su SQLite, template Django e Tailwind CSS, con WhiteNoise per i file statici. Un comando dedicato, seed_demo, riempie il diario con 10 persone fittizie e 48 momenti distribuiti nell'ultimo anno, e sono questi i dati che mostra il sito online, sul piano gratuito di PythonAnywhere.",
+      ],
+    },
+    "api-nlw-connect": {
+      summary:
+        "API di inviti dell'NLW Connect di Rocketseat, in Node.js e TypeScript: Fastify con Zod e Swagger, PostgreSQL tramite Drizzle e Redis per la classifica e il conteggio dei clic. Ogni persona si iscrive, riceve un link d'invito e sale in classifica quando qualcuno entra tramite quell'invito.",
+      points: [
+        "L'API è stata realizzata durante l'NLW Connect (Node.js), un evento di Rocketseat, e risolve un programma di inviti: la persona si iscrive all'evento, riceve un link d'invito e segue clic, inviti accettati e posizione in classifica.",
+        "Le rotte sono sei: POST /subscriptions per iscriversi (con l'id di chi ha invitato, facoltativo), GET /invites/:subscriberId, che conta il clic e reindirizza al front-end, e quattro consultazioni: GET /ranking e i totali di clic, inviti e posizione di ogni partecipante, sotto /subscribers/:subscriberId/ranking.",
+        "Le iscrizioni stanno in PostgreSQL, con la tabella dichiarata e interrogata tramite Drizzle ORM e l'e-mail unica: chi si iscrive di nuovo riceve lo stesso id. Redis conserva ciò che cambia di continuo: un sorted set con i punti di ogni invitante e un hash con i clic di ogni link.",
+        "Fastify usa Zod come validatore e serializzatore: lo stesso schema valida il corpo, definisce la risposta e genera la documentazione Swagger interattiva su /docs. Il CORS è abilitato perché il front-end acceda all'API.",
+        "PostgreSQL e Redis partono con Docker Compose. In sviluppo il codice gira con tsx, il build si fa con tsup e il progetto ha Biome configurato.",
+        "Per produrre le immagini ho eseguito l'API in locale con PostgreSQL e Redis veri: la documentazione Swagger, le chiamate curl e lo stato di Redis e del database sono reali, con dati fittizi. L'API non ha una versione online.",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "Controllo del mouse con gli occhi in Python: la fotocamera segue l'iride con MediaPipe, OpenCV disegna i punti e PyAutoGUI muove il cursore. Battere le palpebre simula il clic.",
+      points: [
+        "Il progetto mostra come controllare un computer senza mani usando solo una webcam e la visione artificiale. È un unico script, main.py, di circa 55 righe.",
+        "Ogni fotogramma della fotocamera viene specchiato e convertito in RGB, e MediaPipe Face Mesh, con il raffinamento dell'iride attivo, restituisce i punti del volto. I landmark da 474 a 477 sono quelli dell'iride, e OpenCV disegna quei punti sull'immagine in una finestra.",
+        "La posizione dell'iride viene moltiplicata per la dimensione dello schermo e per un fattore di velocità, limitata ai bordi e smussata con una media col punto precedente prima che PyAutoGUI muova il cursore. speed_factor (2.0) e smoothing_factor (0.5) sono in cima al file.",
+        "Il clic nasce dal battito di palpebre: il codice misura la distanza verticale tra due punti della palpebra dell'occhio sinistro (landmark 145 e 159). Quando scende sotto 0.008, PyAutoGUI clicca e si ferma un secondo per non ripetere.",
+        "Le dipendenze sono solo OpenCV, MediaPipe e PyAutoGUI, con Python 3.6 o superiore. Poiché il progetto gira direttamente su fotocamera e cursore, le immagini qui mostrano il codice, i parametri e il flusso, invece di schermate di un'interfaccia.",
+      ],
+    },
     coachup: {
       summary:
         "SaaS multi-tenant per palestre e personal trainer: ognuno ottiene la propria app di allenamento con il proprio marchio, installabile su Android e iPhone senza app store. Piani in base al numero di allievi, Pix o carta e 7 giorni gratis. Sono cofondatore e CTO e ho costruito tutto il sistema.",
@@ -318,11 +352,13 @@ export const it: ContentText = {
     },
     velory: {
       summary:
-        "Progetto finale del percorso Ingegnere Front-end dell'EBAC: un catalogo di ristoranti con valutazioni, carrello e checkout con consegna e pagamento simulato, in React e TypeScript.",
+        "Progetto finale del programma Engenheiro Front-end di EBAC: un'app di consegna da ristoranti in React, TypeScript e Redux Toolkit, con carrello e checkout in quattro passaggi. I dati sono fittizi e il pagamento è simulato.",
       points: [
-        "La sfida finale del corso era riunire tutto ciò che avevo studiato in un prodotto di delivery completo.",
-        "L'elenco mostra i ristoranti con categoria e valutazione, e ognuno ha il suo menu. Il carrello vive in Redux Toolkit, e il contatore compare in alto.",
-        "Il checkout passa per la revisione degli articoli, l'indirizzo di consegna, dati della carta simulati e la conferma dell'ordine. I dati arrivano da un'API consumata con Axios, e il routing usa React Router.",
+        "La sfida finale del corso era riunire tutto ciò che avevo studiato in un prodotto completo. Ho realizzato Velory, una SPA di delivery con aspetto scuro, immagine di ogni ristorante in evidenza e layout responsive, dal telefono al desktop.",
+        "La home elenca sei ristoranti fittizi, con categoria, voto, descrizione e un badge di evidenza. Ognuno apre la propria pagina, con la copertina del ristorante e i piatti del menu, e un modale mostra descrizione, porzione e prezzo di ogni piatto.",
+        "Il carrello vive in Redux Toolkit: aggiungere, rimuovere, aprire e chiudere, con contatore e totale sempre aggiornati in alto e nel pannello laterale.",
+        "Il checkout ha quattro passaggi nello stesso pannello: revisione del carrello, dati di consegna, dati di pagamento e conferma dell'ordine. È una simulazione: i campi non vengono validati né inviati a nessun server.",
+        "Le rotte usano React Router, lo stile è fatto con styled-components e il progetto gira su Vite. I ristoranti arrivano da un file di dati dentro il front-end stesso, senza API. Il widget di accessibilità SeeB, un mio altro progetto, è incorporato nel sito.",
       ],
     },
     matemagika: {

@@ -6,6 +6,40 @@ import type { ContentText } from "./types";
  */
 export const zh: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "用Django做的个人日记：记录每天的片段，标记当时和谁在一起，并用Chart.js图表追踪写作习惯。已部署在PythonAnywhere，带有演示数据和浅色、深色主题。",
+      points: [
+        "Diário de Momentos最初是一个Django项目，后来重新设计：蓝紫色调、带网格和渐变的背景、使用波浪图片的卡片，以及Tabler Icons图标。它在手机和桌面上都能使用，浅色和深色主题会跟随系统，也可以在菜单里切换。",
+        "仪表盘显示记录总数、本月记录数、人数和标签数，按月统计记录的柱状图，按人分布的环形图（均由Chart.js绘制），以及最近的记录。",
+        "每条记录包含标题、正文、自由标签（会提示已用过的标签）和当时在场的人。列表以卡片形式呈现，支持按标题或正文搜索、按标签和人物筛选，并每页显示6条。",
+        "人物：可以添加（照片可选）并统计相关的片段数；点击某个人就会筛出他的记录。按天查看会汇总某个日期写下的所有内容，并可在确认后删除当天的记录。每个操作都会给出成功或错误提示。",
+        "使用Python和Django 5.1、SQLite、Django模板和Tailwind CSS构建，静态文件由WhiteNoise处理。自定义命令seed_demo会用10位虚构人物和分布在过去一年的48条记录填充日记，线上站点展示的就是这些数据，托管在PythonAnywhere的免费套餐上。",
+      ],
+    },
+    "api-nlw-connect": {
+      summary:
+        "来自Rocketseat NLW Connect的推荐API，使用Node.js和TypeScript：带Zod和Swagger的Fastify、通过Drizzle访问的PostgreSQL，以及用于排行榜和点击计数的Redis。每个人报名后会得到邀请链接，有人通过它加入时排名就会上升。",
+      points: [
+        "这个API是在Rocketseat的NLW Connect（Node.js）活动中做的，实现了一个推荐计划：用户报名活动后获得邀请链接，可以查看点击数、已接受的邀请和排行榜名次。",
+        "一共六条路由：用于报名的POST /subscriptions（推荐人的id为可选）、统计点击并重定向到前端的GET /invites/:subscriberId，以及四个查询：GET /ranking，和/subscribers/:subscriberId/ranking下每位参与者的点击数、邀请数与名次。",
+        "报名信息存放在PostgreSQL，表由Drizzle ORM定义和查询，邮箱唯一：重复报名会返回同一个id。经常变化的数据交给Redis：用sorted set保存每位推荐人的积分，用hash保存每个链接的点击数。",
+        "Fastify使用Zod作为校验器和序列化器：同一份schema既校验请求体、定义响应，又生成/docs上的交互式Swagger文档。同时启用了CORS，方便前端访问API。",
+        "PostgreSQL和Redis通过Docker Compose启动。开发时用tsx运行代码，用tsup构建，项目还配置了Biome。",
+        "为了制作这些图片，我在本地用真实的PostgreSQL和Redis运行了这个API：Swagger文档、curl调用以及Redis和数据库的状态都是真实的，数据为虚构。这个API没有线上版本。",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "用Python实现的眼控鼠标：摄像头通过MediaPipe追踪虹膜，OpenCV绘制关键点，PyAutoGUI移动光标。眨眼即模拟点击。",
+      points: [
+        "这个项目展示了只用一个网络摄像头和计算机视觉，就能不动手地操作电脑。它只有一个脚本main.py，约55行。",
+        "摄像头的每一帧都会先镜像并转成RGB，再由开启了虹膜精细化的MediaPipe Face Mesh返回人脸关键点。474到477号是虹膜关键点，OpenCV会把这些点画在窗口的画面上。",
+        "虹膜位置会乘以屏幕尺寸和速度系数，限制在屏幕边缘内，并与上一个点取平均来平滑，然后由PyAutoGUI移动光标。speed_factor（2.0）和smoothing_factor（0.5）位于文件顶部。",
+        "点击来自眨眼：代码测量左眼眼睑两个点（关键点145和159）之间的垂直距离，低于0.008时PyAutoGUI就点击，并暂停一秒避免重复。",
+        "依赖只有OpenCV、MediaPipe和PyAutoGUI，需要Python 3.6或更高版本。由于项目直接作用于摄像头和光标，这里的图片展示的是代码、参数和流程，而不是界面截图。",
+      ],
+    },
     coachup: {
       summary:
         "面向健身房和私人教练的多租户SaaS：每家都有自己品牌的训练应用，无需应用商店即可安装在Android和iPhone上。按学员人数定价，支持Pix或银行卡付款，并提供7天免费试用。我是联合创始人兼CTO，搭建了整个系统。",
@@ -293,11 +327,14 @@ export const zh: ContentText = {
       ],
     },
     velory: {
-      summary: "EBAC 前端工程师课程的结课项目：带评分、购物车以及含配送和模拟支付结账流程的餐厅目录，使用 React 和 TypeScript。",
+      summary:
+        "EBAC前端工程师课程的毕业项目：用React、TypeScript和Redux Toolkit做的餐厅外卖应用，带购物车和四步结账。数据为虚构，支付为模拟。",
       points: [
-        "课程的最终挑战是把所学的一切整合成一个完整的外卖产品。",
-        "列表展示带分类和评分的餐厅，每家都有菜单。购物车由 Redux Toolkit 管理，数量显示在顶部。",
-        "结账依次经过商品确认、配送地址、模拟银行卡信息和订单确认。数据来自用 Axios 调用的 API，路由使用 React Router。",
+        "课程的最终任务是把所学的一切整合成一个完整的产品。我做了Velory，一个深色风格的外卖单页应用，突出每家餐厅的图片，并提供从手机到桌面的响应式布局。",
+        "首页列出六家虚构餐厅，带有类别、评分、简介和推荐标签。每家餐厅都有独立页面，展示餐厅封面和菜单上的菜品，弹窗中可以查看每道菜的介绍、份量和价格。",
+        "购物车由Redux Toolkit管理：添加、删除、打开和关闭，顶部和侧边栏的数量与总价始终保持最新。",
+        "结账在同一个面板中分四步完成：核对购物车、填写配送信息、填写支付信息、确认订单。这只是模拟：输入框既不校验，也不会发送到任何服务器。",
+        "路由使用React Router，样式使用styled-components，项目基于Vite运行。餐厅数据来自前端内部的数据文件，没有API。我的另一个项目、无障碍插件SeeB也嵌入在网站中。",
       ],
     },
     matemagika: {

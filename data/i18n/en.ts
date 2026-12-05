@@ -3,6 +3,81 @@ import type { ContentText } from "./types";
 /** Long content in English. Lists follow the order of the Portuguese files in data/. */
 export const en: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "A personal diary in Django to record the day's moments, tag who was with you and follow your writing routine with Chart.js charts. It is live on PythonAnywhere, with demo data and light and dark themes.",
+      points: [
+        "Diário de Momentos started as a Django project and was redesigned: a blue and purple palette, a grid-and-gradient background, cards with a wave image and Tabler Icons. It works on phone and desktop and has light and dark themes, which follow the system and can be switched from the menu.",
+        "The dashboard shows the totals of entries, entries this month, people and tags, a bar chart of entries per month and a doughnut chart of the split by person, built with Chart.js, plus the latest entries.",
+        "Each entry has a title, text, free-form tags (with suggestions from the ones already used) and the people who were with you. The list is made of cards, with search by title or text, filters by tag and by person, and pagination six at a time.",
+        "People: signup with an optional photo and a count of moments; clicking a person filters their entries. The day view gathers everything written on a date and lets you delete that day's entries, with confirmation. Every action shows a success or error message.",
+        "Built with Python and Django 5.1 on SQLite, Django templates and Tailwind CSS, with WhiteNoise for static files. A custom command, seed_demo, fills the diary with 10 fictional people and 48 moments spread over the last year, and that is the data the live site shows, on PythonAnywhere's free plan.",
+      ],
+      alts: [
+        "Diário de Momentos dashboard, with the totals, the entries-per-month chart and the split by person",
+        "List of entries as cards, with search and filters",
+        "Entries filtered by the tag rotina",
+        "New entry form, with tags and the people who were with you",
+        "People signup, with photo and moment count",
+        "Day view, with the entries from December 4, 2026",
+        "Dashboard in dark theme",
+        "Entry list in dark theme",
+        "People in dark theme",
+        "Dashboard on a phone",
+        "Entries on a phone",
+        "New entry on a phone",
+        "Dashboard on a phone, dark theme",
+        "People on a phone, dark theme",
+      ],
+      coverAlt: "Diário de Momentos home, with the call to record the moments that matter and the indicators",
+    },
+    "api-nlw-connect": {
+      summary:
+        "Referral API from Rocketseat's NLW Connect, in Node.js and TypeScript: Fastify with Zod and Swagger, PostgreSQL through Drizzle and Redis for the ranking and click counts. Each person signs up, gets an invite link and climbs the ranking when someone joins through it.",
+      points: [
+        "The API was built during NLW Connect (Node.js), a Rocketseat event, and solves a referral program: a person signs up for the event, gets an invite link and follows clicks, accepted invites and ranking position.",
+        "There are six routes: POST /subscriptions to sign up (with the referrer's id, optional), GET /invites/:subscriberId, which counts the click and redirects to the front-end, and four queries: GET /ranking and the totals of clicks, invites and position for each participant, under /subscribers/:subscriberId/ranking.",
+        "Sign-ups live in PostgreSQL, with the table declared and queried through Drizzle ORM and a unique email: signing up again returns the same id. Redis holds what changes all the time: a sorted set with each referrer's points and a hash with each link's clicks.",
+        "Fastify uses Zod as validator and serializer: the same schema validates the body, defines the response and generates the interactive Swagger docs at /docs. CORS is enabled so the front-end can call the API.",
+        "PostgreSQL and Redis start with Docker Compose. In development the code runs with tsx, the build is done with tsup and the project has Biome configured.",
+        "To produce the images I ran the API locally with real PostgreSQL and Redis: the Swagger docs, the curl calls and the Redis and database state are real, with fictional data. The API has no live version.",
+      ],
+      alts: [
+        "API architecture: Fastify, functions, Drizzle with PostgreSQL and ioredis with Redis",
+        "Swagger docs at /docs, with the six routes",
+        "Swagger: POST /subscriptions route with the body and responses",
+        "Swagger: GET /ranking executed, with the real response",
+        "Terminal: two sign-ups with POST /subscriptions, one of them with a referral",
+        "Terminal: access to the invite link with redirect and click total",
+        "Terminal: GET /ranking with the participants and scores",
+        "Terminal: ranking position, invites and clicks of a participant",
+        "Zod validation: route schema and a 400 error for an invalid email",
+        "Redis state (ranking and clicks) and the subscriptions table in PostgreSQL",
+        "server.ts code: Fastify, CORS, Zod, Swagger and the routes",
+        "Code of the function that signs up and scores the referrer",
+        "Code of the ranking function, with Redis and Drizzle",
+        "Docker Compose with PostgreSQL and Redis and the table schema with Drizzle",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "Eye-controlled mouse in Python: the camera tracks the iris with MediaPipe, OpenCV draws the points and PyAutoGUI moves the cursor. Blinking simulates the click.",
+      points: [
+        "The project shows how to control a computer hands-free using just a webcam and computer vision. It is a single script, main.py, with about 55 lines.",
+        "Each camera frame is mirrored and converted to RGB, and MediaPipe Face Mesh, with iris refinement on, returns the face landmarks. Landmarks 474 to 477 are the iris ones, and OpenCV draws those points over the image in a window.",
+        "The iris position is multiplied by the screen size and a speed factor, clamped to the edges and smoothed by averaging with the previous point before PyAutoGUI moves the cursor. The speed_factor (2.0) and smoothing_factor (0.5) sit at the top of the file.",
+        "The click comes from the blink: the code measures the vertical distance between two points of the left eyelid (landmarks 145 and 159). When it drops below 0.008, PyAutoGUI clicks and pauses for a second to avoid repeating.",
+        "The dependencies are just OpenCV, MediaPipe and PyAutoGUI, with Python 3.6 or later. Since the project runs straight on the camera and the cursor, the images here show the code, the parameters and the flow, instead of screenshots of an interface.",
+      ],
+      alts: [
+        "Project flow: from the camera to the cursor, with the movement and click branches",
+        "main.py code: camera, Face Mesh and the function that smooths the movement",
+        "main.py code: the loop that takes the iris to the cursor",
+        "main.py code: the blink becomes a click, plus the OpenCV window",
+        "Code parameters: speed, smoothing, blink threshold and landmarks",
+        "Project README: features, requirements, installation and usage",
+      ],
+    },
     coachup: {
       summary:
         "A multi-tenant SaaS for gyms and personal trainers: each one gets its own branded training app, installable on Android and iPhone with no app store. Plans priced by student count, Pix or card, and a 7-day free trial. I'm the co-founder and CTO and built the whole system.",
@@ -629,15 +704,29 @@ export const en: ContentText = {
     },
     velory: {
       summary:
-        "Final project of EBAC's Front-end Engineer program: a restaurant catalog with ratings, a cart and checkout with delivery and simulated payment, in React and TypeScript.",
+        "Final project of EBAC's Front-end Engineer program: a restaurant delivery app in React, TypeScript and Redux Toolkit, with a cart and a four-step checkout. The data is fictional and the payment is simulated.",
       points: [
-        "The course's final challenge was to bring together everything I had studied into a complete delivery product.",
-        "The listing shows restaurants with category and rating, and each one has its menu. The cart lives in Redux Toolkit, and the counter shows at the top.",
-        "Checkout goes through item review, delivery address, simulated card details and order confirmation. The data comes from an API consumed with Axios, and routing uses React Router.",
+        "The course's final challenge was to bring together everything I had studied into a complete product. I built Velory, a delivery SPA with a dark look, a spotlight on each restaurant's image and a responsive layout, from phone to desktop.",
+        "The home page lists six fictional restaurants, with category, rating, description and a highlight badge. Each one opens its own page, with the restaurant's cover and the menu dishes, and a modal shows the description, serving and price of each dish.",
+        "The cart lives in Redux Toolkit: add, remove, open and close, with the counter and the total always up to date at the top and in the side panel.",
+        "Checkout has four steps in the same panel: cart review, delivery details, payment details and order confirmation. It is a simulation: the fields are neither validated nor sent to any server.",
+        "Routing uses React Router, styling is done with styled-components and the project runs on Vite. The restaurants come from a data file inside the front-end itself, with no API. The SeeB accessibility widget, my other project, is embedded in the site.",
       ],
       alts: [
         "Velory restaurant catalog",
+        "Velory's full home page, with the six restaurants and the footer",
+        "La Dolce Vita Trattoria page, with the cover and the menu dish",
+        "Dish modal, with the description, serving and price",
+        "Side cart with the added item and the total",
+        "Checkout, delivery step: address form",
+        "Checkout, payment step: card details and amount to pay",
+        "Order placed: confirmation screen",
         "Velory on a phone",
+        "Restaurant page on a phone",
+        "Dish modal on a phone",
+        "Cart on a phone",
+        "Delivery step on a phone",
+        "Order confirmation on a phone",
       ],
     },
     matemagika: {

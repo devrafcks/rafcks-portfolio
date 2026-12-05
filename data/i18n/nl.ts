@@ -6,6 +6,40 @@ import type { ContentText } from "./types";
  */
 export const nl: ContentText = {
   projects: {
+    "diario-de-momentos": {
+      summary:
+        "Een persoonlijk dagboek in Django om de momenten van de dag vast te leggen, aan te geven wie erbij was en je schrijfroutine te volgen met Chart.js-grafieken. Het staat live op PythonAnywhere, met demogegevens en een licht en donker thema.",
+      points: [
+        "Diário de Momentos begon als Django-project en is opnieuw ontworpen: een blauw-paars kleurenpalet, een achtergrond met raster en verloop, kaarten met een golfafbeelding en Tabler Icons. Het werkt op telefoon en desktop en heeft een licht en een donker thema, dat het systeem volgt en via het menu te wisselen is.",
+        "Het dashboard toont de totalen van aantekeningen, aantekeningen van deze maand, personen en tags, een staafdiagram van aantekeningen per maand en een donutdiagram van de verdeling per persoon, gemaakt met Chart.js, plus de laatste aantekeningen.",
+        "Elke aantekening heeft een titel, tekst, vrije tags (met suggesties uit de al gebruikte) en de personen die erbij waren. De lijst bestaat uit kaarten, met zoeken op titel of tekst, filters op tag en persoon en paginering per zes.",
+        "Personen: aanmaken met optionele foto en telling van de momenten; klikken op een persoon filtert zijn of haar aantekeningen. De dagweergave bundelt alles wat op een datum is geschreven en laat je de aantekeningen van die dag verwijderen, met bevestiging. Elke actie toont een succes- of foutmelding.",
+        "Gebouwd met Python en Django 5.1 op SQLite, Django-templates en Tailwind CSS, met WhiteNoise voor statische bestanden. Een eigen commando, seed_demo, vult het dagboek met 10 fictieve personen en 48 momenten verspreid over het afgelopen jaar, en die gegevens toont de live site, op het gratis abonnement van PythonAnywhere.",
+      ],
+    },
+    "api-nlw-connect": {
+      summary:
+        "Verwijzings-API uit Rocketseats NLW Connect, in Node.js en TypeScript: Fastify met Zod en Swagger, PostgreSQL via Drizzle en Redis voor de ranglijst en klikteller. Iedereen schrijft zich in, krijgt een uitnodigingslink en stijgt in de ranglijst als iemand via die link binnenkomt.",
+      points: [
+        "De API is gemaakt tijdens NLW Connect (Node.js), een Rocketseat-evenement, en lost een verwijzingsprogramma op: iemand schrijft zich in voor het evenement, krijgt een uitnodigingslink en volgt klikken, geaccepteerde uitnodigingen en positie in de ranglijst.",
+        "Er zijn zes routes: POST /subscriptions om je in te schrijven (met het id van de verwijzer, optioneel), GET /invites/:subscriberId, dat de klik telt en doorverwijst naar de front-end, en vier opvragingen: GET /ranking en de totalen van klikken, uitnodigingen en positie per deelnemer, onder /subscribers/:subscriberId/ranking.",
+        "De inschrijvingen staan in PostgreSQL, met de tabel gedeclareerd en bevraagd via Drizzle ORM en een uniek e-mailadres: wie zich opnieuw inschrijft, krijgt hetzelfde id. Redis bewaart wat voortdurend verandert: een sorted set met de punten van elke verwijzer en een hash met de klikken van elke link.",
+        "Fastify gebruikt Zod als validator en serializer: hetzelfde schema valideert de body, definieert het antwoord en genereert de interactieve Swagger-documentatie op /docs. CORS staat aan zodat de front-end de API kan aanroepen.",
+        "PostgreSQL en Redis starten met Docker Compose. In ontwikkeling draait de code met tsx, de build gebeurt met tsup en het project heeft Biome geconfigureerd.",
+        "Voor de beelden heb ik de API lokaal gedraaid met echte PostgreSQL en Redis: de Swagger-documentatie, de curl-aanroepen en de status van Redis en database zijn echt, met fictieve gegevens. De API heeft geen live versie.",
+      ],
+    },
+    "eye-controlled-mouse": {
+      summary:
+        "Muisbesturing met de ogen in Python: de camera volgt de iris met MediaPipe, OpenCV tekent de punten en PyAutoGUI beweegt de cursor. Knipperen simuleert de klik.",
+      points: [
+        "Het project laat zien hoe je een computer handsfree kunt bedienen met alleen een webcam en computervisie. Het is één script, main.py, van ongeveer 55 regels.",
+        "Elk camerabeeld wordt gespiegeld en naar RGB omgezet, en MediaPipe Face Mesh geeft, met irisverfijning aan, de gezichtspunten terug. De landmarks 474 tot 477 zijn die van de iris, en OpenCV tekent die punten in een venster over het beeld.",
+        "De positie van de iris wordt vermenigvuldigd met de schermgrootte en een snelheidsfactor, begrensd tot de randen en afgevlakt door te middelen met het vorige punt, voordat PyAutoGUI de cursor beweegt. speed_factor (2.0) en smoothing_factor (0.5) staan bovenaan het bestand.",
+        "De klik komt van het knipperen: de code meet de verticale afstand tussen twee punten van het linkeroogleden (landmarks 145 en 159). Zakt die onder 0.008, dan klikt PyAutoGUI en wacht een seconde om herhaling te voorkomen.",
+        "De afhankelijkheden zijn alleen OpenCV, MediaPipe en PyAutoGUI, met Python 3.6 of hoger. Omdat het project rechtstreeks op camera en cursor draait, tonen de beelden hier de code, de parameters en de werking, in plaats van schermafbeeldingen van een interface.",
+      ],
+    },
     coachup: {
       summary:
         "Multi-tenant SaaS voor sportscholen en personal trainers: elk krijgt een eigen trainingsapp in de eigen huisstijl, te installeren op Android en iPhone zonder app store. Prijzen op basis van het aantal leerlingen, Pix of kaart en 7 dagen gratis. Ik ben medeoprichter en CTO en heb het hele systeem gebouwd.",
@@ -296,11 +330,14 @@ export const nl: ContentText = {
       ],
     },
     velory: {
-      summary: "Eindproject van de opleiding Front-end Engineer van EBAC: een restaurantcatalogus met beoordelingen, winkelwagen en afrekenen met bezorging en gesimuleerde betaling, in React en TypeScript.",
+      summary:
+        "Eindproject van het Front-end Engineer-programma van EBAC: een bezorgapp voor restaurants in React, TypeScript en Redux Toolkit, met winkelwagen en checkout in vier stappen. De gegevens zijn fictief en de betaling is gesimuleerd.",
       points: [
-        "De eindopdracht van de cursus was alles wat ik had geleerd samenbrengen in een compleet bezorgproduct.",
-        "De lijst toont restaurants met categorie en beoordeling, en elk heeft zijn menu. De winkelwagen leeft in Redux Toolkit, en de teller staat bovenaan.",
-        "Afrekenen loopt via controle van de artikelen, bezorgadres, gesimuleerde kaartgegevens en orderbevestiging. De data komt uit een API die met Axios wordt aangesproken, en de routing gebruikt React Router.",
+        "De eindopdracht van de cursus was om alles wat ik had geleerd in één compleet product samen te brengen. Ik bouwde Velory, een bezorg-SPA met een donkere look, veel aandacht voor het beeld van elk restaurant en een responsieve layout, van telefoon tot desktop.",
+        "De homepage toont zes fictieve restaurants, met categorie, beoordeling, beschrijving en een uitgelicht-label. Elk restaurant opent een eigen pagina met de omslagfoto en de gerechten van de kaart, en een modal toont beschrijving, portie en prijs van elk gerecht.",
+        "De winkelwagen leeft in Redux Toolkit: toevoegen, verwijderen, openen en sluiten, met teller en totaal altijd up-to-date bovenaan en in het zijpaneel.",
+        "De checkout heeft vier stappen in hetzelfde paneel: winkelwagen controleren, bezorggegevens, betaalgegevens en bevestiging van de bestelling. Het is een simulatie: de velden worden niet gevalideerd en naar geen enkele server gestuurd.",
+        "De routing gebruikt React Router, de styling gebeurt met styled-components en het project draait op Vite. De restaurants komen uit een databestand in de front-end zelf, zonder API. De toegankelijkheidswidget SeeB, mijn andere project, is in de site ingebed.",
       ],
     },
     matemagika: {
