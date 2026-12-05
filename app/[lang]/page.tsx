@@ -18,7 +18,7 @@ const Projects = dynamic(() => import("@/components/sections/Projects").then((mo
 const Contact = dynamic(() => import("@/components/sections/Contact").then((mod) => mod.Contact));
 const Footer = dynamic(() => import("@/components/sections/Footer").then((mod) => mod.Footer));
 
-const featuredIds = ["gatlas", "mirante", "gatelite", "t2", "carretel", "cresce"];
+const featuredIds = ["coachup", "gatlas", "gatelite", "mirante", "t2", "carretel", "cresce"];
 
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;
