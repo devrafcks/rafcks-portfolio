@@ -32,6 +32,7 @@ const bandShots = [
   "blog-01-home",
   "coachup-08-dashboard-visao-geral",
   "voxx",
+  "nlw-01-assistente",
   "junto-d",
   "seeb-hero",
   "gatelite-03-explorar",

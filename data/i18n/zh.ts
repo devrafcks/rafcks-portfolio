@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const zh: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "在 Rocketseat 的 NLW Agents 活动中做的游戏攻略助手：选择游戏，询问策略、配装或技巧，Gemini 的回答会直接显示在页面上。已部署在 GitHub Pages。",
+      points: [
+        "纯 HTML、CSS 和 JavaScript 前端，没有后端：浏览器通过 fetch 和 async/await 直接调用 Gemini API。",
+        "下拉列表提供 10 款游戏，从 Valorant、艾尔登法环到空洞骑士和 Undertale。",
+        "提示词是结构化的：要求回答不超过 500 个字符、不要寒暄，不确定时回答“不知道”，而不是编造。",
+        "调用 gemini-2.0-flash 模型时开启了 Google 搜索，并把当天日期写进提示词，让回答贴合当前版本。",
+        "你使用自己的 Gemini API 密钥，在表单里输入，Markdown 格式的回答会用 showdown.js 转成 HTML。",
+      ],
+    },
+    unibyte: {
+      summary:
+        "文本转进制工具：输入文本，就能看到每个字符的 ASCII 十进制、8 位二进制、十六进制和八进制，也可以把二进制转换回文本。已部署在 Vercel。",
+      points: [
+        "每个字符都会转成 ASCII 码、8 位二进制、十六进制和八进制，使用 charCodeAt 以及 2、16、8 进制的 toString。",
+        "反向转换接受每个字符 8 位、以空格分隔的二进制，并返回文本。",
+        "一键复制二进制结果，结果会逐字符打字般显示出来。",
+        "深色和浅色两种主题，用按钮切换。",
+        "信息卡片讲解二进制、Unicode、文本处理和编码。只用 HTML、CSS 和 JavaScript 完成，没有使用框架。",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "用 Node.js 和 Express 写的 REST API：支持 JWT 注册和登录，并通过令牌保护对 SWAPI 角色的查询。带有 Swagger 交互式文档和 Jest 自动化测试。在本地运行。",
+      points: [
+        "注册与登录：密码以 bcrypt 哈希保存，登录后返回有效期 1 小时的 JWT。",
+        "GET /starwars/character/:id 只有在请求头带令牌时才会响应：没有令牌返回 401，令牌无效返回 403。",
+        "服务从 SWAPI（swapi.dev）获取角色，响应里还带有令牌中的用户信息。",
+        "/api-docs 提供 Swagger UI，包含三个路由，可用 Authorize 按钮填入 Bearer 令牌来测试。",
+        "代码按路由、控制器、服务和中间件分层，使用 ES Modules，并有 Jest 和 Supertest 测试。用户保存在内存中，没有数据库。",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "用 Node.js、Express 和 PostgreSQL 写的用户 REST API：完整的增删改查、Joi 输入校验和统一的错误响应。数据库按 Docker 容器运行来设计。在本地运行。",
+      points: [
+        "在 /api/user 提供增删改查：创建、列表、按 id 查询、更新和删除。",
+        "POST 和 PUT 使用 Joi 校验：名称至少 3 个字符、邮箱格式有效，不符合时返回 400 和错误信息。",
+        "通过 pg 连接池执行参数化查询，users 表在启动时创建（自增 id、唯一邮箱和 created_at）。",
+        "响应格式统一（status、message 和 data），用户不存在返回 404，并有统一的错误中间件。",
+        "用 dotenv 通过环境变量配置，启用 CORS，并按 README 所述使用 Docker 容器里的 PostgreSQL。",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "用 Python 写的命令行系统，用来管理每月订阅，是在 Python Week 2025 上做的。你可以添加、支付和删除订阅，查看每月总额，并生成最近 12 个月的支出图表。数据用 SQLModel 存在 SQLite 中。",
+      points: [
+        "终端菜单有六个选项：添加、删除、查看总金额、查看最近 12 个月的支出、支付和退出。",
+        "保存订阅前会校验日期（dd/mm/aaaa）和金额（Decimal）。",
+        "当月付款不会重复：同一年月已有付款时，系统会提示并且不再记录。",
+        "用 SQLModel 定义 Subscription 和 Payments 两张表，以外键关联，保存在 SQLite 数据库中。删除订阅时，它的付款记录也会一起删除。",
+        "用 matplotlib 画出每月支付总额的折线图，代码分为模型、服务和界面。",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "用Django做的个人日记：记录每天的片段，标记当时和谁在一起，并用Chart.js图表追踪写作习惯。已部署在PythonAnywhere，带有演示数据和浅色、深色主题。",

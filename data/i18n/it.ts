@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const it: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Assistente di meta per videogiochi realizzato al NLW Agents di Rocketseat: scegli il gioco, chiedi di strategia, build o consigli e ricevi la risposta di Gemini direttamente nella pagina. È online su GitHub Pages.",
+      points: [
+        "Front-end puro in HTML, CSS e JavaScript, senza back-end: il browser chiama l'API di Gemini con fetch e async/await.",
+        "Selettore con 10 giochi, da Valorant ed Elden Ring a Hollow Knight e Undertale.",
+        "Il prompt è strutturato: chiede risposte di massimo 500 caratteri, senza saluti, e ordina di dire \"Non lo so\" invece di inventare.",
+        "La ricerca di Google è attiva nella chiamata al modello gemini-2.0-flash e la data di oggi entra nel prompt, così la risposta segue la patch attuale.",
+        "Usi la tua chiave API di Gemini, scritta nel modulo, e la risposta in Markdown diventa HTML con showdown.js.",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Convertitore da testo a sistemi numerici: scrivi un testo e vedi ogni carattere in ASCII decimale, binario a 8 bit, esadecimale e ottale, e puoi anche riconvertire il binario in testo. È online su Vercel.",
+      points: [
+        "Ogni carattere diventa codice ASCII, binario a 8 bit, esadecimale e ottale, con charCodeAt e toString nelle basi 2, 16 e 8.",
+        "Il percorso inverso accetta binario con 8 bit per carattere, separato da spazi, e restituisce il testo.",
+        "Un pulsante copia il binario con un clic e i risultati compaiono scritti carattere per carattere.",
+        "Tema scuro e tema chiaro, con cambio tramite pulsante.",
+        "Schede informative spiegano il sistema binario, Unicode, l'elaborazione del testo e le codifiche. Fatto solo con HTML, CSS e JavaScript, senza framework.",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "API REST in Node.js ed Express con registrazione e login tramite JWT e consultazione dei personaggi della SWAPI protetta da token. Ha documentazione interattiva su Swagger e test automatici con Jest. Gira in locale.",
+      points: [
+        "Registrazione e login: la password è salvata con hash bcrypt e il login restituisce un token JWT valido per 1 ora.",
+        "La rotta GET /starwars/character/:id risponde solo con il token nell'header: senza token arriva 401 e con token non valido 403.",
+        "Il servizio recupera il personaggio dalla SWAPI (swapi.dev) e la risposta contiene anche i dati dell'utente presenti nel token.",
+        "Swagger UI su /api-docs con le tre rotte e il pulsante Authorize per provare con il Bearer token.",
+        "Codice a livelli (rotte, controller, servizio e middleware), ES Modules e test con Jest e Supertest. Gli utenti restano in memoria, senza database.",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "API REST di utenti in Node.js ed Express con PostgreSQL: CRUD completo, validazione dell'input con Joi ed errori standardizzati. Il database è pensato per girare in un container Docker. Gira in locale.",
+      points: [
+        "CRUD su /api/user: creare, elencare, cercare per id, aggiornare ed eliminare.",
+        "Validazione con Joi su POST e PUT: nome di almeno 3 caratteri ed e-mail valida, con stato 400 e il messaggio dell'errore.",
+        "Query parametrizzate con il pool di pg e tabella users creata all'avvio (id seriale, e-mail unica e created_at).",
+        "Risposte nello stesso formato (status, message e data), 404 per utente inesistente e un middleware centrale degli errori.",
+        "Configurazione tramite variabili d'ambiente con dotenv, CORS attivo e PostgreSQL in un container Docker, come descrive il README.",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Sistema da riga di comando in Python per gestire gli abbonamenti mensili, realizzato alla Python Week 2025. Aggiungi, paghi e rimuovi abbonamenti, vedi il totale mensile e generi un grafico delle spese degli ultimi 12 mesi. Dati in SQLite con SQLModel.",
+      points: [
+        "Menu nel terminale con sei opzioni: aggiungere, rimuovere, vedere il valore totale, vedere le spese degli ultimi 12 mesi, pagare e uscire.",
+        "Validazione della data (gg/mm/aaaa) e del valore (Decimal) prima di salvare l'abbonamento.",
+        "Il pagamento del mese non si duplica: se esiste già un pagamento nello stesso mese e anno, il sistema avvisa e non registra.",
+        "SQLModel con le tabelle Subscription e Payments collegate da chiave esterna, in un database SQLite. Rimuovendo un abbonamento si eliminano anche i suoi pagamenti.",
+        "Grafico a linee con matplotlib che mostra il totale pagato per mese, e codice separato in modelli, servizio e interfaccia.",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Un diario personale in Django per registrare i momenti della giornata, segnare chi era con te e seguire la tua routine di scrittura con i grafici di Chart.js. È online su PythonAnywhere, con dati dimostrativi e temi chiaro e scuro.",

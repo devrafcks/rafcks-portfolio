@@ -3,6 +3,120 @@ import type { ContentText } from "./types";
 /** Contenido largo en español. Mismo orden que los archivos de data/. */
 export const es: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Asistente de meta para juegos hecho en el NLW Agents de Rocketseat: eliges el juego, preguntas sobre estrategia, build o consejos y recibes la respuesta de Gemini en la propia página. Está en línea en GitHub Pages.",
+      points: [
+        "Front-end puro en HTML, CSS y JavaScript, sin back-end: el navegador llama a la API de Gemini con fetch y async/await.",
+        "Selector con 10 juegos, de Valorant y Elden Ring a Hollow Knight y Undertale.",
+        "El prompt es estructurado: pide respuestas de hasta 500 caracteres, sin saludo, y manda decir \"No sé\" en vez de inventar.",
+        "La búsqueda de Google queda activada en la llamada al modelo gemini-2.0-flash y la fecha de hoy entra en el prompt, para que la respuesta siga el parche actual.",
+        "Usas tu propia clave de la API de Gemini, escrita en el formulario, y la respuesta en Markdown se convierte en HTML con showdown.js.",
+      ],
+      alts: [
+        "Asistente de Meta con la clave, el juego Elden Ring y la pregunta rellenados",
+        "Formulario vacío del Asistente de Meta, con el logo de NLW",
+        "Tarjeta: cómo funciona, en cuatro pasos, del juego elegido a la respuesta",
+        "Tarjeta: los 10 juegos del selector y las reglas del prompt",
+        "Código de la llamada a Gemini, con el prompt estructurado y la búsqueda de Google activada",
+        "Asistente de Meta en el móvil",
+        "Asistente de Meta en el móvil, con el formulario rellenado",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Conversor de texto a sistemas numéricos: escribes un texto y ves cada carácter en ASCII decimal, binario de 8 bits, hexadecimal y octal, y también conviertes binario de vuelta a texto. Está en línea en Vercel.",
+      points: [
+        "Cada carácter se convierte en código ASCII, binario de 8 bits, hexadecimal y octal, con charCodeAt y toString en las bases 2, 16 y 8.",
+        "El camino de vuelta acepta binario con 8 bits por carácter, separado por espacios, y devuelve el texto.",
+        "Botón para copiar el binario con un clic, y los resultados aparecen escritos carácter a carácter.",
+        "Tema oscuro y tema claro, con cambio por botón.",
+        "Tarjetas de apoyo explican el sistema binario, Unicode, el procesamiento de texto y las codificaciones. Hecho solo con HTML, CSS y JavaScript, sin framework.",
+      ],
+      alts: [
+        "UniByte en tema oscuro, con el texto convertido a ASCII, binario y otras bases",
+        "UniByte en tema claro, con el texto convertido",
+        "Página completa de UniByte, con la conversión de binario a texto y las tarjetas de información",
+        "Tarjeta: una letra en cuatro representaciones, con las expresiones del script",
+        "Código de la función converter()",
+        "UniByte en el móvil, con el texto convertido",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "API REST en Node.js y Express con registro y login por JWT y consulta de personajes de SWAPI protegida por token. Tiene documentación interactiva en Swagger y pruebas automatizadas con Jest. Se ejecuta en local.",
+      points: [
+        "Registro y login: la contraseña se guarda con hash de bcrypt y el login devuelve un token JWT con validez de 1 hora.",
+        "La ruta GET /starwars/character/:id solo responde con el token en la cabecera: sin token llega 401 y con token inválido, 403.",
+        "El servicio busca el personaje en SWAPI (swapi.dev) y la respuesta trae también los datos del usuario que están en el token.",
+        "Swagger UI en /api-docs con las tres rutas y el botón Authorize para probar con el Bearer token.",
+        "Código en capas (rutas, controllers, servicio y middleware), ES Modules y pruebas con Jest y Supertest. Los usuarios quedan en memoria, sin base de datos.",
+      ],
+      alts: [
+        "Arquitectura de la API: Express, rutas de autenticación y de personajes, middleware JWT y la SWAPI",
+        "Documentación de Swagger en /api-docs, con las tres rutas",
+        "Swagger: POST /auth/register ejecutado, con la respuesta 201",
+        "Swagger: POST /auth/login ejecutado, con la respuesta 200",
+        "Swagger: ventana Authorize con el Bearer token",
+        "Swagger: GET /starwars/character/1 ejecutado, con los datos de Luke Skywalker",
+        "Terminal: registro de usuario y error al repetir el usuario",
+        "Terminal: login y token JWT",
+        "Terminal: ruta protegida sin token y con token inválido",
+        "Terminal: personaje de la SWAPI con el token en la cabecera",
+        "Terminal: errores de login y de registro incompleto",
+        "Terminal: pruebas automatizadas con Jest pasando",
+        "Código del authController: hash con bcrypt y token JWT",
+        "Código del middleware de autenticación con jwt.verify",
+        "Código de la ruta protegida, del controller y del servicio que consulta la SWAPI",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "API REST de usuarios en Node.js y Express con PostgreSQL: CRUD completo, validación de entrada con Joi y errores estandarizados. La base de datos se pensó para correr en un contenedor Docker. Se ejecuta en local.",
+      points: [
+        "CRUD en /api/user: crear, listar, buscar por id, actualizar y eliminar.",
+        "Validación con Joi en el POST y en el PUT: nombre con al menos 3 caracteres y correo válido, con estado 400 y el mensaje del error.",
+        "Consultas parametrizadas con el pool de pg y la tabla users creada al iniciar (id serial, correo único y created_at).",
+        "Respuestas con el mismo formato (status, message y data), 404 para usuario inexistente y un middleware central de errores.",
+        "Configuración por variables de entorno con dotenv, CORS activado y PostgreSQL en un contenedor Docker, como describe el README.",
+      ],
+      alts: [
+        "Arquitectura de la API: Express, validación con Joi, controllers, models, pool de pg y PostgreSQL",
+        "Los cinco endpoints del CRUD de usuarios, con la indicación de validación Joi",
+        "Terminal: dos usuarios creados con POST /api/user",
+        "Terminal: GET /api/user listando los usuarios",
+        "Terminal: búsqueda por id y actualización con PUT",
+        "Terminal: validación con Joi (400) y usuario inexistente (404)",
+        "Terminal: DELETE de un usuario y la lista después de eliminar",
+        "psql: la tabla users con los datos y la estructura de la tabla",
+        "Código de las rutas y del validador con Joi",
+        "Código del userModel, con las consultas parametrizadas",
+        "Código de index.js: CORS, JSON, rutas, errores y creación de la tabla",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Sistema de línea de comandos en Python para controlar suscripciones mensuales, hecho en la Python Week 2025. Registras, pagas y eliminas suscripciones, ves el total mensual y generas un gráfico de los gastos de los últimos 12 meses. Datos en SQLite con SQLModel.",
+      points: [
+        "Menú en la terminal con seis opciones: añadir, eliminar, ver el valor total, ver los gastos de los últimos 12 meses, pagar y salir.",
+        "Validación de la fecha (dd/mm/aaaa) y del valor (Decimal) antes de guardar la suscripción.",
+        "El pago del mes no se duplica: si ya existe un pago del mismo mes y año, el sistema avisa y no lo registra.",
+        "SQLModel con las tablas Subscription y Payments unidas por clave foránea, en una base SQLite. Al eliminar una suscripción, sus pagos se eliminan juntos.",
+        "Gráfico de líneas con matplotlib que muestra el total pagado por mes, y el código separado en modelos, servicio e interfaz.",
+      ],
+      alts: [
+        "Arquitectura: menú en la terminal, interfaz, servicio, SQLModel con SQLite y gráfico de matplotlib",
+        "Terminal: añadiendo una suscripción y rechazando una fecha inválida",
+        "Terminal: más suscripciones y el valor total mensual",
+        "Terminal: pagando una suscripción y el aviso de pago ya registrado en el mes",
+        "Gráfico de matplotlib con el total pagado por mes en los últimos 12 meses",
+        "Terminal: eliminando una suscripción y comprobando el nuevo total",
+        "Código de los modelos Subscription y Payments y de la creación de la base",
+        "Código de la función de añadir suscripción, con validación de fecha y valor",
+        "Código del pago, que no se duplica en el mismo mes",
+        "Código del servicio: total mensual y datos del gráfico",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Diario personal en Django para registrar los momentos del día, marcar quién estaba contigo y seguir tu rutina de escritura con gráficos de Chart.js. Está en línea en PythonAnywhere, con datos de demostración y tema claro y oscuro.",

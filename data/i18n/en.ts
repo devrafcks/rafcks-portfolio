@@ -3,6 +3,120 @@ import type { ContentText } from "./types";
 /** Long content in English. Lists follow the order of the Portuguese files in data/. */
 export const en: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Game meta assistant built at Rocketseat's NLW Agents: you pick a game, ask about strategy, builds or tips, and get Gemini's answer right on the page. It is live on GitHub Pages.",
+      points: [
+        "Plain HTML, CSS and JavaScript front end with no back end: the browser calls the Gemini API with fetch and async/await.",
+        "Selector with 10 games, from Valorant and Elden Ring to Hollow Knight and Undertale.",
+        "The prompt is structured: it asks for answers of up to 500 characters, with no greeting, and tells the model to say \"I don't know\" instead of making things up.",
+        "Google search is turned on in the call to the gemini-2.0-flash model and today's date goes into the prompt, so the answer follows the current patch.",
+        "You use your own Gemini API key, typed into the form, and the Markdown answer becomes HTML with showdown.js.",
+      ],
+      alts: [
+        "Meta Assistant with the key, the game Elden Ring and the question filled in",
+        "Empty Meta Assistant form, with the NLW logo",
+        "Card: how it works, in four steps, from the chosen game to the answer",
+        "Card: the 10 games in the selector and the prompt rules",
+        "Code of the Gemini call, with the structured prompt and Google search on",
+        "Meta Assistant on a phone",
+        "Meta Assistant on a phone, with the form filled in",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Text to numeral systems converter: you type some text and see each character as decimal ASCII, 8-bit binary, hexadecimal and octal, and you can also convert binary back to text. It is live on Vercel.",
+      points: [
+        "Each character becomes an ASCII code, 8-bit binary, hexadecimal and octal, using charCodeAt and toString in bases 2, 16 and 8.",
+        "The way back accepts binary with 8 bits per character, separated by spaces, and returns the text.",
+        "A button copies the binary with one click, and the results appear typed out, character by character.",
+        "Dark and light themes, switched with a button.",
+        "Info cards explain the binary system, Unicode, text processing and encodings. Built with just HTML, CSS and JavaScript, no framework.",
+      ],
+      alts: [
+        "UniByte in dark theme, with the text converted to ASCII, binary and other bases",
+        "UniByte in light theme, with the text converted",
+        "Full UniByte page, with the binary to text conversion and the info cards",
+        "Card: one letter in four representations, with the script's expressions",
+        "Code of the converter() function",
+        "UniByte on a phone, with the text converted",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "REST API in Node.js and Express with JWT sign-up and login and token-protected lookup of SWAPI characters. It has interactive Swagger docs and automated tests with Jest. Runs locally.",
+      points: [
+        "Sign-up and login: the password is stored as a bcrypt hash and login returns a JWT valid for 1 hour.",
+        "The GET /starwars/character/:id route only answers with the token in the header: no token gives 401 and an invalid token gives 403.",
+        "The service fetches the character from SWAPI (swapi.dev) and the response also carries the user data from the token.",
+        "Swagger UI at /api-docs with the three routes and the Authorize button to test with the Bearer token.",
+        "Layered code (routes, controllers, service and middleware), ES Modules and tests with Jest and Supertest. Users are kept in memory, no database.",
+      ],
+      alts: [
+        "API architecture: Express, auth and character routes, JWT middleware and SWAPI",
+        "Swagger docs at /api-docs, with the three routes",
+        "Swagger: POST /auth/register executed, with the 201 response",
+        "Swagger: POST /auth/login executed, with the 200 response",
+        "Swagger: Authorize dialog with the Bearer token",
+        "Swagger: GET /starwars/character/1 executed, with Luke Skywalker's data",
+        "Terminal: user sign-up and the error when repeating the user",
+        "Terminal: login and JWT token",
+        "Terminal: protected route with no token and with an invalid token",
+        "Terminal: SWAPI character with the token in the header",
+        "Terminal: login errors and incomplete sign-up",
+        "Terminal: automated Jest tests passing",
+        "authController code: bcrypt hash and JWT token",
+        "Authentication middleware code with jwt.verify",
+        "Code of the protected route, the controller and the service that queries SWAPI",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "REST API for users in Node.js and Express with PostgreSQL: full CRUD, input validation with Joi and standardized errors. The database was designed to run in a Docker container. Runs locally.",
+      points: [
+        "CRUD at /api/user: create, list, get by id, update and delete.",
+        "Joi validation on POST and PUT: name with at least 3 characters and a valid email, with a 400 status and the error message.",
+        "Parameterized queries with the pg pool and the users table created at startup (serial id, unique email and created_at).",
+        "Responses in the same format (status, message and data), 404 for a missing user and a central error middleware.",
+        "Configuration through environment variables with dotenv, CORS enabled and PostgreSQL in a Docker container, as the README describes.",
+      ],
+      alts: [
+        "API architecture: Express, Joi validation, controllers, models, pg pool and PostgreSQL",
+        "The five endpoints of the user CRUD, with the Joi validation flag",
+        "Terminal: two users created with POST /api/user",
+        "Terminal: GET /api/user listing the users",
+        "Terminal: get by id and update with PUT",
+        "Terminal: Joi validation (400) and missing user (404)",
+        "Terminal: DELETE of a user and the list after the deletion",
+        "psql: the users table with the data and the table structure",
+        "Code of the routes and the Joi validator",
+        "Code of the userModel, with parameterized queries",
+        "Code of index.js: CORS, JSON, routes, errors and table creation",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Command-line system in Python to track monthly subscriptions, built at Python Week 2025. You add, pay and remove subscriptions, see the monthly total and generate a chart of the last 12 months of spending. Data in SQLite with SQLModel.",
+      points: [
+        "Terminal menu with six options: add, remove, see the total value, see the last 12 months of spending, pay and quit.",
+        "Date (dd/mm/yyyy) and value (Decimal) validation before saving the subscription.",
+        "The monthly payment does not duplicate: if a payment already exists for the same month and year, the system warns and does not record it.",
+        "SQLModel with the Subscription and Payments tables linked by a foreign key, in a SQLite database. Removing a subscription removes its payments too.",
+        "Line chart with matplotlib showing the total paid per month, and the code split into models, service and interface.",
+      ],
+      alts: [
+        "Architecture: terminal menu, interface, service, SQLModel with SQLite and the matplotlib chart",
+        "Terminal: adding a subscription and refusing an invalid date",
+        "Terminal: more subscriptions and the monthly total",
+        "Terminal: paying a subscription and the warning that the month's payment is already recorded",
+        "Matplotlib chart with the total paid per month over the last 12 months",
+        "Terminal: removing a subscription and checking the new total",
+        "Code of the Subscription and Payments models and the database creation",
+        "Code of the add-subscription function, with date and value validation",
+        "Code of the payment, which does not duplicate within a month",
+        "Service code: monthly total and chart data",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "A personal diary in Django to record the day's moments, tag who was with you and follow your writing routine with Chart.js charts. It is live on PythonAnywhere, with demo data and light and dark themes.",

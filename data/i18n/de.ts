@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const de: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Meta-Assistent für Spiele, entstanden beim NLW Agents von Rocketseat: Du wählst ein Spiel, fragst nach Strategie, Build oder Tipps und bekommst die Antwort von Gemini direkt auf der Seite. Live auf GitHub Pages.",
+      points: [
+        "Reines Front-end in HTML, CSS und JavaScript, ohne Back-end: Der Browser ruft die Gemini-API mit fetch und async/await auf.",
+        "Auswahl mit 10 Spielen, von Valorant und Elden Ring bis Hollow Knight und Undertale.",
+        "Der Prompt ist strukturiert: Er verlangt Antworten mit höchstens 500 Zeichen, ohne Begrüßung, und weist das Modell an, \"Weiß ich nicht\" zu sagen, statt etwas zu erfinden.",
+        "Die Google-Suche ist im Aufruf des Modells gemini-2.0-flash eingeschaltet und das heutige Datum steht im Prompt, damit die Antwort zum aktuellen Patch passt.",
+        "Du nutzt Deinen eigenen Gemini-API-Schlüssel, den Du ins Formular tippst, und die Antwort in Markdown wird mit showdown.js zu HTML.",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Konverter von Text in Zahlensysteme: Du tippst einen Text und siehst jedes Zeichen als ASCII-Dezimalzahl, 8-Bit-Binärzahl, Hexadezimal und Oktal, und kannst Binärzahlen auch zurück in Text umwandeln. Live auf Vercel.",
+      points: [
+        "Jedes Zeichen wird zu ASCII-Code, 8-Bit-Binärzahl, Hexadezimal und Oktal, mit charCodeAt und toString zur Basis 2, 16 und 8.",
+        "Der Rückweg nimmt Binärzahlen mit 8 Bit pro Zeichen, durch Leerzeichen getrennt, und liefert den Text.",
+        "Ein Button kopiert die Binärzahl mit einem Klick, und die Ergebnisse erscheinen Zeichen für Zeichen wie getippt.",
+        "Dunkles und helles Theme, per Button umschaltbar.",
+        "Info-Karten erklären das Binärsystem, Unicode, Textverarbeitung und Kodierungen. Nur mit HTML, CSS und JavaScript gebaut, ohne Framework.",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "REST-API mit Node.js und Express, mit Registrierung und Login per JWT und tokengeschütztem Abruf von SWAPI-Figuren. Mit interaktiver Swagger-Dokumentation und automatisierten Tests mit Jest. Läuft lokal.",
+      points: [
+        "Registrierung und Login: Das Passwort wird als bcrypt-Hash gespeichert, und der Login liefert ein JWT, das 1 Stunde gültig ist.",
+        "Die Route GET /starwars/character/:id antwortet nur mit Token im Header: ohne Token kommt 401, mit ungültigem Token 403.",
+        "Der Service holt die Figur von der SWAPI (swapi.dev), und die Antwort enthält auch die Nutzerdaten aus dem Token.",
+        "Swagger UI unter /api-docs mit den drei Routen und dem Authorize-Button zum Testen mit dem Bearer-Token.",
+        "Code in Schichten (Routen, Controller, Service und Middleware), ES Modules und Tests mit Jest und Supertest. Die Nutzer liegen im Speicher, ohne Datenbank.",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "REST-API für Nutzer mit Node.js, Express und PostgreSQL: vollständiges CRUD, Eingabevalidierung mit Joi und einheitliche Fehler. Die Datenbank ist für den Betrieb in einem Docker-Container gedacht. Läuft lokal.",
+      points: [
+        "CRUD unter /api/user: anlegen, auflisten, nach ID abrufen, aktualisieren und löschen.",
+        "Joi-Validierung bei POST und PUT: Name mit mindestens 3 Zeichen und gültige E-Mail, mit Status 400 und der Fehlermeldung.",
+        "Parametrisierte Abfragen über den pg-Pool und die Tabelle users, die beim Start angelegt wird (serielle ID, eindeutige E-Mail und created_at).",
+        "Antworten im gleichen Format (status, message und data), 404 für nicht vorhandene Nutzer und eine zentrale Fehler-Middleware.",
+        "Konfiguration über Umgebungsvariablen mit dotenv, CORS aktiviert und PostgreSQL im Docker-Container, wie im README beschrieben.",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Kommandozeilenprogramm in Python zur Verwaltung monatlicher Abos, entstanden bei der Python Week 2025. Du legst Abos an, bezahlst und entfernst sie, siehst die monatliche Summe und erzeugst ein Diagramm der Ausgaben der letzten 12 Monate. Daten in SQLite mit SQLModel.",
+      points: [
+        "Terminal-Menü mit sechs Optionen: hinzufügen, entfernen, Gesamtwert ansehen, Ausgaben der letzten 12 Monate ansehen, bezahlen und beenden.",
+        "Prüfung von Datum (TT/MM/JJJJ) und Betrag (Decimal), bevor das Abo gespeichert wird.",
+        "Die Monatszahlung wird nicht doppelt gebucht: Gibt es im selben Monat und Jahr schon eine Zahlung, warnt das System und bucht nicht.",
+        "SQLModel mit den Tabellen Subscription und Payments, per Fremdschlüssel verbunden, in einer SQLite-Datenbank. Beim Entfernen eines Abos verschwinden auch seine Zahlungen.",
+        "Liniendiagramm mit matplotlib für die pro Monat gezahlte Summe, und der Code ist in Modelle, Service und Oberfläche getrennt.",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Ein persönliches Tagebuch in Django, um die Momente des Tages festzuhalten, zu markieren, wer dabei war, und die Schreibroutine mit Chart.js-Diagrammen zu verfolgen. Es ist auf PythonAnywhere online, mit Demodaten sowie hellem und dunklem Design.",

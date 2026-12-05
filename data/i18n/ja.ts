@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const ja: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "RocketseatのNLW Agentsで作った、ゲーム向けのメタアシスタント。ゲームを選び、戦略やビルド、コツを質問すると、GeminiのAIの回答がそのままページに表示されます。GitHub Pagesで公開中です。",
+      points: [
+        "HTML、CSS、JavaScriptだけのフロントエンドで、バックエンドはありません。ブラウザがfetchとasync/awaitでGemini APIを呼び出します。",
+        "VALORANTやエルデンリングからHollow Knight、Undertaleまで、10本のゲームから選べます。",
+        "プロンプトは構造化されていて、500文字以内、あいさつなしで答えるよう求め、分からないときは作り話をせず「分かりません」と答えさせます。",
+        "gemini-2.0-flashモデルの呼び出しではGoogle検索を有効にし、今日の日付もプロンプトに入れて、現行パッチに沿った回答にします。",
+        "あなた自身のGemini APIキーをフォームに入力して使い、Markdownの回答はshowdown.jsでHTMLに変換されます。",
+      ],
+    },
+    unibyte: {
+      summary:
+        "テキストを各種の進数に変換するツール。テキストを入力すると、1文字ごとにASCII十進数、8ビットの2進数、16進数、8進数が表示され、2進数をテキストに戻すこともできます。Vercelで公開中です。",
+      points: [
+        "1文字ごとにASCIIコード、8ビットの2進数、16進数、8進数に変換します。charCodeAtと、2・16・8進のtoStringを使っています。",
+        "逆方向では、1文字8ビットでスペース区切りの2進数を入力すると、テキストに戻せます。",
+        "ボタン1つで2進数をコピーでき、結果は1文字ずつ入力されるように表示されます。",
+        "ダークテーマとライトテーマをボタンで切り替えられます。",
+        "2進数、Unicode、テキスト処理、文字コードを説明する解説カードつき。フレームワークなしで、HTML、CSS、JavaScriptだけで作りました。",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "Node.jsとExpressで作ったREST API。JWTによる登録とログイン、トークンで保護されたSWAPIキャラクターの取得を備えます。Swaggerの対話型ドキュメントとJestの自動テストつき。ローカルで動かします。",
+      points: [
+        "登録とログイン。パスワードはbcryptのハッシュで保存され、ログインすると有効期限1時間のJWTが返ります。",
+        "GET /starwars/character/:id は、ヘッダーにトークンがあるときだけ応答します。トークンなしは401、無効なトークンは403です。",
+        "サービスがSWAPI（swapi.dev）からキャラクターを取得し、レスポンスにはトークンに入っているユーザー情報も含まれます。",
+        "/api-docsのSwagger UIに3つのルートがあり、Authorizeボタンでベアラートークンを使って試せます。",
+        "ルート、コントローラー、サービス、ミドルウェアに分けた構成で、ES ModulesとJest・Supertestのテストつき。ユーザーはデータベースなしでメモリ上に保持します。",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "Node.jsとExpress、PostgreSQLで作ったユーザー管理のREST API。CRUD一式、Joiによる入力検証、統一されたエラー応答を備えます。データベースはDockerコンテナで動かす想定です。ローカルで動かします。",
+      points: [
+        "/api/userでCRUD：作成、一覧、ID取得、更新、削除ができます。",
+        "POSTとPUTでJoiによる検証：名前は3文字以上、メールは有効な形式で、違反すると400とエラーメッセージを返します。",
+        "pgのプールによるパラメータ化クエリで、usersテーブルは起動時に作られます（連番ID、一意のメール、created_at）。",
+        "レスポンスは同じ形式（status、message、data）で、存在しないユーザーは404、エラーは共通のミドルウェアで処理します。",
+        "dotenvの環境変数で設定し、CORSを有効化。READMEのとおり、PostgreSQLはDockerコンテナで動かす想定です。",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "月額サブスクリプションを管理する、Pythonのコマンドラインシステム。Python Week 2025で作りました。サブスクの登録、支払い、削除、月額の合計確認、直近12か月の支出グラフの作成ができます。データはSQLModelでSQLiteに保存します。",
+      points: [
+        "ターミナルのメニューは6項目：追加、削除、合計金額の確認、直近12か月の支出、支払い、終了。",
+        "サブスクを保存する前に、日付（dd/mm/aaaa）と金額（Decimal）を検証します。",
+        "月の支払いは重複しません。同じ年月の支払いがすでにあれば、警告して記録しません。",
+        "SQLiteデータベース上で、SQLModelのSubscriptionとPaymentsを外部キーでつなぎます。サブスクを削除すると、その支払いも一緒に消えます。",
+        "matplotlibで月ごとの支払い合計を折れ線グラフにし、コードはモデル、サービス、インターフェースに分けています。",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Djangoで作った個人用の日記。その日の出来事を記録し、一緒にいた人をタグ付けし、Chart.jsのグラフで書く習慣を確認できます。PythonAnywhereで公開中で、デモデータとライト・ダークテーマがあります。",

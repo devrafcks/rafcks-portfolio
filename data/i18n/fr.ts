@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const fr: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Assistant de méta pour jeux vidéo, réalisé au NLW Agents de Rocketseat : tu choisis le jeu, tu poses une question sur la stratégie, le build ou une astuce, et tu reçois la réponse de Gemini directement sur la page. En ligne sur GitHub Pages.",
+      points: [
+        "Front-end pur en HTML, CSS et JavaScript, sans back-end : le navigateur appelle l'API Gemini avec fetch et async/await.",
+        "Sélecteur de 10 jeux, de Valorant et Elden Ring à Hollow Knight et Undertale.",
+        "Le prompt est structuré : il demande des réponses de 500 caractères au maximum, sans salutation, et ordonne de dire « Je ne sais pas » plutôt que d'inventer.",
+        "La recherche Google est activée dans l'appel au modèle gemini-2.0-flash et la date du jour entre dans le prompt, pour que la réponse suive le patch actuel.",
+        "Tu utilises ta propre clé d'API Gemini, saisie dans le formulaire, et la réponse en Markdown devient du HTML avec showdown.js.",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Convertisseur de texte vers des systèmes de numération : tu saisis un texte et tu vois chaque caractère en ASCII décimal, binaire sur 8 bits, hexadécimal et octal, et tu peux aussi reconvertir du binaire en texte. En ligne sur Vercel.",
+      points: [
+        "Chaque caractère devient un code ASCII, du binaire sur 8 bits, de l'hexadécimal et de l'octal, avec charCodeAt et toString en bases 2, 16 et 8.",
+        "Le chemin inverse accepte du binaire à 8 bits par caractère, séparé par des espaces, et renvoie le texte.",
+        "Un bouton copie le binaire en un clic, et les résultats s'affichent comme tapés, caractère par caractère.",
+        "Thème sombre et thème clair, avec bascule par bouton.",
+        "Des cartes d'information expliquent le système binaire, Unicode, le traitement du texte et les encodages. Fait uniquement en HTML, CSS et JavaScript, sans framework.",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "API REST en Node.js et Express avec inscription et connexion par JWT et consultation des personnages de la SWAPI protégée par jeton. Documentation Swagger interactive et tests automatisés avec Jest. Tourne en local.",
+      points: [
+        "Inscription et connexion : le mot de passe est stocké avec un hash bcrypt et la connexion renvoie un JWT valable 1 heure.",
+        "La route GET /starwars/character/:id ne répond qu'avec le jeton dans l'en-tête : sans jeton, 401 ; avec un jeton invalide, 403.",
+        "Le service récupère le personnage sur la SWAPI (swapi.dev) et la réponse contient aussi les données de l'utilisateur présentes dans le jeton.",
+        "Swagger UI sur /api-docs avec les trois routes et le bouton Authorize pour tester avec le Bearer token.",
+        "Code en couches (routes, contrôleurs, service et middleware), ES Modules et tests avec Jest et Supertest. Les utilisateurs sont gardés en mémoire, sans base de données.",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "API REST d'utilisateurs en Node.js et Express avec PostgreSQL : CRUD complet, validation des entrées avec Joi et erreurs standardisées. La base est prévue pour tourner dans un conteneur Docker. Tourne en local.",
+      points: [
+        "CRUD sur /api/user : créer, lister, chercher par id, mettre à jour et supprimer.",
+        "Validation avec Joi sur le POST et le PUT : nom d'au moins 3 caractères et e-mail valide, avec le statut 400 et le message d'erreur.",
+        "Requêtes paramétrées avec le pool pg et table users créée au démarrage (id serial, e-mail unique et created_at).",
+        "Réponses au même format (status, message et data), 404 pour un utilisateur inexistant et un middleware central d'erreurs.",
+        "Configuration par variables d'environnement avec dotenv, CORS activé et PostgreSQL dans un conteneur Docker, comme le décrit le README.",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Système en ligne de commande en Python pour suivre les abonnements mensuels, réalisé à la Python Week 2025. Tu ajoutes, paies et supprimes des abonnements, tu vois le total mensuel et tu génères un graphique des dépenses des 12 derniers mois. Données dans SQLite avec SQLModel.",
+      points: [
+        "Menu dans le terminal avec six options : ajouter, supprimer, voir le total, voir les dépenses des 12 derniers mois, payer et quitter.",
+        "Validation de la date (jj/mm/aaaa) et du montant (Decimal) avant d'enregistrer l'abonnement.",
+        "Le paiement du mois n'est pas dupliqué : s'il existe déjà un paiement pour le même mois et la même année, le système prévient et n'enregistre pas.",
+        "SQLModel avec les tables Subscription et Payments reliées par une clé étrangère, dans une base SQLite. Supprimer un abonnement supprime aussi ses paiements.",
+        "Graphique en courbe avec matplotlib montrant le total payé par mois, et un code séparé en modèles, service et interface.",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Un journal personnel en Django pour noter les moments de la journée, indiquer qui était avec vous et suivre votre routine d'écriture avec des graphiques Chart.js. Il est en ligne sur PythonAnywhere, avec des données de démonstration et des thèmes clair et sombre.",

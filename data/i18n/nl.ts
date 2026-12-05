@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const nl: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Meta-assistent voor games, gemaakt tijdens de NLW Agents van Rocketseat: je kiest een game, vraagt naar strategie, builds of tips en krijgt het antwoord van Gemini direct op de pagina. Live op GitHub Pages.",
+      points: [
+        "Pure front-end in HTML, CSS en JavaScript, zonder back-end: de browser roept de Gemini-API aan met fetch en async/await.",
+        "Keuzelijst met 10 games, van Valorant en Elden Ring tot Hollow Knight en Undertale.",
+        "De prompt is gestructureerd: hij vraagt antwoorden van maximaal 500 tekens, zonder begroeting, en laat het model \"Ik weet het niet\" zeggen in plaats van iets te verzinnen.",
+        "Google Zoeken staat aan in de aanroep van het model gemini-2.0-flash en de datum van vandaag zit in de prompt, zodat het antwoord de huidige patch volgt.",
+        "Je gebruikt je eigen Gemini-API-sleutel, die je in het formulier typt, en het Markdown-antwoord wordt met showdown.js omgezet naar HTML.",
+      ],
+    },
+    unibyte: {
+      summary:
+        "Converter van tekst naar getalsystemen: je typt een tekst en ziet elk teken als decimale ASCII, 8-bits binair, hexadecimaal en octaal, en je kunt binair ook terugzetten naar tekst. Live op Vercel.",
+      points: [
+        "Elk teken wordt een ASCII-code, 8-bits binair, hexadecimaal en octaal, met charCodeAt en toString in grondtal 2, 16 en 8.",
+        "De weg terug accepteert binair met 8 bits per teken, gescheiden door spaties, en geeft de tekst terug.",
+        "Een knop kopieert het binaire resultaat met één klik en de resultaten verschijnen teken voor teken, alsof ze worden getypt.",
+        "Donker en licht thema, om te wisselen met een knop.",
+        "Infokaarten leggen het binaire stelsel, Unicode, tekstverwerking en coderingen uit. Alleen met HTML, CSS en JavaScript gemaakt, zonder framework.",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "REST-API in Node.js en Express met registratie en login via JWT en een met een token beveiligde opvraag van SWAPI-personages. Met interactieve Swagger-documentatie en geautomatiseerde tests met Jest. Draait lokaal.",
+      points: [
+        "Registratie en login: het wachtwoord wordt als bcrypt-hash opgeslagen en de login geeft een JWT terug die 1 uur geldig is.",
+        "De route GET /starwars/character/:id antwoordt alleen met het token in de header: zonder token volgt 401 en met een ongeldig token 403.",
+        "De service haalt het personage op bij SWAPI (swapi.dev) en het antwoord bevat ook de gebruikersgegevens uit het token.",
+        "Swagger UI op /api-docs met de drie routes en de knop Authorize om te testen met het Bearer-token.",
+        "Code in lagen (routes, controllers, service en middleware), ES Modules en tests met Jest en Supertest. Gebruikers staan in het geheugen, zonder database.",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "REST-API voor gebruikers in Node.js en Express met PostgreSQL: volledige CRUD, invoervalidatie met Joi en gestandaardiseerde fouten. De database is bedoeld om in een Docker-container te draaien. Draait lokaal.",
+      points: [
+        "CRUD op /api/user: aanmaken, lijst, ophalen op id, bijwerken en verwijderen.",
+        "Joi-validatie bij POST en PUT: naam van minstens 3 tekens en een geldig e-mailadres, met status 400 en de foutmelding.",
+        "Geparametriseerde queries met de pg-pool en de tabel users, die bij het opstarten wordt aangemaakt (serieel id, uniek e-mailadres en created_at).",
+        "Antwoorden in hetzelfde formaat (status, message en data), 404 voor een onbekende gebruiker en een centrale foutmiddleware.",
+        "Configuratie via omgevingsvariabelen met dotenv, CORS aan en PostgreSQL in een Docker-container, zoals de README beschrijft.",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "Opdrachtregelsysteem in Python om maandelijkse abonnementen bij te houden, gemaakt tijdens de Python Week 2025. Je voegt abonnementen toe, betaalt en verwijdert ze, ziet het maandtotaal en maakt een grafiek van de uitgaven van de laatste 12 maanden. Gegevens in SQLite met SQLModel.",
+      points: [
+        "Terminalmenu met zes opties: toevoegen, verwijderen, totaalbedrag bekijken, uitgaven van de laatste 12 maanden bekijken, betalen en afsluiten.",
+        "Validatie van de datum (dd/mm/jjjj) en het bedrag (Decimal) voordat het abonnement wordt opgeslagen.",
+        "De maandbetaling wordt niet dubbel vastgelegd: bestaat er al een betaling in dezelfde maand en hetzelfde jaar, dan waarschuwt het systeem en legt het niets vast.",
+        "SQLModel met de tabellen Subscription en Payments, gekoppeld via een foreign key, in een SQLite-database. Een abonnement verwijderen verwijdert ook de betalingen ervan.",
+        "Lijndiagram met matplotlib dat het betaalde totaal per maand toont, en de code is verdeeld in modellen, service en interface.",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Een persoonlijk dagboek in Django om de momenten van de dag vast te leggen, aan te geven wie erbij was en je schrijfroutine te volgen met Chart.js-grafieken. Het staat live op PythonAnywhere, met demogegevens en een licht en donker thema.",

@@ -6,6 +6,61 @@ import type { ContentText } from "./types";
  */
 export const ko: ContentText = {
   projects: {
+    "nlw-agents": {
+      summary:
+        "Rocketseat의 NLW Agents에서 만든 게임 메타 도우미입니다. 게임을 고르고 전략, 빌드, 팁을 물어보면 Gemini의 답변이 페이지에 바로 나타납니다. GitHub Pages에 공개되어 있습니다.",
+      points: [
+        "백엔드 없이 HTML, CSS, JavaScript만으로 만든 프런트엔드입니다. 브라우저가 fetch와 async/await로 Gemini API를 호출합니다.",
+        "발로란트와 엘든 링부터 할로우 나이트, 언더테일까지 10개 게임을 고를 수 있습니다.",
+        "프롬프트는 구조화되어 있습니다. 인사 없이 500자 이내로 답하도록 요청하고, 모르면 지어내지 말고 \"모르겠습니다\"라고 답하게 합니다.",
+        "gemini-2.0-flash 모델을 호출할 때 구글 검색을 켜 두고 오늘 날짜를 프롬프트에 넣어, 답변이 현재 패치에 맞도록 합니다.",
+        "본인의 Gemini API 키를 폼에 입력해 사용하며, Markdown 답변은 showdown.js로 HTML로 바뀝니다.",
+      ],
+    },
+    unibyte: {
+      summary:
+        "텍스트를 여러 진법으로 바꿔 주는 변환기입니다. 텍스트를 입력하면 글자마다 ASCII 십진수, 8비트 이진수, 16진수, 8진수를 보여 주고, 이진수를 다시 텍스트로 바꿀 수도 있습니다. Vercel에 공개되어 있습니다.",
+      points: [
+        "글자마다 ASCII 코드, 8비트 이진수, 16진수, 8진수로 바뀝니다. charCodeAt과 2·16·8진수 toString을 사용합니다.",
+        "되돌리기는 글자당 8비트, 공백으로 구분한 이진수를 받아 텍스트로 돌려줍니다.",
+        "버튼 한 번으로 이진수를 복사할 수 있고, 결과는 한 글자씩 타이핑되듯 나타납니다.",
+        "어두운 테마와 밝은 테마를 버튼으로 바꿉니다.",
+        "이진법, 유니코드, 텍스트 처리, 인코딩을 설명하는 카드가 있습니다. 프레임워크 없이 HTML, CSS, JavaScript만으로 만들었습니다.",
+      ],
+    },
+    "starwars-api-jwt": {
+      summary:
+        "Node.js와 Express로 만든 REST API입니다. JWT 가입과 로그인, 토큰으로 보호된 SWAPI 캐릭터 조회를 제공합니다. Swagger 대화형 문서와 Jest 자동 테스트가 있습니다. 로컬에서 실행합니다.",
+      points: [
+        "가입과 로그인: 비밀번호는 bcrypt 해시로 저장되고, 로그인하면 유효 시간 1시간의 JWT를 돌려줍니다.",
+        "GET /starwars/character/:id 경로는 헤더에 토큰이 있어야만 응답합니다. 토큰이 없으면 401, 잘못된 토큰이면 403입니다.",
+        "서비스가 SWAPI(swapi.dev)에서 캐릭터를 가져오고, 응답에는 토큰에 담긴 사용자 정보도 들어 있습니다.",
+        "/api-docs의 Swagger UI에 세 개의 경로가 있고, Authorize 버튼으로 Bearer 토큰을 넣어 테스트할 수 있습니다.",
+        "라우트, 컨트롤러, 서비스, 미들웨어로 나눈 구조에 ES Modules, Jest와 Supertest 테스트가 있습니다. 사용자는 데이터베이스 없이 메모리에 보관됩니다.",
+      ],
+    },
+    "express-pg-api": {
+      summary:
+        "Node.js, Express, PostgreSQL로 만든 사용자 REST API입니다. 전체 CRUD, Joi 입력 검증, 표준화된 오류 응답을 제공합니다. 데이터베이스는 Docker 컨테이너에서 실행하도록 구성했습니다. 로컬에서 실행합니다.",
+      points: [
+        "/api/user에서 CRUD를 제공합니다. 생성, 목록, id 조회, 수정, 삭제입니다.",
+        "POST와 PUT에서 Joi로 검증합니다. 이름은 3자 이상, 이메일은 올바른 형식이어야 하며, 위반하면 400과 오류 메시지를 돌려줍니다.",
+        "pg 풀을 쓰는 매개변수화된 쿼리를 사용하고, users 테이블은 시작할 때 만들어집니다(serial id, 고유 이메일, created_at).",
+        "응답은 같은 형식(status, message, data)이고, 없는 사용자는 404이며, 오류는 공통 미들웨어가 처리합니다.",
+        "dotenv 환경 변수로 설정하고 CORS를 켰으며, README에 적힌 대로 PostgreSQL은 Docker 컨테이너에서 실행하도록 했습니다.",
+      ],
+    },
+    "gerenciador-de-assinaturas": {
+      summary:
+        "월 구독을 관리하는 Python 명령줄 시스템으로, Python Week 2025에서 만들었습니다. 구독을 등록하고, 결제하고, 삭제하고, 월 합계를 보고, 최근 12개월 지출 그래프를 만들 수 있습니다. 데이터는 SQLModel로 SQLite에 저장합니다.",
+      points: [
+        "터미널 메뉴에는 여섯 가지가 있습니다. 추가, 삭제, 총액 보기, 최근 12개월 지출 보기, 결제, 종료입니다.",
+        "구독을 저장하기 전에 날짜(dd/mm/aaaa)와 금액(Decimal)을 검증합니다.",
+        "이번 달 결제는 중복되지 않습니다. 같은 연월에 결제가 이미 있으면 알려 주고 기록하지 않습니다.",
+        "SQLite 데이터베이스에서 SQLModel의 Subscription과 Payments 테이블을 외래 키로 연결했습니다. 구독을 삭제하면 그 결제도 함께 삭제됩니다.",
+        "matplotlib으로 월별 결제 합계를 꺾은선 그래프로 보여 주며, 코드는 모델, 서비스, 인터페이스로 나뉘어 있습니다.",
+      ],
+    },
     "diario-de-momentos": {
       summary:
         "Django로 만든 개인 일기장입니다. 하루의 순간을 기록하고, 함께한 사람을 표시하고, Chart.js 차트로 글쓰기 루틴을 확인할 수 있습니다. PythonAnywhere에서 운영 중이며 데모 데이터와 라이트·다크 테마가 있습니다.",

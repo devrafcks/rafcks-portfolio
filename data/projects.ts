@@ -479,6 +479,72 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "starwars-api-jwt",
+    title: "Star Wars API JWT",
+    summary:
+      "API REST em Node.js e Express com cadastro e login por JWT e consulta de personagens da SWAPI protegida por token. Tem documentação interativa no Swagger e testes automatizados com Jest. Roda localmente.",
+    points: [
+      "Cadastro e login: a senha é guardada com hash do bcrypt e o login devolve um token JWT com validade de 1 hora.",
+      "A rota GET /starwars/character/:id só responde com o token no cabeçalho: sem token vem 401 e, com token inválido, 403.",
+      "O serviço busca o personagem na SWAPI (swapi.dev) e a resposta traz também os dados do usuário que está no token.",
+      "Swagger UI em /api-docs com as três rotas e o botão Authorize para testar com o Bearer token.",
+      "Código em camadas (rotas, controllers, serviço e middleware), ES Modules e testes com Jest e Supertest. Os usuários ficam em memória, sem banco.",
+    ],
+    stack: ["Node.js", "Express 5", "JWT (jsonwebtoken)", "bcrypt", "SWAPI", "Swagger UI", "Jest", "Supertest"],
+    tags: ["APIs"],
+    links: [
+      { href: "https://github.com/devrafcks/starwars-api-jwt", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/swjwt-01-arquitetura.webp", "Arquitetura da API: Express, rotas de autenticação e de personagens, middleware JWT e a SWAPI"),
+      laptop("/images/projects/swjwt-02-swagger.webp", "Documentação do Swagger em /api-docs, com as três rotas"),
+      laptop("/images/projects/swjwt-03-swagger-cadastro.webp", "Swagger: POST /auth/register executado, com a resposta 201"),
+      laptop("/images/projects/swjwt-04-swagger-login.webp", "Swagger: POST /auth/login executado, com a resposta 200"),
+      laptop("/images/projects/swjwt-05-swagger-authorize.webp", "Swagger: janela Authorize com o Bearer token"),
+      laptop("/images/projects/swjwt-06-swagger-personagem.webp", "Swagger: GET /starwars/character/1 executado, com os dados de Luke Skywalker"),
+      laptop("/images/projects/swjwt-07-cadastro.webp", "Terminal: cadastro de usuário e erro ao repetir o usuário"),
+      laptop("/images/projects/swjwt-08-login.webp", "Terminal: login e token JWT"),
+      laptop("/images/projects/swjwt-09-sem-token.webp", "Terminal: rota protegida sem token e com token inválido"),
+      laptop("/images/projects/swjwt-10-personagem.webp", "Terminal: personagem da SWAPI com o token no cabeçalho"),
+      laptop("/images/projects/swjwt-11-erros.webp", "Terminal: erros de login e de cadastro incompleto"),
+      laptop("/images/projects/swjwt-12-testes.webp", "Terminal: testes automatizados com Jest passando"),
+      laptop("/images/projects/swjwt-13-codigo-auth.webp", "Código do authController: hash com bcrypt e token JWT"),
+      laptop("/images/projects/swjwt-14-codigo-middleware.webp", "Código do middleware de autenticação com jwt.verify"),
+      laptop("/images/projects/swjwt-15-codigo-rota.webp", "Código da rota protegida, do controller e do serviço que consulta a SWAPI"),
+    ],
+  },
+  {
+    id: "express-pg-api",
+    title: "Express PG API",
+    summary:
+      "API REST de usuários em Node.js e Express com PostgreSQL: CRUD completo, validação de entrada com Joi e erros padronizados. O banco foi pensado para rodar em um container Docker. Roda localmente.",
+    points: [
+      "CRUD em /api/user: criar, listar, buscar por id, atualizar e excluir.",
+      "Validação com Joi no POST e no PUT: nome com no mínimo 3 caracteres e e-mail válido, com status 400 e a mensagem do erro.",
+      "Consultas parametrizadas com o pool do pg e a tabela users criada na inicialização (id serial, e-mail único e created_at).",
+      "Respostas no mesmo formato (status, message e data), 404 para usuário inexistente e um middleware central de erros.",
+      "Configuração por variáveis de ambiente com dotenv, CORS ligado e PostgreSQL em container Docker, como descreve o README.",
+    ],
+    stack: ["Node.js", "Express 5", "PostgreSQL", "pg", "Joi", "dotenv", "CORS", "Docker (PostgreSQL)"],
+    tags: ["APIs"],
+    links: [
+      { href: "https://github.com/devrafcks/express-pg-api", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/pgapi-01-arquitetura.webp", "Arquitetura da API: Express, validação com Joi, controllers, models, pool do pg e PostgreSQL"),
+      laptop("/images/projects/pgapi-02-endpoints.webp", "Os cinco endpoints do CRUD de usuários, com a indicação de validação Joi"),
+      laptop("/images/projects/pgapi-03-criar.webp", "Terminal: dois usuários criados com POST /api/user"),
+      laptop("/images/projects/pgapi-04-listar.webp", "Terminal: GET /api/user listando os usuários"),
+      laptop("/images/projects/pgapi-05-atualizar.webp", "Terminal: busca por id e atualização com PUT"),
+      laptop("/images/projects/pgapi-06-validacao.webp", "Terminal: validação com Joi (400) e usuário inexistente (404)"),
+      laptop("/images/projects/pgapi-07-excluir.webp", "Terminal: DELETE de um usuário e a lista depois da exclusão"),
+      laptop("/images/projects/pgapi-08-postgres.webp", "psql: a tabela users com os dados e a estrutura da tabela"),
+      laptop("/images/projects/pgapi-09-codigo-rotas.webp", "Código das rotas e do validador com Joi"),
+      laptop("/images/projects/pgapi-10-codigo-model.webp", "Código do userModel, com as consultas parametrizadas"),
+      laptop("/images/projects/pgapi-11-codigo-index.webp", "Código do index.js: CORS, JSON, rotas, erros e criação da tabela"),
+    ],
+  },
+  {
     id: "eye-controlled-mouse",
     title: "Eye Controlled Mouse",
     summary:
@@ -502,6 +568,36 @@ export const projects: Project[] = [
       laptop("/images/projects/eye-04-clique.webp", "Código do main.py: o piscar vira clique e a janela do OpenCV"),
       laptop("/images/projects/eye-05-parametros.webp", "Parâmetros do código: velocidade, suavização, limiar do piscar e landmarks"),
       laptop("/images/projects/eye-06-readme.webp", "README do projeto: funcionalidades, requisitos, instalação e uso"),
+    ],
+  },
+  {
+    id: "gerenciador-de-assinaturas",
+    title: "Gerenciador de Assinaturas",
+    summary:
+      "Sistema de linha de comando em Python para controlar assinaturas mensais, feito na Python Week 2025. Você cadastra, paga e remove assinaturas, vê o total mensal e gera um gráfico dos gastos dos últimos 12 meses. Dados em SQLite com SQLModel.",
+    points: [
+      "Menu no terminal com seis opções: adicionar, remover, ver o valor total, ver os gastos dos últimos 12 meses, pagar e sair.",
+      "Validação da data (dd/mm/aaaa) e do valor (Decimal) antes de gravar a assinatura.",
+      "O pagamento do mês não duplica: se já existe pagamento no mesmo mês e ano, o sistema avisa e não registra.",
+      "SQLModel com as tabelas Subscription e Payments ligadas por chave estrangeira, em um banco SQLite. Ao remover uma assinatura, os pagamentos dela saem juntos.",
+      "Gráfico de linha com o matplotlib mostrando o total pago por mês, e o código separado em modelos, serviço e interface.",
+    ],
+    stack: ["Python", "SQLModel", "SQLite", "Matplotlib"],
+    tags: ["Sistemas"],
+    links: [
+      { href: "https://github.com/devrafcks/Gerenciador-de-Assinaturas", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/assin-01-arquitetura.webp", "Arquitetura: menu no terminal, interface, serviço, SQLModel com SQLite e gráfico do matplotlib"),
+      laptop("/images/projects/assin-02-adicionar.webp", "Terminal: adicionando uma assinatura e recusando uma data inválida"),
+      laptop("/images/projects/assin-03-total.webp", "Terminal: mais assinaturas e o valor total mensal"),
+      laptop("/images/projects/assin-04-pagar.webp", "Terminal: pagando uma assinatura e o aviso de pagamento já registrado no mês"),
+      laptop("/images/projects/assin-05-grafico.webp", "Gráfico do matplotlib com o total pago por mês nos últimos 12 meses"),
+      laptop("/images/projects/assin-06-remover.webp", "Terminal: removendo uma assinatura e conferindo o novo total"),
+      laptop("/images/projects/assin-07-codigo-modelos.webp", "Código dos modelos Subscription e Payments e da criação do banco"),
+      laptop("/images/projects/assin-08-codigo-adicionar.webp", "Código da função de adicionar assinatura, com a validação de data e valor"),
+      laptop("/images/projects/assin-09-codigo-pagamento.webp", "Código do pagamento, que não duplica no mesmo mês"),
+      laptop("/images/projects/assin-10-codigo-servico.webp", "Código do serviço: total mensal e dados do gráfico"),
     ],
   },
   {
@@ -714,6 +810,34 @@ export const projects: Project[] = [
       laptop("/images/projects/giz-01-inicio.webp", "Evidência: tela inicial da Giz"),
       laptop("/images/projects/giz-02-etapas.webp", "Evidência: agente em etapas"),
       laptop("/images/projects/giz-03-revisao.webp", "Evidência: revisão e verificação"),
+    ],
+  },
+  {
+    id: "nlw-agents",
+    title: "NLW Agents",
+    summary:
+      "Assistente de meta para jogos feito no NLW Agents, da Rocketseat: você escolhe o jogo, pergunta sobre estratégia, build ou dica e recebe a resposta da IA do Gemini direto na página. Está no ar no GitHub Pages.",
+    points: [
+      "Front-end puro em HTML, CSS e JavaScript, sem back-end: o navegador chama a API do Gemini com fetch e async/await.",
+      "Seletor com 10 jogos, de Valorant e Elden Ring a Hollow Knight e Undertale.",
+      "O prompt é estruturado: pede resposta de até 500 caracteres, sem saudação, e manda dizer \"Não sei\" em vez de inventar.",
+      "A busca do Google fica ligada na chamada ao modelo gemini-2.0-flash e a data de hoje entra no prompt, para a resposta acompanhar o patch atual.",
+      "Você usa a sua própria chave da API do Gemini, digitada no formulário, e a resposta em Markdown vira HTML com o showdown.js.",
+    ],
+    stack: ["HTML", "CSS", "JavaScript", "API do Gemini (gemini-2.0-flash)", "showdown.js", "GitHub Pages"],
+    tags: ["IA", "Sites"],
+    links: [
+      { href: "https://devrafcks.github.io/NLW-Agents/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/NLW-Agents", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/nlw-01-assistente.webp", "Assistente de Meta com a chave, o jogo Elden Ring e a pergunta preenchidos"),
+      laptop("/images/projects/nlw-02-vazio.webp", "Formulário vazio do Assistente de Meta, com o logo do NLW"),
+      laptop("/images/projects/nlw-03-como-funciona.webp", "Card: como funciona, em quatro passos, do jogo escolhido à resposta"),
+      laptop("/images/projects/nlw-04-jogos.webp", "Card: os 10 jogos do seletor e as regras do prompt"),
+      laptop("/images/projects/nlw-05-gemini.webp", "Código da chamada ao Gemini, com o prompt estruturado e a busca do Google ligada"),
+      phone("/images/projects/nlw-06-mobile.webp", "Assistente de Meta no celular"),
+      phone("/images/projects/nlw-07-mobile-preenchido.webp", "Assistente de Meta no celular, com o formulário preenchido"),
     ],
   },
   {
@@ -1022,6 +1146,33 @@ export const projects: Project[] = [
     images: [
       laptop("/images/projects/mate-desktop.webp", "Resolução de equações e interpolação no MatemaGika"),
       phone("/images/projects/mate-mobile.webp", "MatemaGika no celular"),
+    ],
+  },
+  {
+    id: "unibyte",
+    title: "UniByte",
+    summary:
+      "Conversor de texto para sistemas numéricos: você digita um texto e vê cada caractere em ASCII decimal, binário de 8 bits, hexadecimal e octal, e ainda converte binário de volta para texto. Está no ar na Vercel.",
+    points: [
+      "Cada caractere vira código ASCII, binário com 8 bits, hexadecimal e octal, usando charCodeAt e toString nas bases 2, 16 e 8.",
+      "O caminho de volta aceita binário com 8 bits por caractere, separado por espaços, e devolve o texto.",
+      "Botão para copiar o binário com um clique, e os resultados aparecem digitados, caractere a caractere.",
+      "Tema escuro e tema claro, com troca por botão.",
+      "Cards de apoio explicam sistema binário, Unicode, processamento de texto e codificações. Feito só com HTML, CSS e JavaScript, sem framework.",
+    ],
+    stack: ["HTML", "CSS", "JavaScript", "Font Awesome", "Vercel"],
+    tags: ["Sites"],
+    links: [
+      { href: "https://unibyte-gray.vercel.app/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/UniByte", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/unibyte-01-convertido.webp", "UniByte no tema escuro, com o texto convertido em ASCII, binário e outras bases"),
+      laptop("/images/projects/unibyte-02-claro.webp", "UniByte no tema claro, com o texto convertido"),
+      { src: "/images/projects/unibyte-03-reverter.webp", alt: "Página completa do UniByte, com a conversão de volta de binário para texto e os cards de informação", device: "laptop" as const, tall: true, width: 1440, height: 2020 },
+      laptop("/images/projects/unibyte-04-bases.webp", "Card: uma letra em quatro representações, com as expressões do script"),
+      laptop("/images/projects/unibyte-05-codigo.webp", "Código da função converter()"),
+      phone("/images/projects/unibyte-06-mobile.webp", "UniByte no celular, com o texto convertido"),
     ],
   },
   {
