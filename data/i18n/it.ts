@@ -8,12 +8,13 @@ export const it: ContentText = {
   projects: {
     t2: {
       summary:
-        "Sito istituzionale di T2 Educação, con corsi di preparazione alle certificazioni finanziarie, un'area per le aziende e landing page. Ricostruito in Next.js 16 con attenzione a performance, SEO e conversione.",
+        "Sito di T2 Educação, una scuola che prepara alle certificazioni finanziarie come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Una home che porta il visitatore dalla prima schermata all'iscrizione, una pagina di vendita per ogni certificazione, abbonamento, combo e chi siamo. Rifatto in Next.js 16 con attenzione a prestazioni, SEO e conversione.",
       points: [
-        "T2 prepara i professionisti alle certificazioni del mercato finanziario come CPA e C-Pro. Il sito doveva caricarsi in fretta, posizionarsi bene su Google e portare il visitatore fino all'iscrizione; prima dipendeva da un costruttore di siti visuale.",
-        "Ho ricostruito il sito in Next.js 16 con App Router, React 19 e Tailwind CSS 4, con le pagine dei corsi, delle certificazioni e l'area aziende, oltre alle landing page delle campagne.",
-        "Ho curato Core Web Vitals, SEO tecnico, accessibilità, animazioni con GSAP e Three.js e il tracciamento di conversioni e checkout in GA4. Il sito usa Supabase e Resend, e il dominio passa da Cloudflare.",
-        "Sono lo sviluppatore responsabile della tecnologia dell'azienda. Gli screenshot mostrano solo pagine pubbliche. L'Hub interno, le integrazioni e la piattaforma degli studenti non compaiono qui.",
+        "T2 prepara i professionisti alle certificazioni del mercato finanziario, come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Il sito doveva caricarsi in fretta, posizionarsi bene su Google e portare il visitatore dalla prima schermata all'iscrizione, e prima dipendeva da un costruttore visuale.",
+        "Ho ricostruito tutto in Next.js 16 con App Router, React 19 e Tailwind CSS 4. La home ha un hero con il docente, un carosello con i piani e i prezzi di ogni corso, il metodo spiegato in tre passi, una garanzia di 15 giorni, le domande frequenti e un blocco di supporto.",
+        "Ogni certificazione ha la sua pagina di vendita, con i passi per padroneggiare i contenuti, il piano e il prezzo. Ci sono anche pagine per il corso Visione di Mercato, l'abbonamento con tutti i corsi, i combo, Chi siamo, il corso di HP-12C e un modulo di contatto.",
+        "Mi sono occupato di Core Web Vitals, SEO tecnica, accessibilità, animazioni con GSAP e Three.js e del tracciamento di conversioni e checkout in GA4. Il sito usa Supabase e Resend, e il dominio passa da Cloudflare.",
+        "Sono lo sviluppatore responsabile della tecnologia dell'azienda. Gli screenshot mostrano il sito pubblico com'era a ottobre 2026, solo con pagine pubbliche. L'Hub interno, le integrazioni e la piattaforma degli studenti non compaiono qui.",
       ],
     },
     "t2-blog": {

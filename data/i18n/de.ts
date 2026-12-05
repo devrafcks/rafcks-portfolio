@@ -8,12 +8,13 @@ export const de: ContentText = {
   projects: {
     t2: {
       summary:
-        "Unternehmenswebsite von T2 Educação mit Vorbereitungskursen für Finanzzertifizierungen, einem Bereich für Unternehmen und Landingpages. Neu gebaut in Next.js 16 mit Fokus auf Performance, SEO und Conversion.",
+        "Website von T2 Educação, einer Schule, die auf Finanzzertifizierungen wie CPA, CPRO-R, CPRO-I, CFP und ANCORD vorbereitet. Eine Startseite, die Besucher vom ersten Bildschirm bis zur Anmeldung führt, eine Verkaufsseite pro Zertifizierung, Abo, Kombis und eine Über-uns-Seite. Neu gebaut in Next.js 16 mit Fokus auf Performance, SEO und Conversion.",
       points: [
-        "T2 bereitet Fachleute auf Zertifizierungen des Finanzmarkts wie CPA und C-Pro vor. Die Website musste schnell laden, gut bei Google ranken und Besucher bis zur Anmeldung führen; vorher hing sie von einem visuellen Website-Baukasten ab.",
-        "Ich habe die Website in Next.js 16 mit App Router, React 19 und Tailwind CSS 4 neu gebaut, mit Kursseiten, Zertifizierungsseiten und dem Bereich für Unternehmen sowie den Landingpages der Kampagnen.",
+        "T2 bereitet Fachleute auf Zertifizierungen des Finanzmarkts wie CPA, CPRO-R, CPRO-I, CFP und ANCORD vor. Die Website musste schnell laden, gut bei Google ranken und Besucher vom ersten Bildschirm bis zur Anmeldung führen; vorher hing sie von einem visuellen Website-Baukasten ab.",
+        "Ich habe alles in Next.js 16 mit App Router, React 19 und Tailwind CSS 4 neu gebaut. Die Startseite hat einen Hero mit dem Dozenten, ein Karussell mit den Plänen und Preisen jedes Kurses, die Methode in drei Schritten, eine 15-Tage-Garantie, häufige Fragen und einen Support-Block.",
+        "Jede Zertifizierung hat ihre eigene Verkaufsseite mit den Schritten zum Beherrschen des Stoffs, dem Plan und dem Preis. Dazu kommen Seiten für den Kurs Marktüberblick, das Abo mit allen Kursen, die Kombis, Über uns, den HP-12C-Kurs und ein Kontaktformular.",
         "Ich habe mich um Core Web Vitals, technisches SEO, Barrierefreiheit, Animationen mit GSAP und Three.js und das Conversion- und Checkout-Tracking in GA4 gekümmert. Die Website nutzt Supabase und Resend, und die Domain läuft über Cloudflare.",
-        "Ich bin der Entwickler, der für die Technologie des Unternehmens verantwortlich ist. Die Screenshots zeigen nur öffentliche Seiten. Der interne Hub, die Integrationen und die Lernplattform erscheinen hier nicht.",
+        "Ich bin der Entwickler, der für die Technologie des Unternehmens verantwortlich ist. Die Screenshots zeigen die öffentliche Website, wie sie im Oktober 2026 aussah, nur mit öffentlichen Seiten. Der interne Hub, die Integrationen und die Lernplattform erscheinen hier nicht.",
       ],
     },
     "t2-blog": {

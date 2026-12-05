@@ -7,12 +7,14 @@ import type { ContentText } from "./types";
 export const zh: ContentText = {
   projects: {
     t2: {
-      summary: "T2 Educação 的官网，包含金融证书备考课程、企业专区和落地页。用 Next.js 16 重建，重点关注性能、SEO 和转化。",
+      summary:
+        "T2 Educação 官网，这是一所备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融认证的学校。首页把访客从第一屏带到报名，每项认证都有独立的销售页，另有订阅、组合套餐和关于我们页面。用 Next.js 16 重做，重点放在性能、SEO 和转化。",
       points: [
-        "T2 帮助从业者备考 CPA、C-Pro 等金融市场证书。网站需要加载快、在 Google 上排名好，并把访客一路带到报名；之前它依赖一个可视化建站工具。",
-        "我用 Next.js 16（App Router）、React 19 和 Tailwind CSS 4 重建了网站，包括课程页、证书页、企业专区以及活动落地页。",
-        "我负责 Core Web Vitals、技术 SEO、无障碍、GSAP 和 Three.js 动画，以及 GA4 中的转化和结账追踪。网站使用 Supabase 和 Resend，域名经由 Cloudflare。",
-        "我是公司的技术负责人开发者。截图只展示公开页面，内部 Hub、集成和学员平台不在其中。",
+        "T2 帮助从业者备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融市场认证。网站需要加载快、在 Google 上排名靠前，并把访客从第一屏一路带到报名，而此前它依赖可视化建站工具。",
+        "我用 Next.js 16（App Router）、React 19 和 Tailwind CSS 4 把整站重建了一遍。首页有带讲师的首屏、展示每门课程方案和价格的轮播、分三步讲清楚的学习方法、15 天保障、常见问题和支持模块。",
+        "每项认证都有自己的销售页，包含掌握内容的步骤、方案和价格。此外还有市场视野课程、含全部课程的订阅、组合套餐、关于我们、HP-12C 课程以及联系表单等页面。",
+        "我负责 Core Web Vitals、技术 SEO、无障碍、用 GSAP 和 Three.js 做的动画，以及 GA4 中的转化和结账追踪。网站使用 Supabase 和 Resend，域名经由 Cloudflare。",
+        "我是负责公司技术的开发者。截图展示的是 2026 年 10 月时的公开网站，只包含公开页面。内部 Hub、集成和学员平台不会出现在这里。",
       ],
     },
     "t2-blog": {

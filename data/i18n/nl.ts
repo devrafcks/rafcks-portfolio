@@ -8,12 +8,13 @@ export const nl: ContentText = {
   projects: {
     t2: {
       summary:
-        "Bedrijfswebsite van T2 Educação, met voorbereidingscursussen voor financiële certificeringen, een sectie voor bedrijven en landingspagina's. Opnieuw gebouwd in Next.js 16 met focus op performance, SEO en conversie.",
+        "Website van T2 Educação, een school die voorbereidt op financiële certificeringen zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. Een homepage die bezoekers van het eerste scherm naar de inschrijving brengt, een verkooppagina per certificering, abonnement, combo's en een over-ons-pagina. Opnieuw gebouwd in Next.js 16 met focus op prestaties, SEO en conversie.",
       points: [
-        "T2 bereidt professionals voor op certificeringen voor de financiële markt, zoals CPA en C-Pro. De site moest snel laden, goed scoren in Google en bezoekers tot aan de inschrijving leiden; eerder hing hij af van een visuele sitebouwer.",
-        "Ik bouwde de site opnieuw in Next.js 16 met App Router, React 19 en Tailwind CSS 4, met cursuspagina's, certificeringspagina's en de sectie voor bedrijven, plus de landingspagina's van de campagnes.",
-        "Ik zorgde voor Core Web Vitals, technische SEO, toegankelijkheid, animaties met GSAP en Three.js en conversie- en checkout-tracking in GA4. De site gebruikt Supabase en Resend, en het domein loopt via Cloudflare.",
-        "Ik ben de developer die verantwoordelijk is voor de technologie van het bedrijf. De screenshots tonen alleen openbare pagina's. De interne Hub, de integraties en het studentenplatform staan hier niet in.",
+        "T2 bereidt professionals voor op certificeringen van de financiële markt, zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. De site moest snel laden, goed scoren in Google en bezoekers van het eerste scherm tot de inschrijving brengen, en hing eerder af van een visuele sitebouwer.",
+        "Ik heb alles opnieuw gebouwd in Next.js 16 met App Router, React 19 en Tailwind CSS 4. De homepage heeft een hero met de docent, een carrousel met de plannen en prijzen van elke cursus, de methode in drie stappen, een garantie van 15 dagen, veelgestelde vragen en een supportblok.",
+        "Elke certificering heeft een eigen verkooppagina, met de stappen om de stof te beheersen, het plan en de prijs. Er zijn ook pagina's voor de cursus Marktinzicht, het abonnement met alle cursussen, de combo's, Over ons, de HP-12C-cursus en een contactformulier.",
+        "Ik heb gezorgd voor Core Web Vitals, technische SEO, toegankelijkheid, animaties met GSAP en Three.js en tracking van conversie en checkout in GA4. De site gebruikt Supabase en Resend, en het domein loopt via Cloudflare.",
+        "Ik ben de ontwikkelaar die verantwoordelijk is voor de technologie van het bedrijf. De screenshots tonen de openbare site zoals die er in oktober 2026 uitzag, alleen met openbare pagina's. De interne Hub, de integraties en het studentenplatform komen hier niet voor.",
       ],
     },
     "t2-blog": {
