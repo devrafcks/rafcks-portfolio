@@ -27,11 +27,14 @@ export const nl: ContentText = {
     },
     "t2-docs": {
       title: "Gratis studiemateriaal van T2",
-      summary: "Portaal met gratis syllabi, proefexamens en samenvattingen voor financiële certificeringen zoals CPA, C-Pro, CFP en ANCORD, gebouwd met Next.js en headless Ghost.",
+      summary:
+        "Openbaar portaal met gratis materialen van T2: Excel-sheets, pdf's en vragenschriften voor CPA, CPRO-R, CPRO-I, CFP en ANCORD, met zoeken en filters op certificering, onderwerp en formaat. Gebouwd met Next.js 16 en Supabase.",
       points: [
-        "T2 biedt gratis studiemateriaal voor wie zich voorbereidt op een certificering. Het portaal ordent syllabi, proefexamens en samenvattingen per certificering, makkelijk te doorzoeken en te vinden in Google.",
-        "Ik bouwde het portaal in Next.js en haal de inhoud headless uit Ghost, zodat het team kan publiceren zonder code aan te raken.",
-        "Het gepubliceerde materiaal is studie-inhoud. Er verschijnen geen studentgegevens op het portaal.",
+        "T2 biedt gratis studiemateriaal voor wie zich op certificeringen voorbereidt en voor wie de financiële markt wil oefenen. Het portaal brengt alles samen in één catalogus die makkelijk te doorzoeken en te vinden is op Google.",
+        "Elke kaart toont het formaat (pdf of Excel-sheet), het onderwerp, de beschrijving, de bestandsgrootte en de publicatiedatum, met knoppen om het bestand te openen en een link naar de les die het uitlegt. Het loopt van een backtest van Petrobras en een Black-Scholes-simulator tot vragenschriften voor de CFP.",
+        "De filters werken in realtime: tabs per certificering (CPA, CPRO-R, CPRO-I, CFP en ANCORD), zoeken op titel of onderwerp en keuzelijsten voor onderwerp en formaat, met een knop om de filters te wissen en een lege weergave als niets past.",
+        "De catalogus komt uit Supabase, dus het team publiceert en werkt materialen bij zonder deploy. Ik heb het portaal gebouwd in Next.js 16 met Tailwind CSS 4 en GSAP, met een dynamische sitemap en robots voor Google en een layout die goed werkt op de telefoon.",
+        "De materialen zijn openbare studie-inhoud. Er verschijnen geen gegevens van studenten op het portaal of in de screenshots.",
       ],
     },
     mirante: {

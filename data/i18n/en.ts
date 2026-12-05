@@ -66,17 +66,24 @@ export const en: ContentText = {
     "t2-docs": {
       title: "T2 Free Study Materials",
       summary:
-        "Portal of free handouts, practice exams and summaries for financial certifications such as CPA, C-Pro, CFP and ANCORD, built with Next.js and headless Ghost.",
+        "T2's public portal of free materials: Excel spreadsheets, PDFs and question workbooks for CPA, CPRO-R, CPRO-I, CFP and ANCORD, with search and filters by certification, topic and format. Built with Next.js 16 and Supabase.",
       points: [
-        "T2 offers free study materials for people preparing for certifications. The portal organizes handouts, practice exams and summaries by certification, in a way that is easy to browse and to find on Google.",
-        "I built the portal in Next.js, pulling content from Ghost in headless mode, so the team can publish without touching code.",
-        "The published materials are study content. No student data appears on the portal.",
+        "T2 offers free study materials for people preparing for certifications and for anyone who wants to practice the financial market. The portal puts everything in a single catalog that is easy to browse and easy to find on Google.",
+        "Each card shows the format (PDF or Excel spreadsheet), the topic, a description, the file size and the publish date, with buttons to open the file and a link to the lesson that explains it. It goes from a Petrobras backtest and a Black-Scholes simulator to CFP question workbooks.",
+        "Filters work in real time: tabs by certification (CPA, CPRO-R, CPRO-I, CFP and ANCORD), a search by title or subject and selectors for topic and format, with a clear-filters button and an empty state when nothing matches.",
+        "The catalog comes from Supabase, so the team publishes and updates materials without a deploy. I built the portal in Next.js 16 with Tailwind CSS 4 and GSAP, with a dynamic sitemap and robots file for Google and a layout that works well on a phone.",
+        "The materials are public study content. No student data appears on the portal or in the screenshots.",
       ],
       alts: [
-        "Home page of T2's free study materials",
-        "Section of T2's free study materials page",
-        "Public list of T2's free study materials",
+        "Home page of T2's free study materials, with tabs by certification, search and filters",
+        "T2's catalog of free materials, with PDFs and spreadsheets",
+        "T2's free spreadsheets: Black-Scholes simulator and backtest",
+        "PDF and spreadsheet materials, with the size and date of each file",
+        "Question workbooks and simulations from T2's free catalog",
+        "CFP® filter showing only the certification's question workbooks",
         "T2's free study materials on a phone",
+        "Search and filters of the materials on a phone",
+        "List of free materials on a phone",
       ],
     },
     mirante: {

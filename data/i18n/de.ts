@@ -29,11 +29,13 @@ export const de: ContentText = {
     "t2-docs": {
       title: "Kostenlose Lernmaterialien von T2",
       summary:
-        "Portal mit kostenlosen Skripten, Probeprüfungen und Zusammenfassungen für Finanzzertifizierungen wie CPA, C-Pro, CFP und ANCORD, gebaut mit Next.js und Headless-Ghost.",
+        "Öffentliches Portal mit kostenlosen Materialien von T2: Excel-Tabellen, PDFs und Aufgabenhefte für CPA, CPRO-R, CPRO-I, CFP und ANCORD, mit Suche und Filtern nach Zertifizierung, Thema und Format. Gebaut mit Next.js 16 und Supabase.",
       points: [
-        "T2 bietet kostenlose Lernmaterialien für alle, die sich auf eine Zertifizierung vorbereiten. Das Portal ordnet Skripte, Probeprüfungen und Zusammenfassungen nach Zertifizierung, leicht zu durchsuchen und bei Google zu finden.",
-        "Ich habe das Portal in Next.js gebaut und die Inhalte im Headless-Modus aus Ghost geladen, damit das Team ohne Code veröffentlichen kann.",
-        "Die veröffentlichten Materialien sind Lerninhalte. Auf dem Portal erscheinen keine Daten von Lernenden.",
+        "T2 bietet kostenlose Lernmaterialien für alle, die sich auf Zertifizierungen vorbereiten oder den Finanzmarkt üben möchten. Das Portal bündelt alles in einem einzigen Katalog, der leicht zu durchsuchen und bei Google leicht zu finden ist.",
+        "Jede Karte zeigt das Format (PDF oder Excel-Tabelle), das Thema, die Beschreibung, die Dateigröße und das Veröffentlichungsdatum, mit Buttons zum Öffnen der Datei und einem Link zur Lektion, die das Material erklärt. Es reicht von einem Petrobras-Backtest und einem Black-Scholes-Simulator bis zu Aufgabenheften für den CFP.",
+        "Die Filter arbeiten in Echtzeit: Tabs nach Zertifizierung (CPA, CPRO-R, CPRO-I, CFP und ANCORD), Suche nach Titel oder Thema und Auswahl für Thema und Format, mit Button zum Zurücksetzen und einer leeren Ansicht, wenn nichts gefunden wird.",
+        "Der Katalog kommt aus Supabase, daher veröffentlicht und aktualisiert das Team die Materialien ohne Deploy. Ich habe das Portal in Next.js 16 mit Tailwind CSS 4 und GSAP gebaut, mit dynamischer Sitemap und robots-Datei für Google und einem Layout, das auf dem Handy gut funktioniert.",
+        "Die Materialien sind öffentliche Lerninhalte. Auf dem Portal und in den Screenshots erscheinen keine Daten von Lernenden.",
       ],
     },
     mirante: {

@@ -66,17 +66,24 @@ export const es: ContentText = {
     "t2-docs": {
       title: "T2 Materiales Gratuitos",
       summary:
-        "Portal de apuntes, simulacros y resúmenes gratuitos para certificaciones financieras como CPA, C-Pro, CFP y ANCORD, con Next.js y Ghost headless.",
+        "Portal público de materiales gratuitos de T2: hojas de cálculo en Excel, PDF y cuadernos de preguntas para CPA, CPRO-R, CPRO-I, CFP y ANCORD, con búsqueda y filtros por certificación, tema y formato. Hecho en Next.js 16 con Supabase.",
       points: [
-        "T2 ofrece materiales de estudio gratuitos para quienes se preparan para certificaciones. El portal organiza apuntes, simulacros y resúmenes por certificación, de forma fácil de navegar y de encontrar en Google.",
-        "Hice el portal en Next.js consumiendo Ghost en modo headless, para que el equipo publique sin tocar código.",
-        "Los materiales publicados son de estudio. Ningún dato de alumnos aparece en el portal.",
+        "T2 ofrece materiales de estudio gratuitos para quien se prepara para certificaciones y para quien quiere practicar el mercado financiero. El portal reúne todo en un único catálogo, fácil de recorrer y de encontrar en Google.",
+        "Cada tarjeta muestra el formato (PDF u hoja de cálculo Excel), el tema, la descripción, el tamaño del archivo y la fecha de publicación, con botones para abrir el archivo y un enlace a la clase que lo explica. Va desde un backtest de Petrobras y un simulador Black-Scholes hasta cuadernos de preguntas del CFP.",
+        "Los filtros funcionan en tiempo real: pestañas por certificación (CPA, CPRO-R, CPRO-I, CFP y ANCORD), búsqueda por título o asunto y selectores de tema y formato, con botón para limpiar los filtros y una pantalla vacía cuando no hay resultados.",
+        "El catálogo viene de Supabase, así que el equipo publica y actualiza los materiales sin necesidad de deploy. Hice el portal en Next.js 16 con Tailwind CSS 4 y GSAP, con sitemap y robots dinámicos para Google y un diseño que funciona bien en el móvil.",
+        "Los materiales son contenido de estudio y públicos. Ningún dato de alumnos aparece en el portal ni en las capturas.",
       ],
       alts: [
-        "Página de inicio de los materiales gratuitos de T2",
-        "Parte de la página de materiales gratuitos de T2",
-        "Lista pública de materiales gratuitos de T2",
-        "Materiales gratuitos de T2 en el celular",
+        "Página de inicio de los materiales gratuitos de T2, con pestañas por certificación, búsqueda y filtros",
+        "Catálogo de materiales gratuitos de T2, con PDF y hojas de cálculo",
+        "Hojas de cálculo gratuitas de T2: simulador Black-Scholes y backtest",
+        "Materiales en PDF y hojas de cálculo, con el tamaño y la fecha de cada archivo",
+        "Cuadernos de preguntas y simulaciones del catálogo gratuito de T2",
+        "Filtro por CFP® mostrando solo los cuadernos de preguntas de la certificación",
+        "Materiales gratuitos de T2 en el móvil",
+        "Búsqueda y filtros de los materiales en el móvil",
+        "Lista de materiales gratuitos en el móvil",
       ],
     },
     mirante: {

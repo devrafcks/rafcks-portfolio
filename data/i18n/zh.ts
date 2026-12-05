@@ -27,11 +27,14 @@ export const zh: ContentText = {
     },
     "t2-docs": {
       title: "T2 免费学习资料",
-      summary: "为 CPA、C-Pro、CFP、ANCORD 等金融证书提供免费讲义、模拟题和总结的门户，基于 Next.js 和无头 Ghost。",
+      summary:
+        "T2 的免费资料公开门户：面向 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 的 Excel 表格、PDF 和习题册，支持按认证、主题和格式搜索与筛选。用 Next.js 16 和 Supabase 构建。",
       points: [
-        "T2 为备考人员提供免费资料。门户按证书整理讲义、模拟题和总结，便于浏览，也方便在 Google 上找到。",
-        "我用 Next.js 构建门户，以无头方式从 Ghost 拉取内容，团队无需改代码就能发布。",
-        "发布的资料都是学习内容，门户上不显示任何学员数据。",
+        "T2 为备考认证的人，以及想练习金融市场的人，提供免费学习资料。门户把所有资料放进一个目录，既容易浏览，也容易在 Google 上被找到。",
+        "每张卡片都显示格式（PDF 或 Excel 表格）、主题、说明、文件大小和发布日期，并带有打开文件的按钮和讲解该资料的课程链接。内容从巴西石油的回测、Black-Scholes 模拟器，到 CFP 习题册都有。",
+        "筛选实时生效：按认证分组的标签（CPA、CPRO-R、CPRO-I、CFP 和 ANCORD）、按标题或主题搜索，以及主题和格式选择器，还有清除筛选按钮和无结果时的空状态。",
+        "目录来自 Supabase，因此团队发布和更新资料无需重新部署。我用 Next.js 16、Tailwind CSS 4 和 GSAP 构建门户，为 Google 提供动态 sitemap 和 robots，并且在手机上表现良好。",
+        "资料均为公开的学习内容。门户和截图中都不会出现学员数据。",
       ],
     },
     mirante: {

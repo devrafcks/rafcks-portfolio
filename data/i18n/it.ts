@@ -29,11 +29,13 @@ export const it: ContentText = {
     "t2-docs": {
       title: "Materiali gratuiti T2",
       summary:
-        "Portale di dispense, simulazioni d'esame e riassunti gratuiti per certificazioni finanziarie come CPA, C-Pro, CFP e ANCORD, costruito con Next.js e Ghost headless.",
+        "Portale pubblico di materiali gratuiti di T2: fogli Excel, PDF e quaderni di domande per CPA, CPRO-R, CPRO-I, CFP e ANCORD, con ricerca e filtri per certificazione, tema e formato. Fatto con Next.js 16 e Supabase.",
       points: [
-        "T2 offre materiali gratuiti a chi si prepara a una certificazione. Il portale organizza dispense, simulazioni e riassunti per certificazione, facili da consultare e da trovare su Google.",
-        "Ho costruito il portale in Next.js, prendendo i contenuti da Ghost in modalità headless, così il team pubblica senza toccare il codice.",
-        "I materiali pubblicati sono contenuti di studio. Sul portale non compare nessun dato degli studenti.",
+        "T2 offre materiali di studio gratuiti a chi prepara una certificazione e a chi vuole allenarsi sul mercato finanziario. Il portale riunisce tutto in un unico catalogo, facile da sfogliare e da trovare su Google.",
+        "Ogni scheda mostra il formato (PDF o foglio Excel), il tema, la descrizione, la dimensione del file e la data di pubblicazione, con i pulsanti per aprire il file e un link alla lezione che lo spiega. Si va da un backtest di Petrobras e da un simulatore Black-Scholes ai quaderni di domande del CFP.",
+        "I filtri funzionano in tempo reale: schede per certificazione (CPA, CPRO-R, CPRO-I, CFP e ANCORD), ricerca per titolo o argomento e selettori di tema e formato, con un pulsante per azzerare i filtri e una schermata vuota quando non c'è nulla.",
+        "Il catalogo arriva da Supabase, quindi il team pubblica e aggiorna i materiali senza fare deploy. Ho fatto il portale in Next.js 16 con Tailwind CSS 4 e GSAP, con sitemap e robots dinamici per Google e un layout che funziona bene su smartphone.",
+        "I materiali sono contenuti di studio pubblici. Nessun dato degli studenti compare nel portale né negli screenshot.",
       ],
     },
     mirante: {

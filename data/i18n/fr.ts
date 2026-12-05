@@ -29,11 +29,13 @@ export const fr: ContentText = {
     "t2-docs": {
       title: "Supports gratuits T2",
       summary:
-        "Portail de polycopiés, examens blancs et fiches gratuits pour les certifications financières comme CPA, C-Pro, CFP et ANCORD, construit avec Next.js et Ghost headless.",
+        "Portail public de supports gratuits de T2 : feuilles Excel, PDF et cahiers d'exercices pour CPA, CPRO-R, CPRO-I, CFP et ANCORD, avec recherche et filtres par certification, thème et format. Fait avec Next.js 16 et Supabase.",
       points: [
-        "T2 propose des supports gratuits à ceux qui préparent une certification. Le portail organise polycopiés, examens blancs et fiches par certification, faciles à parcourir et à trouver sur Google.",
-        "J'ai construit le portail en Next.js, en récupérant le contenu de Ghost en mode headless, pour que l'équipe publie sans toucher au code.",
-        "Les supports publiés sont du contenu d'étude. Aucune donnée d'élève n'apparaît sur le portail.",
+        "T2 propose des supports d'étude gratuits à ceux qui préparent une certification et à ceux qui veulent pratiquer le marché financier. Le portail réunit tout dans un catalogue unique, facile à parcourir et à trouver sur Google.",
+        "Chaque carte affiche le format (PDF ou feuille Excel), le thème, la description, la taille du fichier et la date de publication, avec des boutons pour ouvrir le fichier et un lien vers le cours qui l'explique. On y trouve du backtest de Petrobras et un simulateur Black-Scholes jusqu'aux cahiers d'exercices du CFP.",
+        "Les filtres fonctionnent en temps réel : onglets par certification (CPA, CPRO-R, CPRO-I, CFP et ANCORD), recherche par titre ou sujet et sélecteurs de thème et de format, avec un bouton pour effacer les filtres et un état vide quand rien ne correspond.",
+        "Le catalogue vient de Supabase, donc l'équipe publie et met à jour les supports sans déploiement. J'ai fait le portail en Next.js 16 avec Tailwind CSS 4 et GSAP, avec sitemap et robots dynamiques pour Google et une mise en page qui fonctionne bien sur mobile.",
+        "Les supports sont du contenu d'étude public. Aucune donnée d'élève n'apparaît sur le portail ni dans les captures.",
       ],
     },
     mirante: {
