@@ -6,6 +6,20 @@ import type { ContentText } from "./types";
  */
 export const nl: ContentText = {
   projects: {
+    coachup: {
+      summary:
+        "Multi-tenant SaaS voor sportscholen en personal trainers: elk krijgt een eigen trainingsapp in de eigen huisstijl, te installeren op Android en iPhone zonder app store. Prijzen op basis van het aantal leerlingen, Pix of kaart en 7 dagen gratis. Ik ben medeoprichter en CTO en heb het hele systeem gebouwd.",
+      points: [
+        "CoachUp is een multi-tenant SaaS: elke sportschool of personal trainer krijgt een eigen trainingsapp met eigen naam, kleur, logo en adres, die leerlingen als PWA op Android of iPhone installeren, zonder app store. Inloggen kan met Google, een wachtwoord of een link per e-mail, en met één login beheer je meerdere ruimtes.",
+        "In het dashboard toont het scherm \"Voor vandaag\" wat actie nodig heeft, naast de KPI's, de trainingsgrafiek, de engagement-heatmap met de drukste uren en het aantal leerlingen per trainer.",
+        "Leerlingen: uitnodigen via link of WhatsApp, een planeditor met A-B-C-rotatie en kant-en-klare plannen, trainingsgeschiedenis, anamnese met LGPD en PAR-Q, metingen, privébestanden met een link die verloopt en vestigingen.",
+        "Inhoud en betrokkenheid: trainingssjablonen en een oefenbibliotheek met video, gemodereerd door de admin, plus een prikbord, uitdagingen en een puntenranglijst.",
+        "Leerlingen-app: rusttimer, gewichtsregistratie, licht en donker thema, toegankelijkheidsopties, herinneringen via meldingen op de telefoon en trainingsschermen die op het apparaat bewaard blijven en ook zonder bereik openen.",
+        "Merk en betaling: kleuren, logo, QR-code en een openbare pagina om de app te promoten, meerdere trainers en vestigingen en abonnementsbeheer. Het abonnement hangt af van het aantal actieve leerlingen (van R$ 39,90 tot R$ 299,90 per maand), met betaling via AbacatePay met Pix of kaart, 7 dagen gratis, kortingscodes en een verwijslink.",
+        "Platformadmin: MRR, ARR, gemiddelde omzet per account (ARPA), churn, conversie van proef naar betaald, abonnementen, kortingscodes en moderatie van de bibliotheek, met optionele 2FA.",
+        "Sinds oktober 2026 ben ik medeoprichter en CTO van CoachUp en heb ik het hele systeem gebouwd, van de leerlingen-app tot de platformadmin en de betaling. Het product staat live op orgcoachup.com.br. De screenshots komen uit demo-accounts met fictieve gegevens.",
+      ],
+    },
     t2: {
       summary:
         "Website van T2 Educação, een school die voorbereidt op financiële certificeringen zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. Een homepage die bezoekers van het eerste scherm naar de inschrijving brengt, een verkooppagina per certificering, abonnement, combo's en een over-ons-pagina. Opnieuw gebouwd in Next.js 16 met focus op prestaties, SEO en conversie.",

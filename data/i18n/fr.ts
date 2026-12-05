@@ -6,6 +6,20 @@ import type { ContentText } from "./types";
  */
 export const fr: ContentText = {
   projects: {
+    coachup: {
+      summary:
+        "SaaS multi-tenant pour salles de sport et coachs personnels : chacun reçoit sa propre application d'entraînement à ses couleurs, installable sur Android et iPhone sans boutique d'applications. Forfaits selon le nombre d'élèves, Pix ou carte et 7 jours gratuits. Je suis cofondateur et CTO et j'ai construit tout le système.",
+      points: [
+        "CoachUp est un SaaS multi-tenant : chaque salle ou coach reçoit sa propre application d'entraînement, avec son nom, sa couleur, son logo et son adresse, que l'élève installe sur Android ou iPhone en PWA, sans passer par une boutique d'applications. La connexion se fait avec Google, un mot de passe ou un lien par e-mail, et un même compte peut gérer plusieurs espaces.",
+        "Dans le tableau de bord, l'écran « Pour aujourd'hui » liste ce qui demande une action, à côté des KPI, du graphique des séances, de la carte d'engagement avec les heures de pointe et du nombre d'élèves par coach.",
+        "Élèves : invitation par lien ou WhatsApp, éditeur de plan en rotation A, B, C et plans prêts à l'emploi, historique des séances, anamnèse avec LGPD et PAR-Q, mesures, fichiers privés à lien expirant et unités.",
+        "Contenu et engagement : modèles de séance et bibliothèque d'exercices en vidéo, modérée par l'admin, plus un tableau d'annonces, des défis et un classement par points.",
+        "Application de l'élève : minuteur de repos, suivi des charges, thèmes clair et sombre, options d'accessibilité, rappels par notification sur le téléphone et écrans de séance conservés sur l'appareil pour s'ouvrir même sans réseau.",
+        "Marque et facturation : couleurs, logo, QR code et page publique pour la promotion, plusieurs coachs et unités, et gestion de l'abonnement. Le forfait dépend du nombre d'élèves actifs (de R$ 39,90 à R$ 299,90 par mois), avec facturation intégrée à AbacatePay par Pix ou carte, 7 jours gratuits, coupons et lien de parrainage.",
+        "Admin de la plateforme : MRR, ARR, revenu moyen par compte (ARPA), churn, conversion de l'essai au payant, forfaits, coupons et modération de la bibliothèque, avec 2FA facultative.",
+        "Je suis cofondateur et CTO de CoachUp depuis octobre 2026 et j'ai construit tout le système, de l'application de l'élève à l'admin de la plateforme et à la facturation. Le produit est en ligne sur orgcoachup.com.br. Les captures viennent de comptes de démonstration, avec des données fictives.",
+      ],
+    },
     t2: {
       summary:
         "Site de T2 Educação, une école qui prépare aux certifications financières comme CPA, CPRO-R, CPRO-I, CFP et ANCORD. Une page d'accueil qui mène le visiteur du premier écran à l'inscription, une page de vente pour chaque certification, un abonnement, des packs et une page À propos. Refait en Next.js 16 avec un accent sur la performance, le SEO et la conversion.",

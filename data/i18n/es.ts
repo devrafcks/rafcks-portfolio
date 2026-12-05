@@ -3,6 +3,52 @@ import type { ContentText } from "./types";
 /** Contenido largo en español. Mismo orden que los archivos de data/. */
 export const es: ContentText = {
   projects: {
+    coachup: {
+      summary:
+        "SaaS multi-tenant para gimnasios y personal trainers: cada uno recibe su propia app de entrenamiento con su marca, instalable en Android e iPhone sin tienda de apps. Planes según la cantidad de alumnos, Pix o tarjeta y 7 días gratis. Soy cofundador y CTO y construí todo el sistema.",
+      points: [
+        "CoachUp es un SaaS multi-tenant: cada gimnasio o personal trainer recibe su propia app de entrenamiento, con nombre, color, logo y dirección propios, que el alumno instala en Android o iPhone como PWA, sin pasar por una tienda de apps. El acceso es con Google, contraseña o enlace por correo, y un mismo acceso puede administrar varios espacios.",
+        "En el panel, la pantalla \"Para hoy\" lista lo que necesita acción, junto con los KPIs, el gráfico de entrenamientos, el mapa de engagement con las horas pico y el conteo de alumnos por profesor.",
+        "Alumnos: invitación por enlace o WhatsApp, editor de plan en rotación A, B, C y planes listos, historial de entrenamientos, anamnesis con LGPD y PAR-Q, medidas, archivos privados con enlace que caduca y unidades.",
+        "Contenido y engagement: plantillas de entrenamiento y biblioteca de ejercicios con vídeo, con moderación del admin, además de tablón de avisos, desafíos y ranking por puntos.",
+        "App del alumno: temporizador de descanso, registro de carga, tema claro y oscuro, opciones de accesibilidad, recordatorios por notificación en el móvil y pantallas de entrenamiento guardadas en el dispositivo para abrir incluso sin señal.",
+        "Marca y cobro: colores, logo, código QR y página pública para difundir, varios profesores y unidades y gestión de la suscripción. El plan varía según los alumnos activos (de R$ 39,90 a R$ 299,90 al mes), con cobro integrado con AbacatePay por Pix o tarjeta, 7 días gratis, cupones y enlace de recomendación.",
+        "Admin de la plataforma: MRR, ARR, ticket medio (ARPA), churn, conversión de prueba a pago, planes, cupones y moderación de la biblioteca, con 2FA opcional.",
+        "Soy cofundador y CTO de CoachUp desde octubre de 2026 y construí todo el sistema, de la app del alumno al panel de la plataforma y al cobro. El producto está en línea en orgcoachup.com.br. Las capturas son de cuentas de demostración, con datos ficticios.",
+      ],
+      alts: [
+        "Página de inicio de CoachUp, con la llamada a la app de entrenamiento para gimnasios y personal trainers",
+        "Landing: funciones de la app, del modo entrenamiento a la biblioteca con vídeo",
+        "Landing: las secciones para gimnasios y para personal trainers",
+        "Landing: preguntas frecuentes y la llamada para empezar gratis",
+        "Página de precios: planes Essencial y Pro para personal trainers",
+        "Página de precios: comparativa función por función entre los planes",
+        "Selector de espacios: un mismo acceso administra varios gimnasios y entrenadores",
+        "Panel del gimnasio: acciones de hoy, KPIs y entrenamientos de la semana",
+        "Panel del gimnasio: engagement de los alumnos, ranking y horas pico",
+        "Lista de alumnos, con invitación por enlace o WhatsApp y alerta de quién necesita atención",
+        "Alumno: plan de entrenamiento en rotación A, B, C",
+        "Alumno: últimos entrenamientos, anamnesis, medidas, archivos privados y unidad",
+        "Plantillas de entrenamiento",
+        "Editor de plantilla de entrenamiento",
+        "Biblioteca de ejercicios con vídeo",
+        "Tablón de avisos",
+        "Desafíos y ranking de puntos",
+        "Equipo y unidades",
+        "Marca de la app: colores, logo, código QR y vista previa en el móvil",
+        "Suscripción: planes por cantidad de alumnos y enlace de recomendación",
+        "Panel del personal trainer: resumen",
+        "Página pública del entrenador, con código QR y botón de WhatsApp",
+        "Alumnos del entrenador: invitación y seguimiento",
+        "Admin de la plataforma: MRR, ARR, ARPA, churn y conversión de la prueba",
+        "Admin de la plataforma: planes y precios, con el cobro integrado con AbacatePay",
+        "App del alumno en el móvil: inicio con los días de la semana y el desafío",
+        "App del alumno: ranking del mes y por desafío",
+        "App del alumno: tablón de avisos",
+        "App del alumno: evolución y medidas, aún sin entrenamientos",
+        "App del alumno: plan de entrenamiento aún vacío",
+      ],
+    },
     t2: {
       summary:
         "Sitio web de T2 Educação, una escuela que prepara para certificaciones financieras como CPA, CPRO-R, CPRO-I, CFP y ANCORD. Una página de inicio que lleva al visitante desde la primera pantalla hasta la inscripción, una página de venta para cada certificación, suscripción, combos y quiénes somos. Rehecho en Next.js 16 con foco en rendimiento, SEO y conversión.",

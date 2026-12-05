@@ -6,6 +6,20 @@ import type { ContentText } from "./types";
  */
 export const de: ContentText = {
   projects: {
+    coachup: {
+      summary:
+        "Multi-Tenant-SaaS für Fitnessstudios und Personal Trainer: Jeder bekommt eine eigene Trainings-App im eigenen Design, installierbar auf Android und iPhone ohne App Store. Preise nach Anzahl der Schüler, Pix oder Karte und 7 Tage kostenlos. Ich bin Mitgründer und CTO und habe das ganze System gebaut.",
+      points: [
+        "CoachUp ist ein Multi-Tenant-SaaS: Jedes Fitnessstudio und jeder Personal Trainer bekommt eine eigene Trainings-App mit eigenem Namen, eigener Farbe, eigenem Logo und eigener Adresse, die Schüler auf Android oder iPhone als PWA installieren, ohne App Store. Die Anmeldung läuft über Google, Passwort oder Link per E-Mail, und ein Login kann mehrere Bereiche verwalten.",
+        "Im Dashboard listet der Bildschirm „Für heute“ auf, was zu tun ist, neben den KPIs, dem Trainingsdiagramm, der Engagement-Heatmap mit den Stoßzeiten und der Anzahl der Schüler pro Trainer.",
+        "Schüler: Einladung per Link oder WhatsApp, Plan-Editor mit A-B-C-Rotation und fertige Pläne, Trainingsverlauf, Anamnese mit LGPD und PAR-Q, Messwerte, private Dateien mit ablaufendem Link und Standorte.",
+        "Inhalt und Engagement: Trainingsvorlagen und eine Übungsbibliothek mit Video, vom Admin moderiert, dazu ein schwarzes Brett, Challenges und ein Punkte-Ranking.",
+        "Schüler-App: Pausentimer, Gewichtsprotokoll, helles und dunkles Design, Barrierefreiheit-Optionen, Erinnerungen per Benachrichtigung und Trainingsseiten, die auf dem Gerät gespeichert sind und auch ohne Empfang öffnen.",
+        "Marke und Abrechnung: Farben, Logo, QR-Code und eine öffentliche Seite zur Bewerbung, mehrere Trainer und Standorte und Abo-Verwaltung. Der Tarif richtet sich nach der Zahl aktiver Schüler (von R$ 39,90 bis R$ 299,90 im Monat), mit Abrechnung über AbacatePay per Pix oder Karte, 7 Tagen gratis, Gutscheinen und Empfehlungslink.",
+        "Plattform-Admin: MRR, ARR, durchschnittlicher Umsatz pro Konto (ARPA), Churn, Conversion von Test zu zahlend, Tarife, Gutscheine und Moderation der Bibliothek, mit optionaler 2FA.",
+        "Ich bin seit Oktober 2026 Mitgründer und CTO von CoachUp und habe das ganze System gebaut, von der Schüler-App über das Plattform-Admin bis zur Abrechnung. Das Produkt ist unter orgcoachup.com.br online. Die Screenshots stammen aus Demo-Konten mit fiktiven Daten.",
+      ],
+    },
     t2: {
       summary:
         "Website von T2 Educação, einer Schule, die auf Finanzzertifizierungen wie CPA, CPRO-R, CPRO-I, CFP und ANCORD vorbereitet. Eine Startseite, die Besucher vom ersten Bildschirm bis zur Anmeldung führt, eine Verkaufsseite pro Zertifizierung, Abo, Kombis und eine Über-uns-Seite. Neu gebaut in Next.js 16 mit Fokus auf Performance, SEO und Conversion.",
