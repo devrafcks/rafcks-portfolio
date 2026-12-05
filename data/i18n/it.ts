@@ -47,6 +47,18 @@ export const it: ContentText = {
         "Ho costruito il sistema in ByStartup in circa tre mesi. L'idea del prodotto veniva dal cliente. Prototipo, design del prodotto, sviluppo full stack e infrastruttura erano miei, dal front-end al database, alle integrazioni e al deploy. Gli screenshot vengono da un account di prova con dati fittizi.",
       ],
     },
+    gatlas: {
+      summary:
+        "Atlante interattivo di curiosità basato su dati reali: il cielo di qualsiasi data, i terremoti di oggi, l'altro lato della Terra, la geografia del tuo nome e altre 11 spedizioni, guidate da un gatto cartografo. Senza account, senza server di dati e senza tracciamento.",
+      points: [
+        "I dati aperti sul cielo, sulla Terra, sulla vita e sulla memoria umana abbondano, ma stanno in portali tecnici e rispondono a domande che nessuno ha fatto. Gatlas fa il percorso inverso: ogni spedizione parte da una domanda semplice, come cosa c'è dall'altra parte della Terra o com'era il cielo il giorno in cui sei nato, e risponde con fonte, data della consultazione e limiti espliciti.",
+        "Le spedizioni sono 15, in cinque domini (Universo, Pianeta, Natura, Storia e Umanità). Tra queste: Antes de Mim, con il mondo nel giorno in cui sei nato; Mesmo Céu, che ricostruisce le stelle di una data e le trasforma in un poster in PNG o SVG; Pulso, con i terremoti delle ultime ore sulla mappa; Antípoda; Fronteiras, per vedere il mondo che non esisteva più nel 1945, 1985 o 2000; Xará, la geografia di un nome secondo il censimento dell'IBGE; e Gatélite, la porta verso il mio altro progetto sui satelliti.",
+        "Ogni spedizione segue lo stesso contratto, così il visitatore lo impara una volta sola: domanda, modulo minimo, esempi cliccabili, risultato con approfondimenti, metodologia e fonti, salva, condividi e spedizione successiva. Il flusso gestisce caricamento, vuoto ed errore, e ogni mappa o grafico ha una tabella accessibile equivalente.",
+        "Il sito è statico (export di Next.js 16) e le richieste partono dal browser direttamente verso le fonti aperte: Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, Banca Mondiale e CelesTrak, tra le altre. Le posizioni degli astri, le fasi della Luna e il cielo stellato vengono calcolati sul dispositivo con astronomy-engine e satellite.js, e le mappe usano d3-geo sui dati di Natural Earth.",
+        "C'è un diario locale delle spedizioni visitate, dei preferiti e delle scoperte salvate, con esportazione e importazione in JSON, un link di condivisione riproducibile (i dati personali restano esclusi per impostazione predefinita), una scheda PNG generata nel browser, la ricerca globale con Ctrl+K e il rispetto del movimento ridotto. Il pannello di accessibilità SeeB, mio altro progetto, è incorporato in tutte le pagine.",
+        "Il design è un cielo aperto con la Terra che sorge: tipografia condensata, una scheda con angoli a parentesi per ogni strumento, una coppia di colori per dominio e un footer con un gatto gigante i cui occhi seguono il cursore. La SEO è stata pensata fin dall'inizio, con metadati e immagine Open Graph propri per ogni spedizione, JSON-LD, sitemap e manifest. È un progetto personale open source, con licenza MIT.",
+      ],
+    },
     carretel: {
       summary:
         "Il mio SaaS per i laboratori di cucito: registra il taglio, prova la consegna e incassa con Pix dal telefono, anche con segnale debole. Bilingue, in portoghese e spagnolo.",
@@ -68,6 +80,7 @@ export const it: ContentText = {
         "La scheda Meteo mostra gli ultimi 14 giorni del luogo uno accanto all'altro e stima la nuvolosità di ciascuno dal colore dell'immagine, con alba e tramonto. I passaggi di 14 satelliti nelle ultime e prossime 24 ore sono calcolati nel browser, con SGP4 in un Web Worker. C'è anche un time-lapse dello stesso giorno dell'anno dal 2001 e un prima e dopo con una tendina da trascinare.",
         "Il pianeta adesso: una mappa del mondo con giorno e notte che avanzano in tempo reale, le luci delle città, la flotta di satelliti in diretta, gli eventi naturali attivi (incendi, tempeste, vulcani e iceberg) e le foto della camera EPIC, scattate a 1,5 milioni di km.",
         "Niente account né database: l'URL conserva la vista, il dispositivo conserva i luoghi salvati e il server fa solo cache delle API esterne. Il dominio (orbite, nuvole, sole ed eventi) è fatto di regole pure testate con Vitest. È un progetto personale open source, con licenza MIT e senza legami ufficiali con la NASA.",
+        "È anche la spedizione 15 di Gatlas, il mio atlante di curiosità, e il repository ha un unico comando (verificar) che esegue il controllo dei tipi, i test e la build.",
       ],
     },
     cresce: {

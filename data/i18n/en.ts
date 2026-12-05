@@ -96,6 +96,31 @@ export const en: ContentText = {
       ],
       coverAlt: "Dashboard: revenue and forecast",
     },
+    gatlas: {
+      summary:
+        "Interactive atlas of curiosities built on real data: the sky on any date, today's earthquakes, the other side of the Earth, the geography of your name and 11 more expeditions, guided by a cartographer cat. No account, no data server and no tracking.",
+      points: [
+        "Open data about the sky, the Earth, life and human memory is everywhere, but it sits in technical portals and answers questions nobody asked. Gatlas goes the other way: each expedition starts from a simple question, like what is on the other side of the Earth or what the sky looked like the day you were born, and answers it with a source, the date of the query and explicit limits.",
+        "There are 15 expeditions across five domains (Universe, Planet, Nature, History and Humanity). Among them: Antes de Mim, with the world on the day you were born; Mesmo Céu, which rebuilds the stars of a date and turns them into a poster in PNG or SVG; Pulso, with the last hours' earthquakes on a map; Antípoda; Fronteiras, to see the world that no longer exists in 1945, 1985 or 2000; Xará, the geography of a name from the IBGE census; and Gatélite, the door to my other satellite project.",
+        "Every expedition follows the same contract, so visitors learn it once: question, minimal form, clickable examples, result with insights, methodology and sources, save, share and the next expedition. The flow handles loading, empty and error states, and every map or chart has an equivalent accessible table.",
+        "The site is static (Next.js 16 export) and queries go from the browser straight to open sources: Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, the World Bank and CelesTrak, among others. Star positions, Moon phases and the night sky are computed on the device with astronomy-engine and satellite.js, and the maps use d3-geo over Natural Earth data.",
+        "It has a local diary of visited expeditions, favorites and saved discoveries, with JSON export and import, a reproducible share link (personal data is left out by default), a PNG card generated in the browser, global search with Ctrl+K and support for reduced motion. The SeeB accessibility panel, my other project, is embedded on every page.",
+        "The design is an open sky with the Earth rising: condensed typography, a bracket-cornered card for each tool, a pair of colors per domain and a footer with a giant cat whose eyes follow the cursor. SEO was planned from the start, with metadata and an Open Graph image of its own for every expedition, JSON-LD, sitemap and manifest. It's an open source personal project, MIT licensed.",
+      ],
+      alts: [
+        "Gatlas home page, with the cartographer cat and the Earth rising on the horizon",
+        "Catalog of Gatlas's 15 expeditions, with search and domain filters",
+        "Section showing the path from open data to the atlas page",
+        "Mesmo Céu expedition, with a star map for a date and the Sun, Moon and stars details",
+        "Pulso expedition, with the last 24 hours of earthquakes on the world map",
+        "Última Luz expedition, with day and night over the planet",
+        "Xará expedition, with births per decade for a name in Brazil",
+        "Fronteiras expedition, with the 1985 world map and the Soviet Union highlighted",
+        "Gatlas home page on a phone",
+        "Mesmo Céu sky poster on a phone",
+        "Pulso expedition on a phone, with the earthquake map",
+      ],
+    },
     carretel: {
       summary:
         "My own SaaS for sewing workshops: it records the cut, proves the delivery and collects payment by Pix from a phone, even on a weak signal. Bilingual, in Portuguese and Spanish.",
@@ -137,6 +162,7 @@ export const en: ContentText = {
         "The Weather tab shows the place's last 14 days side by side and estimates the cloud cover of each one from the image's color, with sunrise and sunset. Passes of 14 satellites over the last and next 24 hours are calculated in the browser, with SGP4 in a Web Worker. There is also a time-lapse of the same day of the year since 2001 and a before and after with a draggable curtain.",
         "The planet now: a world map with day and night moving in real time, city lights, the live satellite fleet, active natural events (wildfires, storms, volcanoes and icebergs) and photos from the EPIC camera, taken 1.5 million km away.",
         "There is no account and no database: the URL stores the view, the device stores saved places and the server only caches the external APIs. The domain (orbits, clouds, sun and events) is made of pure rules tested with Vitest. It's an open source personal project, MIT licensed and with no official link to NASA.",
+        "It is also expedition 15 of Gatlas, my atlas of curiosities, and the repository has a single command (verificar) that runs type checking, tests and the build.",
       ],
       alts: [
         "Gatélite home page, with the Earth photographed today by the EPIC camera",
@@ -152,6 +178,8 @@ export const en: ContentText = {
         "Table of tracked satellites, by resolution and swath width",
         "Gatélite brand page",
         "Gatélite 404 page, Out of the swath",
+        "Night lights layer over São Paulo and the surrounding state",
+        "Gatélite About page, explaining how satellite passes are calculated and the data sources",
         "Gatélite home page on a phone",
         "Explorer on a phone, with the Weather tab open",
         "The planet now on a phone",

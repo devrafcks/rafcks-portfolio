@@ -45,6 +45,18 @@ export const nl: ContentText = {
         "Ik bouwde het systeem bij ByStartup in ongeveer drie maanden. Het productidee kwam van de klant. Het prototype, het productontwerp, de full stack ontwikkeling en de infrastructuur waren van mij, van de front-end tot de database, de integraties en de deploy. De screenshots komen uit een testaccount met fictieve gegevens.",
       ],
     },
+    gatlas: {
+      summary:
+        "Interactieve atlas van wetenswaardigheden met echte data: de hemel op elke datum, de aardbevingen van nu, de andere kant van de aarde, de geografie van je naam en nog 11 expedities, begeleid door een kartograaf-kat. Zonder account, zonder dataserver en zonder tracking.",
+      points: [
+        "Open data over de hemel, de aarde, het leven en het menselijk geheugen is overal te vinden, maar staat in technische portalen en beantwoordt vragen die niemand heeft gesteld. Gatlas doet het omgekeerde: elke expeditie begint bij een eenvoudige vraag, zoals wat er aan de andere kant van de aarde ligt of hoe de hemel eruitzag op de dag dat je geboren werd, en antwoordt met bron, datum van de opvraging en expliciete grenzen.",
+        "Er zijn 15 expedities in vijf domeinen (Heelal, Planeet, Natuur, Geschiedenis en Mensheid). Daaronder: Antes de Mim, met de wereld op de dag dat je geboren werd; Mesmo Céu, dat de sterren van een datum reconstrueert en er een poster in PNG of SVG van maakt; Pulso, met de aardbevingen van de laatste uren op de kaart; Antípoda; Fronteiras, om de wereld te zien die in 1945, 1985 of 2000 niet meer bestond; Xará, de geografie van een naam volgens de volkstelling van het IBGE; en Gatélite, de deur naar mijn andere satellietproject.",
+        "Elke expeditie volgt hetzelfde stramien, zodat de bezoeker het maar één keer hoeft te leren: vraag, minimaal formulier, klikbare voorbeelden, resultaat met inzichten, methodologie en bronnen, opslaan, delen en de volgende expeditie. De flow behandelt laad-, lege en foutstatussen, en elke kaart of grafiek heeft een gelijkwaardige toegankelijke tabel.",
+        "De site is statisch (Next.js 16-export) en de opvragingen gaan vanuit de browser rechtstreeks naar open bronnen: onder meer Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, de Wereldbank en CelesTrak. Posities van hemellichamen, maanfasen en de sterrenhemel worden op het apparaat zelf berekend met astronomy-engine en satellite.js, en de kaarten gebruiken d3-geo met Natural Earth-data.",
+        "Er is een lokaal dagboek met bezochte expedities, favorieten en bewaarde ontdekkingen, met JSON-export en -import, een reproduceerbare deellink (persoonlijke gegevens blijven standaard buiten beschouwing), een in de browser gegenereerde PNG-kaart, globaal zoeken met Ctrl+K en respect voor verminderde beweging. Het toegankelijkheidspaneel SeeB, mijn andere project, zit op elke pagina.",
+        "Het ontwerp is een open hemel met een opkomende aarde: smalle letters, een kaart met haakjeshoeken voor elk hulpmiddel, een kleurenpaar per domein en een footer met een reuzenkat wiens ogen de cursor volgen. SEO was vanaf het begin ingepland, met eigen metadata en een eigen Open Graph-afbeelding per expeditie, JSON-LD, sitemap en manifest. Het is een persoonlijk open-sourceproject met MIT-licentie.",
+      ],
+    },
     carretel: {
       summary:
         "Mijn eigen SaaS voor naaiateliers: het registreert de snit, bewijst de levering en int via Pix vanaf de telefoon, zelfs bij zwak bereik. Tweetalig, in het Portugees en Spaans.",
@@ -66,6 +78,7 @@ export const nl: ContentText = {
         "Het tabblad Weer zet de laatste 14 dagen van de plek naast elkaar en schat de bewolking van elke dag uit de kleur van het beeld, met zonsopgang en zonsondergang. Overvluchten van 14 satellieten in de afgelopen en komende 24 uur worden in de browser berekend, met SGP4 in een Web Worker. Er is ook een timelapse van dezelfde dag van het jaar sinds 2001 en een voor-en-na met een versleepbaar gordijn.",
         "De planeet nu: een wereldkaart met dag en nacht in realtime, stadslichten, de satellietvloot live, actieve natuurverschijnselen (bosbranden, stormen, vulkanen en ijsbergen) en foto's van de EPIC-camera, genomen op 1,5 miljoen km afstand.",
         "Geen account en geen database: de URL bewaart de weergave, het apparaat de opgeslagen plekken en de server cachet alleen de externe API's. Het domein (banen, wolken, zon en verschijnselen) bestaat uit pure regels getest met Vitest. Het is een open source persoonlijk project onder MIT-licentie, zonder officiële band met NASA.",
+        "Het is ook expeditie 15 van Gatlas, mijn atlas van wetenswaardigheden, en de repository heeft één commando (verificar) dat typecontrole, tests en de build uitvoert.",
       ],
     },
     cresce: {

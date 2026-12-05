@@ -47,6 +47,18 @@ export const fr: ContentText = {
         "J'ai construit le système chez ByStartup en environ trois mois. L'idée du produit venait du client. Le prototype, le design produit, le développement full stack et l'infrastructure étaient à moi, du front-end à la base de données, aux intégrations et au déploiement. Les captures viennent d'un compte de test avec des données fictives.",
       ],
     },
+    gatlas: {
+      summary:
+        "Atlas interactif de curiosités fondé sur des données réelles : le ciel de n'importe quelle date, les séismes d'aujourd'hui, l'autre côté de la Terre, la géographie de ton prénom et 11 autres expéditions, guidées par un chat cartographe. Sans compte, sans serveur de données et sans traçage.",
+      points: [
+        "Les données ouvertes sur le ciel, la Terre, la vie et la mémoire humaine abondent, mais elles se cachent dans des portails techniques et répondent à des questions que personne n'a posées. Gatlas prend le chemin inverse : chaque expédition part d'une question simple, comme ce qui se trouve de l'autre côté de la Terre ou à quoi ressemblait le ciel le jour de ta naissance, et répond avec la source, la date de la requête et des limites explicites.",
+        "Il y a 15 expéditions réparties en cinq domaines (Univers, Planète, Nature, Histoire et Humanité). Parmi elles : Antes de Mim, avec le monde le jour de ta naissance ; Mesmo Céu, qui reconstitue les étoiles d'une date et en fait une affiche en PNG ou SVG ; Pulso, avec les séismes des dernières heures sur la carte ; Antípoda ; Fronteiras, pour voir le monde qui n'existe plus en 1945, 1985 ou 2000 ; Xará, la géographie d'un prénom d'après le recensement de l'IBGE ; et Gatélite, la porte vers mon autre projet de satellites.",
+        "Chaque expédition suit le même contrat, pour que le visiteur ne l'apprenne qu'une fois : question, formulaire minimal, exemples cliquables, résultat avec analyses, méthodologie et sources, enregistrer, partager et expédition suivante. Le parcours gère les états de chargement, de vide et d'erreur, et chaque carte ou graphique a un tableau accessible équivalent.",
+        "Le site est statique (export de Next.js 16) et les requêtes partent du navigateur directement vers les sources ouvertes : Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, Banque mondiale et CelesTrak, entre autres. Les positions des astres, les phases de la Lune et le ciel étoilé sont calculés sur l'appareil avec astronomy-engine et satellite.js, et les cartes utilisent d3-geo sur les données de Natural Earth.",
+        "Il y a un journal local des expéditions visitées, des favorites et des découvertes enregistrées, avec export et import en JSON, un lien de partage reproductible (les données personnelles sont exclues par défaut), une carte PNG générée dans le navigateur, une recherche globale avec Ctrl+K et le respect du mouvement réduit. Le panneau d'accessibilité SeeB, mon autre projet, est intégré à toutes les pages.",
+        "Le design est un ciel ouvert avec la Terre qui se lève : typographie condensée, une carte aux coins en crochet pour chaque outil, une paire de couleurs par domaine et un pied de page avec un chat géant dont les yeux suivent le curseur. Le SEO a été pensé dès le départ, avec des métadonnées et une image Open Graph propres à chaque expédition, JSON-LD, sitemap et manifest. C'est un projet personnel open source, sous licence MIT.",
+      ],
+    },
     carretel: {
       summary:
         "Mon propre SaaS pour les ateliers de couture : il enregistre la coupe, prouve la livraison et encaisse par Pix depuis le téléphone, même avec un signal faible. Bilingue, en portugais et en espagnol.",
@@ -68,6 +80,7 @@ export const fr: ContentText = {
         "L'onglet Météo montre les 14 derniers jours du lieu côte à côte et estime la couverture nuageuse de chacun à partir de la couleur de l'image, avec lever et coucher du soleil. Les passages de 14 satellites sur les dernières et prochaines 24 heures sont calculés dans le navigateur, avec SGP4 dans un Web Worker. Il y a aussi un time-lapse du même jour de l'année depuis 2001 et un avant/après avec un rideau à faire glisser.",
         "La planète maintenant : une carte du monde avec le jour et la nuit qui avancent en temps réel, les lumières des villes, la flotte de satellites en direct, les événements naturels actifs (incendies, tempêtes, volcans et icebergs) et les photos de la caméra EPIC, prises à 1,5 million de km.",
         "Pas de compte ni de base de données : l'URL garde la vue, l'appareil garde les lieux enregistrés et le serveur ne fait que mettre en cache les API externes. Le domaine (orbites, nuages, soleil et événements) est fait de règles pures testées avec Vitest. C'est un projet personnel open source, sous licence MIT et sans lien officiel avec la NASA.",
+        "C'est aussi l'expédition 15 de Gatlas, mon atlas de curiosités, et le dépôt a une commande unique (verificar) qui lance la vérification des types, les tests et le build.",
       ],
     },
     cresce: {

@@ -96,6 +96,31 @@ export const es: ContentText = {
       ],
       coverAlt: "Dashboard: facturación y proyección",
     },
+    gatlas: {
+      summary:
+        "Atlas interactivo de curiosidades con datos reales: el cielo de cualquier fecha, los terremotos de ahora, el otro lado de la Tierra, la geografía de tu nombre y 11 expediciones más, guiadas por un gato cartógrafo. Sin cuenta, sin servidor de datos y sin rastreo.",
+      points: [
+        "Hay datos abiertos sobre el cielo, la Tierra, la vida y la memoria humana por todas partes, pero están en portales técnicos y responden preguntas que nadie hizo. Gatlas hace el camino contrario: cada expedición parte de una pregunta simple, como qué hay al otro lado de la Tierra o cómo era el cielo el día en que naciste, y responde con fuente, fecha de la consulta y límites explícitos.",
+        "Son 15 expediciones en cinco dominios (Universo, Planeta, Naturaleza, Historia y Humanidad). Entre ellas: Antes de Mim, con el mundo el día en que naciste; Mesmo Céu, que reconstruye las estrellas de una fecha y las convierte en un póster en PNG o SVG; Pulso, con los terremotos de las últimas horas en el mapa; Antípoda; Fronteiras, para ver el mundo que dejó de existir en 1945, 1985 o 2000; Xará, la geografía de un nombre según el censo del IBGE; y Gatélite, la puerta a mi otro proyecto de satélites.",
+        "Cada expedición sigue el mismo contrato, para que el visitante lo aprenda una sola vez: pregunta, formulario mínimo, ejemplos clicables, resultado con insights, metodología y fuentes, guardar, compartir y la siguiente expedición. El flujo contempla carga, vacío y error, y todo mapa o gráfico tiene una tabla accesible equivalente.",
+        "El sitio es estático (export de Next.js 16) y las consultas salen del navegador directo a las fuentes abiertas: Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, Banco Mundial y CelesTrak, entre otras. Las posiciones de los astros, las fases de la Luna y el cielo estrellado se calculan en el propio dispositivo, con astronomy-engine y satellite.js, y los mapas usan d3-geo sobre datos de Natural Earth.",
+        "Tiene un diario local de expediciones visitadas, favoritas y descubrimientos guardados, con exportación e importación en JSON, enlace de compartir reproducible (los datos personales quedan fuera por defecto), una tarjeta PNG generada en el navegador, búsqueda global con Ctrl+K y respeto al movimiento reducido. El panel de accesibilidad SeeB, mi otro proyecto, va integrado en todas las páginas.",
+        "El diseño es un cielo abierto con la Tierra naciendo: tipografía condensada, una tarjeta con esquinas en corchete para cada herramienta, un par de colores por dominio y un pie de página con un gato gigante cuyos ojos siguen el cursor. El SEO se pensó desde el principio, con metadatos e imagen Open Graph propios para cada expedición, JSON-LD, sitemap y manifest. Es un proyecto personal de código abierto, con licencia MIT.",
+      ],
+      alts: [
+        "Página de inicio de Gatlas, con el gato cartógrafo y la Tierra naciendo en el horizonte",
+        "Catálogo con las 15 expediciones de Gatlas, con búsqueda y filtros por dominio",
+        "Sección que muestra el camino del dato abierto a la página del atlas",
+        "Expedición Mesmo Céu, con el mapa de estrellas de una fecha y los datos del Sol, la Luna y las estrellas",
+        "Expedición Pulso, con los terremotos de las últimas 24 horas en el mapamundi",
+        "Expedición Última Luz, con el día y la noche sobre el planeta",
+        "Expedición Xará, con los nacimientos por década de un nombre en Brasil",
+        "Expedición Fronteiras, con el mapa del mundo de 1985 y la Unión Soviética resaltada",
+        "Página de inicio de Gatlas en el celular",
+        "Póster del cielo de la expedición Mesmo Céu en el celular",
+        "Expedición Pulso en el celular, con el mapa de los terremotos",
+      ],
+    },
     carretel: {
       summary:
         "Mi SaaS propio para talleres de costura: registra el corte, comprueba la entrega y cobra por Pix desde el celular, incluso con poca señal. Bilingüe, en portugués y español.",
@@ -137,6 +162,7 @@ export const es: ContentText = {
         "La pestaña Tiempo muestra los últimos 14 días del lugar lado a lado y estima la nubosidad de cada uno por el color de la imagen, con la salida y la puesta del Sol. Los pasos de 14 satélites en las últimas y las próximas 24 horas se calculan en el navegador, con SGP4 en un Web Worker. También hay un time-lapse del mismo día del año desde 2001 y un antes y después con cortina deslizable.",
         "El planeta ahora: un mapamundi con el día y la noche avanzando en tiempo real, las luces de las ciudades, la flota de satélites en vivo, los eventos naturales activos (incendios, tormentas, volcanes e icebergs) y las fotos de la cámara EPIC, tomadas a 1,5 millones de km.",
         "No hay cuenta ni base de datos: la URL guarda la vista, el dispositivo guarda los lugares guardados y el servidor solo hace caché de las APIs externas. El dominio (órbitas, nubes, Sol y eventos) está hecho de reglas puras probadas con Vitest. Es un proyecto personal de código abierto, con licencia MIT y sin vínculo oficial con la NASA.",
+        "También es la expedición 15 de Gatlas, mi atlas de curiosidades, y el repositorio tiene un único comando (verificar) que ejecuta la revisión de tipos, las pruebas y el build.",
       ],
       alts: [
         "Página de inicio de Gatélite, con la Tierra fotografiada hoy por la cámara EPIC",
@@ -152,6 +178,8 @@ export const es: ContentText = {
         "Tabla de los satélites seguidos, por resolución y ancho de franja",
         "Página de la marca de Gatélite",
         "Página 404 de Gatélite, Fuera de la franja",
+        "Capa de luces nocturnas sobre São Paulo y el interior del estado",
+        "Página Sobre de Gatélite, con la explicación de cómo se calculan las pasadas de los satélites y las fuentes de los datos",
         "Página de inicio de Gatélite en el celular",
         "Explorador en el celular, con la pestaña Tiempo abierta",
         "El planeta ahora en el celular",

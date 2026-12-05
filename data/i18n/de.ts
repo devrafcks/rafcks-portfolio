@@ -47,6 +47,18 @@ export const de: ContentText = {
         "Ich habe das System bei ByStartup in etwa drei Monaten gebaut. Die Produktidee kam vom Kunden. Prototyp, Produktdesign, Full-Stack-Entwicklung und Infrastruktur lagen bei mir, vom Frontend über die Datenbank und die Integrationen bis zum Deployment. Die Screenshots stammen aus einem Testkonto mit fiktiven Daten.",
       ],
     },
+    gatlas: {
+      summary:
+        "Interaktiver Atlas der Kuriositäten mit echten Daten: der Himmel an jedem Datum, die Erdbeben von heute, die andere Seite der Erde, die Geografie deines Namens und 11 weitere Expeditionen, geführt von einem Kartografen-Kater. Ohne Konto, ohne Datenserver und ohne Tracking.",
+      points: [
+        "Offene Daten über Himmel, Erde, Leben und menschliche Erinnerung gibt es überall, aber sie liegen in technischen Portalen und beantworten Fragen, die niemand gestellt hat. Gatlas geht den umgekehrten Weg: Jede Expedition beginnt mit einer einfachen Frage, etwa was auf der anderen Seite der Erde liegt oder wie der Himmel an deinem Geburtstag aussah, und antwortet mit Quelle, Abfragedatum und klaren Grenzen.",
+        "Es gibt 15 Expeditionen in fünf Bereichen (Universum, Planet, Natur, Geschichte und Menschheit). Darunter: Antes de Mim mit der Welt an deinem Geburtstag; Mesmo Céu, das die Sterne eines Datums rekonstruiert und als Poster in PNG oder SVG ausgibt; Pulso mit den Erdbeben der letzten Stunden auf der Karte; Antípoda; Fronteiras, um die Welt zu sehen, die 1945, 1985 oder 2000 nicht mehr existierte; Xará, die Geografie eines Namens nach der IBGE-Volkszählung; und Gatélite, das Tor zu meinem anderen Satellitenprojekt.",
+        "Jede Expedition folgt demselben Ablauf, damit Besucher ihn nur einmal lernen müssen: Frage, minimales Formular, anklickbare Beispiele, Ergebnis mit Einordnung, Methodik und Quellen, Speichern, Teilen und die nächste Expedition. Der Ablauf behandelt Lade-, Leer- und Fehlerzustände, und jede Karte und jedes Diagramm hat eine gleichwertige barrierefreie Tabelle.",
+        "Die Seite ist statisch (Next.js-16-Export), und die Abfragen gehen direkt aus dem Browser an offene Quellen: Open-Meteo, USGS, GBIF, IBGE, Wikimedia, Internet Archive, Weltbank und CelesTrak, unter anderem. Positionen von Gestirnen, Mondphasen und der Sternenhimmel werden auf dem Gerät mit astronomy-engine und satellite.js berechnet, und die Karten nutzen d3-geo mit Natural-Earth-Daten.",
+        "Es gibt ein lokales Tagebuch mit besuchten Expeditionen, Favoriten und gespeicherten Entdeckungen, mit JSON-Export und -Import, einen reproduzierbaren Teilen-Link (persönliche Daten bleiben standardmäßig außen vor), eine im Browser erzeugte PNG-Karte, globale Suche mit Strg+K und Rücksicht auf reduzierte Bewegung. Das Barrierefreiheits-Panel SeeB, mein anderes Projekt, ist auf jeder Seite eingebunden.",
+        "Das Design ist ein offener Himmel mit aufgehender Erde: schmale Schrift, eine Karte mit Eckklammern für jedes Werkzeug, ein Farbpaar pro Bereich und eine Fußzeile mit einem riesigen Kater, dessen Augen dem Cursor folgen. SEO war von Anfang an eingeplant, mit eigenen Metadaten und Open-Graph-Bild für jede Expedition, JSON-LD, Sitemap und Manifest. Ein persönliches Open-Source-Projekt unter MIT-Lizenz.",
+      ],
+    },
     carretel: {
       summary:
         "Mein eigenes SaaS für Nähwerkstätten: Es erfasst den Zuschnitt, belegt die Lieferung und kassiert per Pix vom Handy aus, auch bei schwachem Empfang. Zweisprachig, auf Portugiesisch und Spanisch.",
@@ -68,6 +80,7 @@ export const de: ContentText = {
         "Der Tab Wetter zeigt die letzten 14 Tage des Ortes nebeneinander und schätzt die Bewölkung jedes Tages anhand der Bildfarbe, mit Sonnenauf- und -untergang. Überflüge von 14 Satelliten in den letzten und nächsten 24 Stunden werden im Browser berechnet, mit SGP4 in einem Web Worker. Außerdem gibt es einen Zeitraffer desselben Tages im Jahr seit 2001 und ein Vorher-Nachher mit verschiebbarem Vorhang.",
         "Der Planet jetzt: eine Weltkarte mit Tag und Nacht in Echtzeit, Stadtlichtern, der Live-Satellitenflotte, aktiven Naturereignissen (Brände, Stürme, Vulkane und Eisberge) und Fotos der EPIC-Kamera, aufgenommen aus 1,5 Millionen km Entfernung.",
         "Kein Konto, keine Datenbank: Die URL speichert die Ansicht, das Gerät die gespeicherten Orte, und der Server cacht nur die externen APIs. Die Domäne (Umlaufbahnen, Wolken, Sonne und Ereignisse) besteht aus reinen Regeln, getestet mit Vitest. Es ist ein Open-Source-Privatprojekt unter MIT-Lizenz und ohne offizielle Verbindung zur NASA.",
+        "Es ist außerdem Expedition 15 von Gatlas, meinem Atlas der Kuriositäten, und das Repository hat einen einzigen Befehl (verificar), der Typprüfung, Tests und Build ausführt.",
       ],
     },
     cresce: {
