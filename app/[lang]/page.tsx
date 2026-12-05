@@ -18,6 +18,25 @@ const Projects = dynamic(() => import("@/components/sections/Projects").then((mo
 const Contact = dynamic(() => import("@/components/sections/Contact").then((mod) => mod.Contact));
 const Footer = dynamic(() => import("@/components/sections/Footer").then((mod) => mod.Footer));
 
+const bandShots = [
+  "coachup-01-landing-hero",
+  "gatlas-01-inicio",
+  "diario-00-capa",
+  "gatelite-01-inicio",
+  "carretel-d",
+  "t2-01-home",
+  "velory-desktop",
+  "mirante-01b-faturamento",
+  "somnus-d",
+  "apertou-d",
+  "blog-01-home",
+  "coachup-08-dashboard-visao-geral",
+  "voxx",
+  "junto-d",
+  "seeb-hero",
+  "gatelite-03-explorar",
+];
+
 const featuredIds = ["coachup", "gatlas", "gatelite", "mirante", "t2", "carretel", "cresce"];
 
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
@@ -26,13 +45,8 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const t = getDictionary(lang);
   const content = getContent(lang);
 
-  // telas da faixa curva do contato: projetos fora do deck, em 640px pelo otimizador
-  const bandImages = content.projects
-    .filter((project) => !featuredIds.includes(project.id))
-    .map((project) => project.cover ?? project.images.find((image) => image.device === "laptop"))
-    .filter((shot): shot is NonNullable<typeof shot> => Boolean(shot) && shot!.device === "laptop")
-    .slice(0, 12)
-    .map((shot) => ({ src: `/_next/image?url=${encodeURIComponent(shot.src)}&w=640&q=75` }));
+  // telas da faixa curva do contato: lista curada só com heros e telas de site e app (sem diagrama, código ou terminal), em 640px pelo otimizador
+  const bandImages = bandShots.map((name) => ({ src: `/_next/image?url=${encodeURIComponent(`/images/projects/${name}.webp`)}&w=640&q=75` }));
 
   return (
     <>
