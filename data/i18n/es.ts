@@ -460,6 +460,37 @@ export const es: ContentText = {
         "El planeta ahora en el celular",
       ],
     },
+    gatoterra: {
+      summary:
+        "Un observatorio ambiental independiente de Brasil: los focos de calor de ahora, las alertas de deforestación, el humo que llega a tu municipio y la memoria del bosque, con datos abiertos y la fuente de cada número a la vista, guiado por un gato guardián. Sin cuenta, sin servidor de datos y sin rastreo.",
+      points: [
+        "Los datos sobre fuego, deforestación, aire y biodiversidad en Brasil son públicos, pero están en portales técnicos del INPE, el IBGE y la NASA. Gatoterra convierte esos datos en experiencias que cualquier persona entiende, sin perder el rigor de quien produjo el dato: cada número muestra fuente, período, unidad y lo que no dice.",
+        "Son 18 experiencias en cinco dominios. Monitor: Terra em Chamas, con los focos de calor de las últimas horas, Para Onde Vai a Fumaça?, un panorama del fuego, alertas del DETER y el historial del fuego desde 2003. Memoria: O Que Já Foi Verde, Relógio da Floresta, Memória da Terra, con el PRODES por bioma, estado y municipio, y el Arquivo de Cicatrizes. Territorios: los seis biomas, Meu Território, A Dimensão da Perda y Água que permanece. Vida: Habitantes Esquecidos, A Natureza Resiste y bosques fragmentados. Y Ciencia, con metodología, fuentes, glosario y un laboratorio de datos en CSV y JSON.",
+        "Tiene un contrato científico que ninguna pantalla rompe: sin dato no es cero, un foco de calor no es un incendio, una alerta no es una tasa anual, un bioma no es la Amazonía Legal y las estimaciones llevan sello de estimación. Cada experiencia tiene fuente, período, método, estado de error y alternativa accesible.",
+        "El sitio es estático (export de Next.js 16): las consultas salen del navegador directo al INPE (Queimadas y TerraBrasilis), el IBGE, Open-Meteo, la NASA y GBIF, y las series históricas largas se agregan con un script y se publican como JSON. Los mapas usan d3-geo, con Brasil, sus estados y biomas preproyectados en SVG. No hay cuenta, servidor de datos, anuncios ni rastreo, y el sitio nunca pide tu ubicación.",
+        "El diseño es un bosque que se abre: la página de inicio empieza en un paisaje quieto bajo la niebla y, al hacer scroll, una ventana de bosque vivo crece hasta ocupar la pantalla. El contenido va en hojas de papel sobre un marco verde noche, y el pie de página tiene una sierra punteada con niebla en movimiento y el gato guardián de pie sobre ella, la misma silueta de Gatlas y Gatélite, con un brote en la cabeza.",
+        "Cierra la trilogía de Gatolab: Gatélite observa, Gatlas descubre y Gatoterra preserva. El panel de accesibilidad SeeB, mi otro proyecto, viene integrado, el código usa TypeScript estricto con pruebas en node --test, y es un proyecto personal de código abierto, con licencia MIT.",
+      ],
+      alts: [
+        "Página de inicio de Gatoterra, con el bosque vivo bajo la luz del sol",
+        "Panorama del Fuego, con dos semanas de focos de calor en un panel",
+        "Terra em Chamas, con los focos de calor de las últimas 24 horas en el mapa de Brasil",
+        "Alertas de deforestación del DETER en la Amazonía y el Cerrado",
+        "Historial del fuego, con el satélite de referencia desde 2003",
+        "Para Onde Vai a Fumaça?, con la calidad del aire de un municipio",
+        "Memória da Terra, con la deforestación del PRODES por bioma, estado y municipio",
+        "Relógio da Floresta, con cuánto se pierde por segundo, en promedio",
+        "O Que Já Foi Verde, con la carretera BR-163 vista por satélite a lo largo de los años",
+        "Arquivo de Cicatrizes, con estudios de caso y fuentes primarias",
+        "Los seis mundos de Brasil, con el mapa de los biomas",
+        "A Dimensão da Perda, con la deforestación convertida en campos de fútbol y otras escalas",
+        "Água que permanece, con el caudal del río comparado con décadas anteriores",
+        "Bosques fragmentados, con los fragmentos de bosque en el mapa del PRODES",
+        "Página de inicio de Gatoterra en el móvil",
+        "Terra em Chamas en el móvil",
+        "Los seis mundos de Brasil en el móvil",
+      ],
+    },
     cresce: {
       summary:
         "SaaS de gestión para micro y pequeños negocios. Reescribí el producto en Next.js 16 y migré la infraestructura a Neon y Vercel.",

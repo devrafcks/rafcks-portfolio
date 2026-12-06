@@ -23,6 +23,7 @@ const bandShots = [
   "gatlas-01-inicio",
   "diario-00-capa",
   "gatelite-01-inicio",
+  "gatoterra-11-biomas",
   "carretel-d",
   "t2-01-home",
   "velory-desktop",
@@ -38,7 +39,7 @@ const bandShots = [
   "gatelite-03-explorar",
 ];
 
-const featuredIds = ["coachup", "gatlas", "gatelite", "mirante", "t2", "carretel", "cresce"];
+const featuredIds = ["coachup", "gatlas", "gatelite", "gatoterra", "mirante", "t2", "carretel", "cresce"];
 
 export default async function HomePage({ params }: { params: Promise<{ lang: string }> }) {
   const { lang } = await params;

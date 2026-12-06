@@ -191,6 +191,18 @@ export const nl: ContentText = {
         "Het is ook expeditie 15 van Gatlas, mijn atlas van wetenswaardigheden, en de repository heeft één commando (verificar) dat typecontrole, tests en de build uitvoert.",
       ],
     },
+    gatoterra: {
+      summary:
+        "Een onafhankelijk milieuobservatorium voor Brazilië: de brandhaarden van nu, ontbossingsmeldingen, de rook die jouw gemeente bereikt en het geheugen van het bos, met open data en de bron van elk getal in beeld, begeleid door een wachterskat. Geen account, geen dataserver en geen tracking.",
+      points: [
+        "Gegevens over vuur, ontbossing, lucht en biodiversiteit in Brazilië zijn openbaar, maar zitten in technische portalen van INPE, IBGE en NASA. Gatoterra maakt er ervaringen van die iedereen begrijpt, zonder de nauwkeurigheid van de makers te verliezen: elk getal toont bron, periode, eenheid en wat het niet zegt.",
+        "Er zijn 18 ervaringen in vijf domeinen. Monitor: Terra em Chamas, met de brandhaarden van de afgelopen uren, Para Onde Vai a Fumaça?, een vuurpanorama, DETER-meldingen en de brandgeschiedenis sinds 2003. Geheugen: O Que Já Foi Verde, Relógio da Floresta, Memória da Terra, met PRODES per bioom, deelstaat en gemeente, en het Arquivo de Cicatrizes. Gebieden: de zes biomen, Meu Território, A Dimensão da Perda en Água que permanece. Leven: Habitantes Esquecidos, A Natureza Resiste en versnipperde bossen. En Wetenschap, met methodologie, bronnen, een woordenlijst en een datalab in CSV en JSON.",
+        "Er geldt een wetenschappelijk contract dat geen scherm breekt: geen data is geen nul, een brandhaard is geen bosbrand, een melding is geen jaarcijfer, een bioom is niet Amazônia Legal en schattingen krijgen een schattingslabel. Elke ervaring heeft bron, periode, methode, foutstatus en een toegankelijk alternatief.",
+        "De site is statisch (Next.js 16-export): verzoeken gaan vanuit de browser rechtstreeks naar INPE (Queimadas en TerraBrasilis), IBGE, Open-Meteo, NASA en GBIF, en lange historische reeksen worden met een script geaggregeerd en als JSON gepubliceerd. De kaarten gebruiken d3-geo, met Brazilië, de deelstaten en biomen vooraf geprojecteerd in SVG. Geen account, dataserver, advertenties of tracking, en de site vraagt nooit om je locatie.",
+        "Het ontwerp is een bos dat opengaat: de homepage begint met een stil landschap in de mist en tijdens het scrollen groeit een venster van levend bos tot het het scherm vult. De inhoud staat op papieren vellen in een nachtgroen kader, en de footer heeft een gestippelde bergketen met bewegende mist en de wachterskat erop, hetzelfde silhouet als Gatlas en Gatélite, met een spruit op zijn kop.",
+        "Het maakt de Gatolab-trilogie compleet: Gatélite observeert, Gatlas ontdekt en Gatoterra bewaart. Het toegankelijkheidspaneel SeeB, mijn andere project, is ingebouwd, de code gebruikt strikte TypeScript met tests via node --test, en het is een persoonlijk open source-project met MIT-licentie.",
+      ],
+    },
     cresce: {
       summary: "Beheer-SaaS voor micro- en kleine bedrijven. Ik herschreef het product in Next.js 16 en verhuisde de infrastructuur naar Neon en Vercel.",
       points: [

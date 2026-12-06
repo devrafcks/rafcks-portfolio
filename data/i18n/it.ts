@@ -191,6 +191,18 @@ export const it: ContentText = {
         "È anche la spedizione 15 di Gatlas, il mio atlante di curiosità, e il repository ha un unico comando (verificar) che esegue il controllo dei tipi, i test e la build.",
       ],
     },
+    gatoterra: {
+      summary:
+        "Un osservatorio ambientale indipendente del Brasile: i focolai di calore di adesso, gli allarmi di deforestazione, il fumo che arriva al tuo comune e la memoria della foresta, con dati aperti e la fonte di ogni numero in vista, guidato da un gatto guardiano. Niente account, niente server di dati e niente tracciamento.",
+      points: [
+        "I dati su fuoco, deforestazione, aria e biodiversità in Brasile sono pubblici, ma restano nei portali tecnici di INPE, IBGE e NASA. Gatoterra li trasforma in esperienze che chiunque capisce, senza perdere il rigore di chi li produce: ogni numero mostra fonte, periodo, unità e ciò che non dice.",
+        "Sono 18 esperienze in cinque ambiti. Monitor: Terra em Chamas, con i focolai delle ultime ore, Para Onde Vai a Fumaça?, un panorama del fuoco, gli allarmi DETER e la storia del fuoco dal 2003. Memoria: O Que Já Foi Verde, Relógio da Floresta, Memória da Terra, con il PRODES per bioma, stato e comune, e l'Arquivo de Cicatrizes. Territori: i sei biomi, Meu Território, A Dimensão da Perda e Água que permanece. Vita: Habitantes Esquecidos, A Natureza Resiste e foreste frammentate. E Scienza, con metodologia, fonti, glossario e un laboratorio di dati in CSV e JSON.",
+        "C'è un contratto scientifico che nessuna schermata rompe: dato mancante non è zero, un focolaio di calore non è un incendio, un allarme non è un tasso annuale, un bioma non è l'Amazzonia Legale e le stime portano un bollino di stima. Ogni esperienza ha fonte, periodo, metodo, stato di errore e alternativa accessibile.",
+        "Il sito è statico (export di Next.js 16): le richieste partono dal browser direttamente verso INPE (Queimadas e TerraBrasilis), IBGE, Open-Meteo, NASA e GBIF, e le lunghe serie storiche vengono aggregate da uno script e pubblicate come JSON. Le mappe usano d3-geo, con il Brasile, gli stati e i biomi pre-proiettati in SVG. Niente account, server di dati, pubblicità o tracciamento, e il sito non chiede mai la tua posizione.",
+        "Il design è una foresta che si apre: la home parte da un paesaggio fermo nella nebbia e, scorrendo, una finestra di foresta viva cresce fino a riempire lo schermo. I contenuti stanno su fogli di carta sopra una cornice verde notte, e il footer ha una catena montuosa a puntini con la nebbia che si muove e il gatto guardiano in piedi sopra, la stessa silhouette di Gatlas e Gatélite, con un germoglio in testa.",
+        "Chiude la trilogia del Gatolab: Gatélite osserva, Gatlas scopre e Gatoterra preserva. Il pannello di accessibilità SeeB, il mio altro progetto, è integrato, il codice usa TypeScript strict con test su node --test, ed è un progetto personale open source con licenza MIT.",
+      ],
+    },
     cresce: {
       summary:
         "SaaS gestionale per micro e piccole imprese. Ho riscritto il prodotto in Next.js 16 e spostato l'infrastruttura su Neon e Vercel.",

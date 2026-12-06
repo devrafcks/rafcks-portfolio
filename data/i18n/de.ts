@@ -191,6 +191,18 @@ export const de: ContentText = {
         "Es ist außerdem Expedition 15 von Gatlas, meinem Atlas der Kuriositäten, und das Repository hat einen einzigen Befehl (verificar), der Typprüfung, Tests und Build ausführt.",
       ],
     },
+    gatoterra: {
+      summary:
+        "Ein unabhängiges Umweltobservatorium für Brasilien: die aktuellen Brandherde, Entwaldungswarnungen, der Rauch, der deine Gemeinde erreicht, und das Gedächtnis des Waldes, mit offenen Daten und der Quelle jeder Zahl im Blick, geführt von einer Wächterkatze. Kein Konto, kein Datenserver und kein Tracking.",
+      points: [
+        "Daten zu Feuer, Entwaldung, Luft und Biodiversität in Brasilien sind öffentlich, liegen aber in technischen Portalen von INPE, IBGE und NASA. Gatoterra macht daraus Erlebnisse, die jeder versteht, ohne die Sorgfalt derer zu verlieren, die die Daten erheben: Jede Zahl zeigt Quelle, Zeitraum, Einheit und das, was sie nicht aussagt.",
+        "Es gibt 18 Erlebnisse in fünf Bereichen. Monitor: Terra em Chamas mit den Brandherden der letzten Stunden, Para Onde Vai a Fumaça?, ein Brandpanorama, DETER-Warnungen und die Brandgeschichte seit 2003. Gedächtnis: O Que Já Foi Verde, Relógio da Floresta, Memória da Terra mit PRODES nach Biom, Bundesstaat und Gemeinde, und das Arquivo de Cicatrizes. Territorien: die sechs Biome, Meu Território, A Dimensão da Perda und Água que permanece. Leben: Habitantes Esquecidos, A Natureza Resiste und fragmentierte Wälder. Und Wissenschaft mit Methodik, Quellen, Glossar und einem Datenlabor in CSV und JSON.",
+        "Es gilt ein wissenschaftlicher Vertrag, den keine Seite bricht: fehlende Daten sind nicht null, ein Brandherd ist kein Waldbrand, eine Warnung ist keine Jahresrate, ein Biom ist nicht Amazônia Legal, und Schätzungen tragen ein Schätzungssiegel. Jedes Erlebnis hat Quelle, Zeitraum, Methode, Fehlerzustand und eine barrierefreie Alternative.",
+        "Die Seite ist statisch (Next.js-16-Export): Abfragen gehen direkt vom Browser an INPE (Queimadas und TerraBrasilis), IBGE, Open-Meteo, NASA und GBIF, und lange Zeitreihen werden per Skript aggregiert und als JSON veröffentlicht. Die Karten nutzen d3-geo, mit Brasilien, den Bundesstaaten und Biomen vorprojiziert als SVG. Es gibt kein Konto, keinen Datenserver, keine Werbung und kein Tracking, und die Seite fragt nie nach deinem Standort.",
+        "Das Design ist ein Wald, der sich öffnet: Die Startseite beginnt mit einer stillen Landschaft im Nebel, und beim Scrollen wächst ein Fenster lebendigen Waldes, bis es den Bildschirm füllt. Die Inhalte liegen auf Papierblättern über einem nachtgrünen Rahmen, und im Footer steht die Wächterkatze auf einer gepunkteten Bergkette mit ziehendem Nebel, dieselbe Silhouette wie bei Gatlas und Gatélite, mit einem Spross auf dem Kopf.",
+        "Es vervollständigt die Gatolab-Trilogie: Gatélite beobachtet, Gatlas entdeckt und Gatoterra bewahrt. Das Barrierefreiheits-Panel SeeB, mein anderes Projekt, ist eingebaut, der Code nutzt striktes TypeScript mit Tests über node --test, und es ist ein persönliches Open-Source-Projekt unter MIT-Lizenz.",
+      ],
+    },
     cresce: {
       summary:
         "Verwaltungs-SaaS für Kleinst- und Kleinunternehmen. Ich habe das Produkt in Next.js 16 neu geschrieben und die Infrastruktur zu Neon und Vercel verlegt.",

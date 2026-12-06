@@ -460,6 +460,37 @@ export const en: ContentText = {
         "The planet now on a phone",
       ],
     },
+    gatoterra: {
+      summary:
+        "An independent environmental observatory for Brazil: today's fire hotspots, deforestation alerts, the smoke reaching your municipality and the memory of the forest, built on open data with the source of every number in plain sight, guided by a guardian cat. No account, no data server and no tracking.",
+      points: [
+        "Data on fire, deforestation, air and biodiversity in Brazil is public, but it sits in technical portals from INPE, IBGE and NASA. Gatoterra turns that data into experiences anyone can understand, without losing the rigor of whoever produced it: every number shows its source, period, unit and what it does not say.",
+        "There are 18 experiences across five domains. Monitor: Terra em Chamas, with the last hours' fire hotspots, Para Onde Vai a Fumaça?, a fire overview, DETER alerts and the fire history since 2003. Memory: O Que Já Foi Verde, Relógio da Floresta, Memória da Terra, with PRODES by biome, state and municipality, and the Arquivo de Cicatrizes. Territories: the six biomes, Meu Território, A Dimensão da Perda and Água que permanece. Life: Habitantes Esquecidos, A Natureza Resiste and fragmented forests. And Science, with methodology, sources, a glossary and a data lab in CSV and JSON.",
+        "It has a scientific contract no screen breaks: no data is not zero, a hotspot is not a wildfire, an alert is not an annual rate, a biome is not the Legal Amazon and estimates carry an estimate badge. Every experience has a source, period, method, error state and accessible alternative.",
+        "The site is static (Next.js 16 export): queries go from the browser straight to INPE (Queimadas and TerraBrasilis), IBGE, Open-Meteo, NASA and GBIF, and long historical series are aggregated by a script and published as JSON. The maps use d3-geo, with Brazil, its states and biomes pre-projected into SVG. There is no account, data server, ads or tracking, and the site never asks for your location.",
+        "The design is a forest that opens up: the home page starts on a still landscape under mist and, as you scroll, a window of living forest grows to fill the screen. Content sits on paper sheets over a night-green frame, and the footer has a dotted mountain range with moving mist and the guardian cat standing on it, the same silhouette as Gatlas and Gatélite, with a sprout on its head.",
+        "It completes the Gatolab trilogy: Gatélite observes, Gatlas discovers and Gatoterra preserves. The SeeB accessibility panel, my other project, is built in, the code uses strict TypeScript with tests in node --test, and it's an open source personal project, MIT licensed.",
+      ],
+      alts: [
+        "Gatoterra home page, with a living forest in the sunlight",
+        "Fire Overview, with two weeks of hotspots in one dashboard",
+        "Terra em Chamas, with the last 24 hours of fire hotspots on the map of Brazil",
+        "DETER deforestation alerts in the Amazon and the Cerrado",
+        "Fire history, with the reference satellite since 2003",
+        "Para Onde Vai a Fumaça?, with the air quality of a municipality",
+        "Memória da Terra, with PRODES deforestation by biome, state and municipality",
+        "Relógio da Floresta, with how much is lost per second, on average",
+        "O Que Já Foi Verde, with the BR-163 highway seen by satellite over the years",
+        "Arquivo de Cicatrizes, with case studies and primary sources",
+        "The six worlds of Brazil, with the biome map",
+        "A Dimensão da Perda, with deforestation converted into football fields and other scales",
+        "Água que permanece, with the river's flow compared to past decades",
+        "Fragmented forests, with forest fragments on the PRODES map",
+        "Gatoterra home page on a phone",
+        "Terra em Chamas on a phone",
+        "The six worlds of Brazil on a phone",
+      ],
+    },
     cresce: {
       summary:
         "Management SaaS for micro and small businesses. I rewrote the product in Next.js 16 and moved the infrastructure to Neon and Vercel.",

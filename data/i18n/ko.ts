@@ -188,6 +188,18 @@ export const ko: ContentText = {
         "제 호기심 아틀라스 Gatlas의 15번째 탐험이기도 하며, 저장소에는 타입 검사, 테스트, 빌드를 한 번에 실행하는 명령(verificar)이 있습니다.",
       ],
     },
+    gatoterra: {
+      summary:
+        "브라질의 독립 환경 관측소. 지금의 화재 열점, 산림 벌채 경보, 당신의 지역에 닿는 연기, 그리고 숲의 기억을 모든 숫자의 출처를 보여 주며 공개 데이터로 전하고, 수호 고양이가 안내합니다. 계정도, 데이터 서버도, 추적도 없습니다.",
+      points: [
+        "브라질의 화재, 산림 벌채, 대기, 생물 다양성 데이터는 공개되어 있지만 INPE, IBGE, NASA의 기술 포털에 흩어져 있습니다. Gatoterra는 이 데이터를 누구나 이해할 수 있는 경험으로 바꾸면서도 데이터를 만든 사람의 엄밀함을 잃지 않습니다. 모든 숫자에 출처, 기간, 단위, 그리고 그 숫자가 말하지 않는 것을 표시합니다.",
+        "다섯 개 분야에 18개의 경험이 있습니다. 모니터: 최근 몇 시간의 열점을 보여 주는 Terra em Chamas, Para Onde Vai a Fumaça?, 화재 파노라마, DETER 경보, 2003년부터의 화재 기록. 기억: O Que Já Foi Verde, Relógio da Floresta, 생물군계·주·지자체별 PRODES를 보는 Memória da Terra, Arquivo de Cicatrizes. 영토: 여섯 개의 생물군계, Meu Território, A Dimensão da Perda, Água que permanece. 생명: Habitantes Esquecidos, A Natureza Resiste, 조각난 숲. 그리고 방법론, 출처, 용어집, CSV와 JSON 데이터 랩을 갖춘 과학입니다.",
+        "어떤 화면도 깨지 않는 과학적 약속이 있습니다. 데이터 없음은 0이 아니고, 열점은 산불이 아니며, 경보는 연간 비율이 아니고, 생물군계는 법정 아마존이 아니며, 추정치에는 추정 표시가 붙습니다. 모든 경험에 출처, 기간, 방법, 오류 상태, 접근 가능한 대안이 있습니다.",
+        "사이트는 정적(Next.js 16 export)이며, 요청은 브라우저에서 INPE(Queimadas, TerraBrasilis), IBGE, Open-Meteo, NASA, GBIF로 바로 가고, 긴 역사 시계열은 스크립트로 집계해 JSON으로 게시합니다. 지도는 d3-geo를 사용하며 브라질, 각 주, 생물군계를 SVG로 미리 투영했습니다. 계정, 데이터 서버, 광고, 추적이 없고 위치를 묻지도 않습니다.",
+        "디자인은 열리는 숲입니다. 홈은 안개 낀 고요한 풍경에서 시작해, 스크롤하면 살아 있는 숲의 창이 화면을 가득 채울 때까지 커집니다. 콘텐츠는 밤의 초록 프레임 위 종이 시트에 놓이고, 푸터에는 안개가 움직이는 점묘 산맥과 그 위에 선 수호 고양이가 있습니다. Gatlas, Gatélite와 같은 실루엣에 머리에는 새싹이 있습니다.",
+        "Gatolab 3부작을 완성합니다. Gatélite는 관찰하고, Gatlas는 발견하고, Gatoterra는 지킵니다. 제 다른 프로젝트인 접근성 패널 SeeB가 내장되어 있고, 코드는 엄격한 TypeScript와 node --test 테스트로 작성했으며, MIT 라이선스의 오픈 소스 개인 프로젝트입니다.",
+      ],
+    },
     cresce: {
       summary: "소상공인을 위한 관리 SaaS. 제품을 Next.js 16으로 다시 작성하고 인프라를 Neon과 Vercel로 옮겼습니다.",
       points: [

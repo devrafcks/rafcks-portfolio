@@ -188,6 +188,18 @@ export const zh: ContentText = {
         "它同时也是我的好奇心图集 Gatlas 的第 15 场探险，仓库里有一条命令（verificar），可一次运行类型检查、测试和构建。",
       ],
     },
+    gatoterra: {
+      summary:
+        "巴西独立环境观测站：此刻的火点、森林砍伐预警、飘到你所在城市的烟雾，以及森林的记忆，全部基于开放数据并标明每个数字的来源，由一只守护猫带路。无需账号，没有数据服务器，也没有追踪。",
+      points: [
+        "巴西关于火灾、森林砍伐、空气和生物多样性的数据是公开的，但散落在 INPE、IBGE 和 NASA 的技术门户里。Gatoterra 把这些数据变成任何人都能看懂的体验，同时不丢失数据生产者的严谨：每个数字都标明来源、时段、单位，以及它不能说明的内容。",
+        "共有 18 个体验，分为五个领域。监测：显示最近几小时火点的 Terra em Chamas、Para Onde Vai a Fumaça?、火情全景、DETER 预警和 2003 年以来的火灾历史。记忆：O Que Já Foi Verde、Relógio da Floresta、按生物群系、州和城市展示 PRODES 的 Memória da Terra，以及 Arquivo de Cicatrizes。领土：六大生物群系、Meu Território、A Dimensão da Perda 和 Água que permanece。生命：Habitantes Esquecidos、A Natureza Resiste 和破碎化的森林。还有科学部分，包括方法论、来源、术语表和 CSV 与 JSON 数据实验室。",
+        "有一份任何页面都不会违背的科学约定：没有数据不等于零，火点不等于火灾，预警不等于年度速率，生物群系不等于法定亚马逊，估算值会带有估算标记。每个体验都有来源、时段、方法、错误状态和无障碍替代内容。",
+        "网站是静态的（Next.js 16 导出）：请求从浏览器直接发往 INPE（Queimadas 和 TerraBrasilis）、IBGE、Open-Meteo、NASA 和 GBIF，长期历史序列由脚本汇总后以 JSON 发布。地图使用 d3-geo，巴西、各州和生物群系都预先投影为 SVG。没有账号、数据服务器、广告或追踪，网站也从不请求你的位置。",
+        "设计是一片逐渐展开的森林：首页从雾中静止的风景开始，向下滚动时，一扇鲜活森林的窗口不断扩大直至铺满屏幕。内容放在夜绿色边框上的纸页里，页脚是一道点阵山脊，雾气流动，守护猫站在上面，与 Gatlas 和 Gatélite 同样的剪影，头上顶着一株嫩芽。",
+        "它完成了 Gatolab 三部曲：Gatélite 观测，Gatlas 发现，Gatoterra 守护。内置了我的另一个项目、无障碍面板 SeeB，代码使用严格模式的 TypeScript 并用 node --test 测试，是一个采用 MIT 许可的开源个人项目。",
+      ],
+    },
     cresce: {
       summary: "面向微型和小型企业的管理 SaaS。我用 Next.js 16 重写了产品，并把基础设施迁到 Neon 和 Vercel。",
       points: [
