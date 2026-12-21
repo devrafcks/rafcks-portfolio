@@ -246,7 +246,7 @@ export const en: ContentText = {
         "I rebuilt everything in Next.js 16 with App Router, React 19, Tailwind CSS 4 and our own design system Midas UI. The home page has a hero with the instructor, a carousel with the plans and prices of each course, the method explained in three steps, a 15-day guarantee, frequently asked questions and a support block.",
         "Each certification has its own sales page, with the steps to master the content, the plan and the price. There are also pages for the Market View course, the Subscription with every course, the Combos, About us, the HP-12C course and a contact form. In total, the migration covers 21 main pages and more than 110 indexed URLs.",
         "I took care of Core Web Vitals, technical SEO, accessibility, animations with GSAP and Three.js, and end-to-end tracking with GA4, Meta Ads (CAPI) and Google Ads, synced with checkout and the sales database. The site uses Supabase and Resend, and the domain goes through Cloudflare.",
-        "I've been the company's full stack developer since May 2026. The screenshots show the public site, with public pages only. The internal Hub, the integrations and the student platform don't appear here.",
+        "I've been the company's full stack developer since May 2026. The Hub is the central system of the operation, and the MCP server I created made that hub available to AI agents, driving the AI-First operation. Today the CS, Marketing, Leadership/Management and Technology teams use the MCP every day, with more than 17k calls. The screenshots show the public site, with public pages only. The Hub screens and the student platform don't appear here.",
       ],
       alts: [
         "T2 Educação home page, with the instructor and the call to the prep courses",
@@ -946,11 +946,11 @@ export const en: ContentText = {
       period: "May 2026 to present",
       mode: "Remote",
       summary:
-        "I've been the full stack developer at T2 Educação since May 2026. I build the Next.js website, our own design system, the internal operations, CRM and automation platform, and funnel tracking. I joined as a front-end developer and, one month later, moved to full stack, with the company's technology in scope.",
+        "I've been the full stack developer at T2 Educação since May 2026. I build the Next.js website, our own design system, the internal operations, CRM and automation platform, and funnel tracking. The Hub is the central system of the operation, and the MCP server I created opened that hub to AI agents and to an AI-First operation. I joined as a front-end developer and, one month later, moved to full stack, with the company's technology in scope.",
       did: [
         "I cut recurring SaaS and infrastructure costs by more than R$ 100k a year (about R$ 8.6k a month), replacing paid website, automation and email marketing tools with our own code and architecture.",
         "I migrated the company website, the blog and the free materials hub from Framer and WordPress to Next.js and React, with our own design system Midas UI: 21 main pages and more than 110 indexed URLs.",
-        "I evolved the architecture of the Hub, the internal platform in production on PostgreSQL and Supabase: more than 68k contacts, more than 670 API routes, more than 120 screens and 200 tables, with our own email marketing engine, automated WhatsApp and email journeys, and an MCP integration with more than 17k calls.",
+        "I evolved the architecture of the Hub, the central system of the operation in production on PostgreSQL and Supabase: more than 68k contacts, more than 670 API routes, more than 120 screens and 200 tables, with our own email marketing engine and automated WhatsApp and email journeys. I created the MCP server (Model Context Protocol) that made this hub available to AI agents and drove the company's AI-First operation. Today every team — CS, Marketing, Leadership/Management and Technology — uses the MCP every day to query data and run processes straight from the Hub, with more than 17k calls.",
         "I implemented end-to-end tracking with GA4, Meta Ads (CAPI) and Google Ads, synced with checkout and the sales database, plus our own abandoned-cart recovery automation, with more than R$ 21k in recovered purchases in the first production tests.",
       ],
       resultValue: "+R$ 100.000",

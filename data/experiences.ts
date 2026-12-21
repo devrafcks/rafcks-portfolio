@@ -33,11 +33,11 @@ export const experiences: Experience[] = [
     period: "mai. 2026 até agora",
     mode: "Remoto",
     summary:
-      "Sou o desenvolvedor full stack da T2 Educação desde maio de 2026. Construo o site em Next.js, o design system próprio, a plataforma interna de operação, CRM e automação e o rastreamento de funil. Entrei como desenvolvedor front-end e, um mês depois, passei a full stack, com a tecnologia da empresa no escopo.",
+      "Sou o desenvolvedor full stack da T2 Educação desde maio de 2026. Construo o site em Next.js, o design system próprio, a plataforma interna de operação, CRM e automação e o rastreamento de funil. O Hub é o sistema central da operação, e o servidor MCP que eu criei abriu essa central para agentes de IA e para uma operação AI-First. Entrei como desenvolvedor front-end e, um mês depois, passei a full stack, com a tecnologia da empresa no escopo.",
     did: [
       "Reduzi os custos recorrentes de SaaS e infraestrutura em mais de R$ 100 mil por ano (cerca de R$ 8,6 mil por mês), substituindo ferramentas pagas de site, automação e e-mail marketing por código e arquitetura próprios.",
       "Migrei o site institucional, o blog e a central de materiais gratuitos de Framer e WordPress para Next.js e React, com o design system próprio Midas UI: 21 páginas principais e mais de 110 URLs indexadas.",
-      "Evoluí a arquitetura do Hub, a plataforma interna em produção com PostgreSQL e Supabase: mais de 68 mil contatos, mais de 670 rotas de API, mais de 120 telas e 200 tabelas, com motor próprio de e-mail marketing, jornadas automatizadas de WhatsApp e e-mail e integração MCP com mais de 17 mil chamadas.",
+      "Evoluí a arquitetura do Hub, o sistema central da operação em produção com PostgreSQL e Supabase: mais de 68 mil contatos, mais de 670 rotas de API, mais de 120 telas e 200 tabelas, com motor próprio de e-mail marketing e jornadas automatizadas de WhatsApp e e-mail. Criei o servidor MCP (Model Context Protocol) que disponibilizou essa central para agentes de IA e impulsionou a operação AI-First da empresa. Hoje todos os times — CS, Marketing, Liderança/Gestão e Tecnologia — usam o MCP no dia a dia para consultar dados e operar processos direto pelo Hub, com mais de 17 mil chamadas.",
       "Implementei o rastreamento ponta a ponta com GA4, Meta Ads (CAPI) e Google Ads, sincronizado com o checkout e o banco de vendas, e uma automação própria de recuperação de carrinho abandonado, com mais de R$ 21 mil em compras recuperadas nos primeiros testes em produção.",
     ],
     result: { value: "+R$ 100.000", label: "por ano em custos de SaaS e infraestrutura" },

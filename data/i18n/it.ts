@@ -117,7 +117,7 @@ export const it: ContentText = {
         "Ho ricostruito tutto in Next.js 16 con App Router, React 19, Tailwind CSS 4 e il design system interno Midas UI. La home ha un hero con il docente, un carosello con i piani e i prezzi di ogni corso, il metodo spiegato in tre passi, una garanzia di 15 giorni, le domande frequenti e un blocco di supporto.",
         "Ogni certificazione ha la sua pagina di vendita, con i passi per padroneggiare i contenuti, il piano e il prezzo. Ci sono anche pagine per il corso Visione di Mercato, l'abbonamento con tutti i corsi, i combo, Chi siamo, il corso di HP-12C e un modulo di contatto. In totale, la migrazione copre 21 pagine principali e più di 110 URL indicizzati.",
         "Mi sono occupato di Core Web Vitals, SEO tecnica, accessibilità, animazioni con GSAP e Three.js e del tracciamento end-to-end con GA4, Meta Ads (CAPI) e Google Ads, sincronizzato con il checkout e il database delle vendite. Il sito usa Supabase e Resend, e il dominio passa da Cloudflare.",
-        "Sono lo sviluppatore full stack dell'azienda da maggio 2026. Gli screenshot mostrano il sito pubblico, solo con pagine pubbliche. L'Hub interno, le integrazioni e la piattaforma degli studenti non compaiono qui.",
+        "Sono lo sviluppatore full stack dell'azienda da maggio 2026. L'Hub è il sistema centrale dell'operazione, e il server MCP che ho creato ha reso questa centrale disponibile agli agenti IA, spingendo l'operazione AI-First. Oggi i team di CS, Marketing, Leadership/Gestione e Tecnologia usano l'MCP ogni giorno, con più di 17 mila chiamate. Gli screenshot mostrano il sito pubblico, solo con pagine pubbliche. Le schermate dell'Hub e la piattaforma degli studenti non compaiono qui.",
       ],
     },
     "t2-blog": {
@@ -487,11 +487,11 @@ export const it: ContentText = {
       period: "mag. 2026 a oggi",
       mode: "Da remoto",
       summary:
-        "Sono lo sviluppatore full stack di T2 Educação da maggio 2026. Costruisco il sito in Next.js, il design system interno, la piattaforma interna di operazioni, CRM e automazione e il tracciamento del funnel. Sono entrato come sviluppatore front-end e, un mese dopo, sono passato a full stack, con la tecnologia dell'azienda sotto la mia responsabilità.",
+        "Sono lo sviluppatore full stack di T2 Educação da maggio 2026. Costruisco il sito in Next.js, il design system interno, la piattaforma interna di operazioni, CRM e automazione e il tracciamento del funnel. L'Hub è il sistema centrale dell'operazione, e il server MCP che ho creato ha aperto questa centrale agli agenti IA e a un'operazione AI-First. Sono entrato come sviluppatore front-end e, un mese dopo, sono passato a full stack, con la tecnologia dell'azienda sotto la mia responsabilità.",
       did: [
         "Ho ridotto i costi ricorrenti di SaaS e infrastruttura di più di R$ 100 mila all'anno (circa R$ 8,6 mila al mese), sostituendo strumenti a pagamento di sito, automazione ed email marketing con codice e architettura propri.",
         "Ho migrato il sito istituzionale, il blog e il centro materiali gratuiti da Framer e WordPress a Next.js e React, con il design system interno Midas UI: 21 pagine principali e più di 110 URL indicizzati.",
-        "Ho fatto evolvere l'architettura dell'Hub, la piattaforma interna in produzione con PostgreSQL e Supabase: più di 68 mila contatti, più di 670 route API, più di 120 schermate e 200 tabelle, con un motore proprio di email marketing, percorsi automatizzati di WhatsApp ed email e integrazione MCP con più di 17 mila chiamate.",
+        "Ho fatto evolvere l'architettura dell'Hub, il sistema centrale dell'operazione in produzione con PostgreSQL e Supabase: più di 68 mila contatti, più di 670 route API, più di 120 schermate e 200 tabelle, con un motore proprio di email marketing e percorsi automatizzati di WhatsApp ed email. Ho creato il server MCP (Model Context Protocol) che ha reso questa centrale disponibile agli agenti IA e ha spinto l'operazione AI-First dell'azienda. Oggi tutti i team — CS, Marketing, Leadership/Gestione e Tecnologia — usano l'MCP ogni giorno per consultare dati e operare processi direttamente dall'Hub, con più di 17 mila chiamate.",
         "Ho implementato il tracciamento end-to-end con GA4, Meta Ads (CAPI) e Google Ads, sincronizzato con il checkout e il database delle vendite, e un'automazione propria di recupero del carrello abbandonato, con più di R$ 21 mila in acquisti recuperati nei primi test in produzione.",
       ],
       resultValue: "+R$ 100.000",
