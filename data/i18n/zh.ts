@@ -111,20 +111,20 @@ export const zh: ContentText = {
     },
     t2: {
       summary:
-        "T2 Educação 官网，这是一所备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融认证的学校。首页把访客从第一屏带到报名，每项认证都有独立的销售页，另有订阅、组合套餐和关于我们页面。用 Next.js 16 重做，重点放在性能、SEO 和转化。",
+        "T2 Educação 官网，这是一所备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融认证的学校。我把机构站、博客和免费资料中心从 Framer 和 WordPress 迁到 Next.js 16 和 React，并使用自有设计系统 Midas UI：21 个主要页面，超过 110 个已收录 URL。",
       points: [
-        "T2 帮助从业者备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融市场认证。网站需要加载快、在 Google 上排名靠前，并把访客从第一屏一路带到报名，而此前它依赖可视化建站工具。",
-        "我用 Next.js 16（App Router）、React 19 和 Tailwind CSS 4 把整站重建了一遍。首页有带讲师的首屏、展示每门课程方案和价格的轮播、分三步讲清楚的学习方法、15 天保障、常见问题和支持模块。",
-        "每项认证都有自己的销售页，包含掌握内容的步骤、方案和价格。此外还有市场视野课程、含全部课程的订阅、组合套餐、关于我们、HP-12C 课程以及联系表单等页面。",
-        "我负责 Core Web Vitals、技术 SEO、无障碍、用 GSAP 和 Three.js 做的动画，以及 GA4 中的转化和结账追踪。网站使用 Supabase 和 Resend，域名经由 Cloudflare。",
-        "我是负责公司技术的开发者。截图展示的是 2026 年 10 月时的公开网站，只包含公开页面。内部 Hub、集成和学员平台不会出现在这里。",
+        "T2 帮助从业者备考 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 等金融市场认证。网站需要加载快、在 Google 上排名靠前，并把访客从第一屏一路带到报名。此前，机构站、博客和免费资料中心依赖 Framer 和 WordPress。",
+        "我用 Next.js 16（App Router）、React 19、Tailwind CSS 4 和自有设计系统 Midas UI 把整站重建了一遍。首页有带讲师的首屏、展示每门课程方案和价格的轮播、分三步讲清楚的学习方法、15 天保障、常见问题和支持模块。",
+        "每项认证都有自己的销售页，包含掌握内容的步骤、方案和价格。此外还有市场视野课程、含全部课程的订阅、组合套餐、关于我们、HP-12C 课程以及联系表单等页面。整次迁移覆盖 21 个主要页面和超过 110 个已收录 URL。",
+        "我负责 Core Web Vitals、技术 SEO、无障碍、用 GSAP 和 Three.js 做的动画，以及用 GA4、Meta Ads（CAPI）和 Google Ads 做的端到端追踪，并与结账和销售数据库同步。网站使用 Supabase 和 Resend，域名经由 Cloudflare。",
+        "我自 2026 年 5 月起担任公司的全栈开发者。截图展示的是公开网站，只包含公开页面。内部 Hub、集成和学员平台不会出现在这里。",
       ],
     },
     "t2-blog": {
       summary:
-        "T2 的公开博客，发布关于金融认证、职业和市场的文章与指南，带有编辑精选、搜索、按认证筛选，并且在手机上阅读舒适。用 Next.js 16 构建，技术 SEO 扎实。",
+        "T2 的公开博客，发布关于金融认证、职业和市场的文章与指南，带有编辑精选、搜索、按认证筛选，并且在手机上阅读舒适。我把博客从 WordPress 迁到 Next.js 16，使用设计系统 Midas UI，并做好技术 SEO。",
       points: [
-        "博客是 T2 最主要的自然流量入口。它需要扎实的技术 SEO、舒适的手机阅读体验，以及让团队简单发布的流程。",
+        "博客是 T2 最主要的自然流量入口。它属于官网、博客和免费资料中心迁到 Next.js 的一部分，需要扎实的技术 SEO、舒适的手机阅读体验，以及让团队简单发布的流程。",
         "首页以一篇编辑精选开头，接着是“你想学什么？”搜索框、最新文章列表，以及带按认证筛选（CPA、CPRO-R、CPRO-I、CFP 和 ANCORD）和分页的文章网格。",
         "每篇文章都有侧边目录（“直达主题”）、作者、日期和阅读时长，并带有 JSON-LD 结构化数据和 Open Graph，让它在 Google 和社交网络上呈现良好。",
         "文章在 T2 的内部后台撰写和发布，博客按需重新验证页面：文章几秒内上线，并且作为静态页面依然很快。",
@@ -134,9 +134,9 @@ export const zh: ContentText = {
     "t2-docs": {
       title: "T2 免费学习资料",
       summary:
-        "T2 的免费资料公开门户：面向 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 的 Excel 表格、PDF 和习题册，支持按认证、主题和格式搜索与筛选。用 Next.js 16 和 Supabase 构建。",
+        "T2 的免费资料公开门户：面向 CPA、CPRO-R、CPRO-I、CFP 和 ANCORD 的 Excel 表格、PDF 和习题册，支持按认证、主题和格式搜索与筛选。我把资料中心迁到 Next.js 16、Supabase 和设计系统 Midas UI。",
       points: [
-        "T2 为备考认证的人，以及想练习金融市场的人，提供免费学习资料。门户把所有资料放进一个目录，既容易浏览，也容易在 Google 上被找到。",
+        "T2 为备考认证的人，以及想练习金融市场的人，提供免费学习资料。门户把所有资料放进一个目录，既容易浏览，也容易在 Google 上被找到，并属于官网和博客迁到 Next.js 的同一次迁移。",
         "每张卡片都显示格式（PDF 或 Excel 表格）、主题、说明、文件大小和发布日期，并带有打开文件的按钮和讲解该资料的课程链接。内容从巴西石油的回测、Black-Scholes 模拟器，到 CFP 习题册都有。",
         "筛选实时生效：按认证分组的标签（CPA、CPRO-R、CPRO-I、CFP 和 ANCORD）、按标题或主题搜索，以及主题和格式选择器，还有清除筛选按钮和无结果时的空状态。",
         "目录来自 Supabase，因此团队发布和更新资料无需重新部署。我用 Next.js 16、Tailwind CSS 4 和 GSAP 构建门户，为 Google 提供动态 sitemap 和 robots，并且在手机上表现良好。",
@@ -457,17 +457,15 @@ export const zh: ContentText = {
       period: "2026 年 5 月至今",
       mode: "远程",
       summary:
-        "我是 T2 Educação 的技术负责人开发者：负责内部管理 Hub、平台间集成、自动化、数据库、基础设施以及全部线上业务。我于 2026 年 5 月以前端开发者身份加入，一个月后晋升为全栈，负责整个技术运营。",
+        "我自 2026 年 5 月起担任 T2 Educação 的全栈开发者。我负责 Next.js 官网、自有设计系统、运营/CRM/自动化内部平台以及漏斗追踪。我以前端开发者身份加入，一个月后转为全栈，负责公司的整体技术。",
       did: [
-        "我把一个依赖多项昂贵集成的系统，变成了一天比一天更自主的平台，把原本依赖第三方工具的部分转为自研。",
-        "开发并迭代 T2 Hub，这是基于 Next.js、React 和 TypeScript 的内部系统，包含任务、客服、带对账的财务、营销、联系人中心、推广和代理、课程库以及 B2B 销售管理等模块。",
-        "把 Hub 与十多个平台集成：客服的 Crisp 和 Crisp AI、ActiveCampaign、Hotmart、Pagar.me、Granatum、开票的 eNotas、Instagram Graph API、YouTube Analytics、WhatsApp 自动化、Google 评价、GitHub、登录用的 Cloudflare Turnstile，以及转化追踪的 GA4。",
-        "在 Supabase 上按领域划分 schema，建模并维护 PostgreSQL 数据库，负责自有 API、Vercel 上的数十个定时任务、PDF、表格和演示文稿的生成，以及监控接口的健康检查。",
-        "我创建了一个 MCP 服务器，让 AI 智能体安全地查询和操作 Hub。",
-        "用 Next.js 16 重建了官网、博客、免费资料门户和落地页，覆盖 Core Web Vitals、技术 SEO、无障碍和追踪。我还负责 Cloudflare（DNS、SSL、缓存、规则和安全）、域名、测试与生产环境以及 CI/CD 流水线。",
+        "我把网站、自动化和邮件营销的付费工具换成自有代码和架构，将 SaaS 和基础设施的经常性成本每年降低超过 R$ 10万（约每月 R$ 8.600）。",
+        "我把机构站、博客和免费资料中心从 Framer 和 WordPress 迁到 Next.js 和 React，使用自有设计系统 Midas UI：21 个主要页面，超过 110 个已收录 URL。",
+        "我推进了内部平台 Hub 的架构，它在 PostgreSQL 和 Supabase 上生产运行：超过 6.8万 联系人、超过 670 条 API 路由、超过 120 个界面和 200 张表，并带有自有邮件营销引擎、WhatsApp 和邮件自动化旅程，以及超过 1.7万 次调用的 MCP 集成。",
+        "我实现了 GA4、Meta Ads（CAPI）和 Google Ads 的端到端追踪，并与结账和销售数据库同步；还做了自有的弃购挽回自动化，在最初的生产测试中挽回了超过 R$ 2.1万 的购买。",
       ],
-      resultValue: "1 个月",
-      resultLabel: "从前端晋升为全栈",
+      resultValue: "+R$ 100.000",
+      resultLabel: "每年节省的 SaaS 和基础设施成本",
     },
     {
       role: "全栈软件工程师（AI 优先）",

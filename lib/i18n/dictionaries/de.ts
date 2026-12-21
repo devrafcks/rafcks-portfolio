@@ -51,12 +51,12 @@ export const de: Dict = {
   about: {
     title: "Vom Problem zum Produkt, das live ist.",
     photoAlt: "Rafael Blanco",
-    lead: "Ich heiße Rafael Henrique Blanco. Ich bin 19, lebe in São Paulo und arbeite als Full-Stack-Entwickler. Ich baue SaaS, Systeme und Apps von Anfang bis Ende, und beim Bauen von Produkten bin ich am stärksten.",
-    savedValue: "+R$ 20.000",
+    lead: "Ich heiße Rafael Henrique Blanco. Ich bin 19, lebe in São Paulo und bin seit Mai 2026 Full-Stack-Entwickler bei T2 Educação. Ich baue SaaS, Systeme und Apps von Anfang bis Ende, und beim Bauen von Produkten bin ich am stärksten.",
+    savedValue: "+R$ 100.000",
     savedLabel:
-      "bei Tools und Infrastruktur gespart. Ich baue intern, wofür das Unternehmen sonst ein SaaS bezahlen würde. So gibt es weniger aus, das Produkt skaliert und der Betrieb hängt nicht von Anbietern ab.",
+      "pro Jahr (~R$ 8,6 Tsd./Monat) an wiederkehrenden SaaS- und Infrastrukturkosten. Bei T2 ersetze ich bezahlte Tools durch eigenen Code und eigene Architektur.",
     paragraphs: [
-      "Ich habe bereits ein ERP mit Kassensystem, Finanzen mit Kontenabgleich und Zahlungs-Gateway gebaut, Apps im App Store und bei Google Play veröffentlicht, Marktplätze, interne Systeme mit Dutzenden Integrationen und mein eigenes SaaS, das sogar bei schwachem Empfang funktioniert.",
+      "Bei T2 baue ich die Website in Next.js, das eigene Designsystem, die interne Plattform für Betrieb, CRM und Automatisierung und das Funnel-Tracking. Davor hatte ich bereits ein ERP mit Kassensystem, Finanzen mit Kontenabgleich und Zahlungs-Gateway gebaut, Apps im App Store und bei Google Play veröffentlicht, Marktplätze, interne Systeme mit Dutzenden Integrationen und mein eigenes SaaS, das sogar bei schwachem Empfang funktioniert.",
       "Ich will das Problem verstehen, bevor ich den Editor öffne. Ich erhebe Anforderungen, schreibe die Spezifikation, entwerfe die Architektur und modelliere die Datenbank. Danach kümmere ich mich um Integrationen, Deployment und die Weiterentwicklung des Produkts in Produktion. Ich arbeite sicher mit TypeScript, React, Next.js, Node.js, React Native und PostgreSQL und komme mit Docker, VPS, Coolify, Cloudflare und CI/CD zurecht, wenn die Infrastruktur auch bei mir liegt.",
       "Barrierefreiheit und Performance kommen am Anfang des Projekts. Ich habe SeeB entwickelt, ein Open-Source-Widget für Barrierefreiheit, das als Abschlussprojekt entstand und heute in meine Produkte eingebaut ist. Ich nutze KI und Automatisierung täglich, mit Agenten und MCP im Workflow, und bleibe verantwortlich für Architektur, Review und die Qualität dessen, was in Produktion geht.",
       "Wer mit mir gearbeitet hat, hebt meist meine Ruhe bei komplexen Projekten hervor, meine Organisation und meine Angewohnheit, Probleme schon in der Planung zu erkennen. Ich bin Techniker für Internet-Informatik (ETEC Parque Belém), studiere Softwaretechnik an der Gran Faculdade sowie Künstliche Intelligenz und digitale Automatisierung an der UniFECAF mit Rocketseat und mache zusätzlich eine Weiterbildung in Softwarearchitektur mit KI an der Anhanguera. Ich kommuniziere gut auf Englisch, was mir bei Dokumentation, Community und Teams im Ausland hilft.",

@@ -114,15 +114,15 @@ export const projects: Project[] = [
     id: "t2",
     title: "T2 Educação",
     summary:
-      "Site da T2 Educação, escola que prepara para certificações financeiras como CPA, CPRO-R, CPRO-I, CFP e ANCORD. Home que leva o visitante da primeira dobra até a matrícula, uma página de venda para cada certificação, assinatura, combos e quem somos. Refeito em Next.js 16 com foco em performance, SEO e conversão.",
+      "Site da T2 Educação, escola que prepara para certificações financeiras como CPA, CPRO-R, CPRO-I, CFP e ANCORD. Migrei o site institucional, o blog e a central de materiais gratuitos de Framer e WordPress para Next.js 16 e React, com o design system próprio Midas UI: 21 páginas principais e mais de 110 URLs indexadas.",
     points: [
-      "A T2 prepara profissionais para as certificações do mercado financeiro, como CPA, CPRO-R, CPRO-I, CFP e ANCORD. O site precisava carregar rápido, aparecer bem no Google e levar o visitante da primeira dobra até a matrícula, e antes dependia de um construtor visual.",
-      "Reconstruí tudo em Next.js 16 com App Router, React 19 e Tailwind CSS 4. A home tem hero com o professor, um carrossel com os planos e preços de cada curso, o método explicado em três passos, garantia de 15 dias, perguntas frequentes e um bloco de suporte.",
-      "Cada certificação tem a sua página de venda, com os passos para dominar o conteúdo, o plano e o preço. Há também páginas para o curso Visão de Mercado, a Assinatura com todos os cursos, os Combos, o Quem somos, o curso de HP-12C e um formulário de contato.",
-      "Cuidei de Core Web Vitals, SEO técnico, acessibilidade, animações com GSAP e Three.js e do tracking de conversão e checkout no GA4. O site usa Supabase e Resend, e o domínio passa pela Cloudflare.",
-      "Sou o desenvolvedor responsável pela tecnologia da empresa. Os prints mostram o site público como ele estava em outubro de 2026, só com páginas públicas. O Hub interno, as integrações e a plataforma do aluno não aparecem aqui.",
+      "A T2 prepara profissionais para as certificações do mercado financeiro, como CPA, CPRO-R, CPRO-I, CFP e ANCORD. O site precisava carregar rápido, aparecer bem no Google e levar o visitante da primeira dobra até a matrícula. Antes, o site institucional, o blog e a central de materiais gratuitos dependiam de Framer e WordPress.",
+      "Reconstruí tudo em Next.js 16 com App Router, React 19, Tailwind CSS 4 e o design system próprio Midas UI. A home tem hero com o professor, um carrossel com os planos e preços de cada curso, o método explicado em três passos, garantia de 15 dias, perguntas frequentes e um bloco de suporte.",
+      "Cada certificação tem a sua página de venda, com os passos para dominar o conteúdo, o plano e o preço. Há também páginas para o curso Visão de Mercado, a Assinatura com todos os cursos, os Combos, o Quem somos, o curso de HP-12C e um formulário de contato. No total, a migração cobre 21 páginas principais e mais de 110 URLs indexadas.",
+      "Cuidei de Core Web Vitals, SEO técnico, acessibilidade, animações com GSAP e Three.js e do tracking ponta a ponta com GA4, Meta Ads (CAPI) e Google Ads, sincronizado com o checkout e o banco de vendas. O site usa Supabase e Resend, e o domínio passa pela Cloudflare.",
+      "Sou o desenvolvedor full stack da empresa desde maio de 2026. Os prints mostram o site público, só com páginas públicas. O Hub interno, as integrações e a plataforma do aluno não aparecem aqui.",
     ],
-    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "shadcn/ui", "GSAP", "Three.js", "Supabase", "PostgreSQL", "Resend", "GA4", "Cloudflare", "Vercel"],
+    stack: ["Next.js 16", "React 19", "TypeScript", "Tailwind CSS 4", "Midas UI", "GSAP", "Three.js", "Supabase", "PostgreSQL", "Resend", "GA4", "Meta Ads", "Google Ads", "Cloudflare", "Vercel"],
     tags: ["Sites", "Landing pages", "Sistemas"],
     links: [
       { href: "https://t2.com.br", label: "Site", kind: "site" },
@@ -164,9 +164,9 @@ export const projects: Project[] = [
     id: "t2-blog",
     title: "Blog T2",
     summary:
-      "Blog público da T2 com artigos e guias sobre certificações financeiras, carreira e mercado, com destaque editorial, busca, filtro por certificação e leitura confortável no celular. Feito em Next.js 16 com SEO técnico forte.",
+      "Blog público da T2 com artigos e guias sobre certificações financeiras, carreira e mercado, com destaque editorial, busca, filtro por certificação e leitura confortável no celular. Migrei o blog do WordPress para Next.js 16, com o design system Midas UI e SEO técnico forte.",
     points: [
-      "O blog é a principal porta de entrada orgânica da T2. Precisava de SEO técnico forte, leitura confortável no celular e um fluxo simples para o time publicar.",
+      "O blog é a principal porta de entrada orgânica da T2. Ele faz parte da migração do site, do blog e da central de materiais gratuitos para Next.js, e precisava de SEO técnico forte, leitura confortável no celular e um fluxo simples para o time publicar.",
       "A home abre com um destaque editorial, a busca \"O que você quer aprender?\", a lista dos mais recentes e uma grade de artigos com filtro por certificação (CPA, CPRO-R, CPRO-I, CFP e ANCORD) e paginação.",
       "Cada artigo tem sumário lateral (\"Ir direto ao assunto\"), autoria, data e tempo de leitura, com schema JSON-LD e Open Graph para aparecer bem no Google e nas redes.",
       "Os posts são escritos e publicados no painel interno da T2, e o blog revalida as páginas sob demanda: o artigo vai ao ar em segundos e continua rápido como página estática.",
@@ -199,9 +199,9 @@ export const projects: Project[] = [
     id: "t2-docs",
     title: "T2 Materiais Gratuitos",
     summary:
-      "Portal público de materiais gratuitos da T2: planilhas em Excel, PDFs e cadernos de questões para CPA, CPRO-R, CPRO-I, CFP e ANCORD, com busca e filtros por certificação, tema e formato. Feito em Next.js 16 com Supabase.",
+      "Portal público de materiais gratuitos da T2: planilhas em Excel, PDFs e cadernos de questões para CPA, CPRO-R, CPRO-I, CFP e ANCORD, com busca e filtros por certificação, tema e formato. Migrei a central de materiais para Next.js 16 com Supabase e o design system Midas UI.",
     points: [
-      "A T2 oferece materiais de estudo gratuitos para quem se prepara para certificações e para quem quer praticar o mercado financeiro. O portal junta tudo num catálogo único, fácil de navegar e de encontrar pelo Google.",
+      "A T2 oferece materiais de estudo gratuitos para quem se prepara para certificações e para quem quer praticar o mercado financeiro. O portal junta tudo num catálogo único, fácil de navegar e de encontrar pelo Google, e entrou na mesma migração do site e do blog para Next.js.",
       "Cada card mostra o formato (PDF ou planilha Excel), o tema, a descrição, o tamanho do arquivo e a data de publicação, com os botões para abrir o arquivo e o link para a aula que explica o material. Vai de um back test da Petrobras e um simulador Black-Scholes a cadernos de questões do CFP.",
       "Os filtros funcionam em tempo real: abas por certificação (CPA, CPRO-R, CPRO-I, CFP e ANCORD), busca por título ou assunto e seletores de tema e formato, com botão para limpar os filtros e uma tela vazia quando nada é encontrado.",
       "O catálogo vem do Supabase, então o time publica e atualiza os materiais sem precisar de deploy. Fiz o portal em Next.js 16 com Tailwind CSS 4 e GSAP, com sitemap e robots dinâmicos para o Google e um layout que funciona bem no celular.",

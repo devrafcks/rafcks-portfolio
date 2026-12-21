@@ -51,12 +51,12 @@ export const fr: Dict = {
   about: {
     title: "Du problème au produit en ligne.",
     photoAlt: "Rafael Blanco",
-    lead: "Je m'appelle Rafael Henrique Blanco. J'ai 19 ans, je vis à São Paulo et je travaille comme développeur full stack. Je crée des SaaS, des systèmes et des apps de bout en bout, et c'est en construisant un produit que je donne le meilleur de moi-même.",
-    savedValue: "+R$ 20.000",
+    lead: "Je m'appelle Rafael Henrique Blanco. J'ai 19 ans, je vis à São Paulo et, depuis mai 2026, je suis développeur full stack chez T2 Educação. Je crée des SaaS, des systèmes et des apps de bout en bout, et c'est en construisant un produit que je donne le meilleur de moi-même.",
+    savedValue: "+R$ 100.000",
     savedLabel:
-      "économisés en outils et en infrastructure. Je développe en interne ce que l'entreprise paierait à un SaaS. Elle dépense moins, le produit passe à l'échelle et l'activité ne dépend plus de fournisseurs.",
+      "par an (~R$ 8,6 mille/mois) de baisse récurrente des coûts de SaaS et d'infrastructure. Chez T2, je remplace des outils payants par du code et une architecture maison.",
     paragraphs: [
-      "J'ai déjà construit un ERP avec caisse, finances avec rapprochement bancaire et passerelle de paiement, des apps publiées sur l'App Store et Google Play, des marketplaces, des systèmes internes avec des dizaines d'intégrations et mon propre SaaS qui fonctionne même avec un signal faible.",
+      "Chez T2, je construis le site en Next.js, le design system maison, la plateforme interne d'opération, de CRM et d'automatisation, et le suivi du tunnel. Avant cela, j'avais déjà construit un ERP avec caisse, finances avec rapprochement bancaire et passerelle de paiement, des apps publiées sur l'App Store et Google Play, des marketplaces, des systèmes internes avec des dizaines d'intégrations et mon propre SaaS qui fonctionne même avec un signal faible.",
       "J'aime comprendre le problème avant d'ouvrir l'éditeur. Je recueille les besoins, j'écris la spécification, je conçois l'architecture et je modélise la base de données. Ensuite, je m'occupe des intégrations, du déploiement et de l'évolution du produit en production. Je suis à l'aise avec TypeScript, React, Next.js, Node.js, React Native et PostgreSQL, et je me débrouille avec Docker, VPS, Coolify, Cloudflare et CI/CD quand l'infrastructure est aussi à ma charge.",
       "L'accessibilité et la performance entrent au début du projet. J'ai créé SeeB, un widget d'accessibilité open source né de mon projet de fin d'études, aujourd'hui intégré à mes produits. J'utilise l'IA et l'automatisation au quotidien, avec des agents et MCP dans mon flux de travail, et je reste responsable de l'architecture, de la revue et de la qualité de ce qui part en production.",
       "Ceux qui ont travaillé avec moi soulignent souvent mon calme sur les projets complexes, mon organisation et ma manie d'anticiper les problèmes dès la planification. Je suis technicien en Informatique pour Internet (ETEC Parque Belém), j'étudie le Génie logiciel à la Gran Faculdade et l'Intelligence artificielle et l'automatisation numérique à l'UniFECAF avec Rocketseat, en plus d'une formation complémentaire en Architecture logicielle avec IA à l'Anhanguera. Je communique bien en anglais, ce qui m'aide avec la documentation, la communauté et les équipes à l'étranger.",

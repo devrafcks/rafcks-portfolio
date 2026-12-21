@@ -111,20 +111,20 @@ export const nl: ContentText = {
     },
     t2: {
       summary:
-        "Website van T2 Educação, een school die voorbereidt op financiële certificeringen zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. Een homepage die bezoekers van het eerste scherm naar de inschrijving brengt, een verkooppagina per certificering, abonnement, combo's en een over-ons-pagina. Opnieuw gebouwd in Next.js 16 met focus op prestaties, SEO en conversie.",
+        "Website van T2 Educação, een school die voorbereidt op financiële certificeringen zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. Ik heb de bedrijfssite, de blog en het centrum voor gratis materiaal van Framer en WordPress naar Next.js 16 en React gemigreerd, met het eigen design system Midas UI: 21 hoofdpagina's en meer dan 110 geïndexeerde URL's.",
       points: [
-        "T2 bereidt professionals voor op certificeringen van de financiële markt, zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. De site moest snel laden, goed scoren in Google en bezoekers van het eerste scherm tot de inschrijving brengen, en hing eerder af van een visuele sitebouwer.",
-        "Ik heb alles opnieuw gebouwd in Next.js 16 met App Router, React 19 en Tailwind CSS 4. De homepage heeft een hero met de docent, een carrousel met de plannen en prijzen van elke cursus, de methode in drie stappen, een garantie van 15 dagen, veelgestelde vragen en een supportblok.",
-        "Elke certificering heeft een eigen verkooppagina, met de stappen om de stof te beheersen, het plan en de prijs. Er zijn ook pagina's voor de cursus Marktinzicht, het abonnement met alle cursussen, de combo's, Over ons, de HP-12C-cursus en een contactformulier.",
-        "Ik heb gezorgd voor Core Web Vitals, technische SEO, toegankelijkheid, animaties met GSAP en Three.js en tracking van conversie en checkout in GA4. De site gebruikt Supabase en Resend, en het domein loopt via Cloudflare.",
-        "Ik ben de ontwikkelaar die verantwoordelijk is voor de technologie van het bedrijf. De screenshots tonen de openbare site zoals die er in oktober 2026 uitzag, alleen met openbare pagina's. De interne Hub, de integraties en het studentenplatform komen hier niet voor.",
+        "T2 bereidt professionals voor op certificeringen van de financiële markt, zoals CPA, CPRO-R, CPRO-I, CFP en ANCORD. De site moest snel laden, goed scoren in Google en bezoekers van het eerste scherm tot de inschrijving brengen. Eerder hingen de bedrijfssite, de blog en het centrum voor gratis materiaal af van Framer en WordPress.",
+        "Ik heb alles opnieuw gebouwd in Next.js 16 met App Router, React 19, Tailwind CSS 4 en het eigen design system Midas UI. De homepage heeft een hero met de docent, een carrousel met de plannen en prijzen van elke cursus, de methode in drie stappen, een garantie van 15 dagen, veelgestelde vragen en een supportblok.",
+        "Elke certificering heeft een eigen verkooppagina, met de stappen om de stof te beheersen, het plan en de prijs. Er zijn ook pagina's voor de cursus Marktinzicht, het abonnement met alle cursussen, de combo's, Over ons, de HP-12C-cursus en een contactformulier. In totaal dekt de migratie 21 hoofdpagina's en meer dan 110 geïndexeerde URL's.",
+        "Ik heb gezorgd voor Core Web Vitals, technische SEO, toegankelijkheid, animaties met GSAP en Three.js en end-to-end tracking met GA4, Meta Ads (CAPI) en Google Ads, gesynchroniseerd met checkout en de verkoopdatabase. De site gebruikt Supabase en Resend, en het domein loopt via Cloudflare.",
+        "Ik ben sinds mei 2026 de full stack developer van het bedrijf. De screenshots tonen de openbare site, alleen met openbare pagina's. De interne Hub, de integraties en het studentenplatform komen hier niet voor.",
       ],
     },
     "t2-blog": {
       summary:
-        "Openbare blog van T2 met artikelen en gidsen over financiële certificeringen, carrière en markt, met een redactionele uitgelichte post, zoekfunctie, filter per certificering en prettig lezen op de telefoon. Gebouwd in Next.js 16 met sterke technische SEO.",
+        "Openbare blog van T2 met artikelen en gidsen over financiële certificeringen, carrière en markt, met een redactionele uitgelichte post, zoekfunctie, filter per certificering en prettig lezen op de telefoon. Ik heb de blog van WordPress naar Next.js 16 gemigreerd, met het design system Midas UI en sterke technische SEO.",
       points: [
-        "De blog is de belangrijkste organische ingang van T2. Hij had sterke technische SEO nodig, prettig lezen op de telefoon en een eenvoudige werkwijze voor het team om te publiceren.",
+        "De blog is de belangrijkste organische ingang van T2. Hij hoort bij de migratie van de site, de blog en het centrum voor gratis materiaal naar Next.js, en had sterke technische SEO nodig, prettig lezen op de telefoon en een eenvoudige werkwijze voor het team om te publiceren.",
         "De homepage opent met een redactionele uitgelichte post, de zoekbalk \"Wat wil je leren?\", de lijst met de nieuwste posts en een raster met artikelen met filter per certificering (CPA, CPRO-R, CPRO-I, CFP en ANCORD) en paginering.",
         "Elk artikel heeft een inhoudsopgave aan de zijkant (\"Ga direct naar het onderwerp\"), auteur, datum en leestijd, met JSON-LD-schema en Open Graph zodat het goed zichtbaar is op Google en sociale netwerken.",
         "Posts worden geschreven en gepubliceerd in het interne paneel van T2, en de blog valideert pagina's op aanvraag opnieuw: een artikel staat binnen seconden online en blijft snel als statische pagina.",
@@ -134,9 +134,9 @@ export const nl: ContentText = {
     "t2-docs": {
       title: "Gratis studiemateriaal van T2",
       summary:
-        "Openbaar portaal met gratis materialen van T2: Excel-sheets, pdf's en vragenschriften voor CPA, CPRO-R, CPRO-I, CFP en ANCORD, met zoeken en filters op certificering, onderwerp en formaat. Gebouwd met Next.js 16 en Supabase.",
+        "Openbaar portaal met gratis materialen van T2: Excel-sheets, pdf's en vragenschriften voor CPA, CPRO-R, CPRO-I, CFP en ANCORD, met zoeken en filters op certificering, onderwerp en formaat. Ik heb het materialencentrum gemigreerd naar Next.js 16 met Supabase en het design system Midas UI.",
       points: [
-        "T2 biedt gratis studiemateriaal voor wie zich op certificeringen voorbereidt en voor wie de financiële markt wil oefenen. Het portaal brengt alles samen in één catalogus die makkelijk te doorzoeken en te vinden is op Google.",
+        "T2 biedt gratis studiemateriaal voor wie zich op certificeringen voorbereidt en voor wie de financiële markt wil oefenen. Het portaal brengt alles samen in één catalogus die makkelijk te doorzoeken en te vinden is op Google, en hoorde bij dezelfde migratie van de site en de blog naar Next.js.",
         "Elke kaart toont het formaat (pdf of Excel-sheet), het onderwerp, de beschrijving, de bestandsgrootte en de publicatiedatum, met knoppen om het bestand te openen en een link naar de les die het uitlegt. Het loopt van een backtest van Petrobras en een Black-Scholes-simulator tot vragenschriften voor de CFP.",
         "De filters werken in realtime: tabs per certificering (CPA, CPRO-R, CPRO-I, CFP en ANCORD), zoeken op titel of onderwerp en keuzelijsten voor onderwerp en formaat, met een knop om de filters te wissen en een lege weergave als niets past.",
         "De catalogus komt uit Supabase, dus het team publiceert en werkt materialen bij zonder deploy. Ik heb het portaal gebouwd in Next.js 16 met Tailwind CSS 4 en GSAP, met een dynamische sitemap en robots voor Google en een layout die goed werkt op de telefoon.",
@@ -460,17 +460,15 @@ export const nl: ContentText = {
       period: "mei 2026 tot nu",
       mode: "Op afstand",
       summary:
-        "Ik ben de developer die verantwoordelijk is voor de technologie bij T2 Educação: de interne beheer-Hub, de integraties tussen platforms, de automatiseringen, de database, de infrastructuur en de hele digitale aanwezigheid. Ik begon in mei 2026 als front-end developer en werd een maand later gepromoveerd tot full stack, met de volledige technische operatie in mijn takenpakket.",
+        "Ik ben sinds mei 2026 full stack developer bij T2 Educação. Ik bouw de Next.js-site, het eigen design system, het interne platform voor operatie, CRM en automatisering en de funneltracking. Ik begon als front-end developer en ging een maand later naar full stack, met de technologie van het bedrijf in mijn takenpakket.",
       did: [
-        "Ik maakte van een systeem dat vastzat aan meerdere dure integraties een platform dat elke dag zelfstandiger wordt, door in huis te halen wat eerder van tools van derden afhing.",
-        "Ik bouw en ontwikkel de T2 Hub, het interne systeem in Next.js, React en TypeScript met modules voor taken, klantenservice, financiën met reconciliatie, marketing, een contactcentrum, affiliates en vertegenwoordigers, een lessenbibliotheek en B2B-verkoopbeheer.",
-        "Ik koppelde de Hub aan meer dan tien platforms: Crisp en Crisp AI voor support, ActiveCampaign, Hotmart, Pagar.me, Granatum, eNotas voor facturen, Instagram Graph API, YouTube Analytics, WhatsApp-automatiseringen, Google Reviews, GitHub, Cloudflare Turnstile bij het inloggen en GA4 voor conversietracking.",
-        "Ik modelleer en onderhoud de PostgreSQL-database op Supabase, met schema's per domein, en zorg voor onze eigen API, de tientallen crons op Vercel, het genereren van PDF's, spreadsheets en presentaties en de health checks die de endpoints bewaken.",
-        "Ik maakte een MCP-server zodat AI-agents de Hub veilig kunnen raadplegen en bedienen.",
-        "Ik bouwde de website, de blog, het portaal met gratis studiemateriaal en de landingspagina's opnieuw in Next.js 16, met Core Web Vitals, technische SEO, toegankelijkheid en tracking. Ook zorg ik voor Cloudflare (DNS, SSL, cache, regels en beveiliging), domeinen, test- en productieomgevingen en CI/CD-pipelines.",
+        "Ik heb de terugkerende SaaS- en infrastructuurkosten met meer dan R$ 100 duizend per jaar (ongeveer R$ 8,6 duizend per maand) verlaagd, door betaalde tools voor site, automatisering en e-mailmarketing te vervangen door eigen code en architectuur.",
+        "Ik heb de bedrijfssite, de blog en het centrum voor gratis materiaal van Framer en WordPress naar Next.js en React gemigreerd, met het eigen design system Midas UI: 21 hoofdpagina's en meer dan 110 geïndexeerde URL's.",
+        "Ik heb de architectuur van de Hub verder ontwikkeld, het interne platform in productie met PostgreSQL en Supabase: meer dan 68 duizend contacten, meer dan 670 API-routes, meer dan 120 schermen en 200 tabellen, met een eigen e-mailmarketingmotor, geautomatiseerde WhatsApp- en e-mailtrajecten en een MCP-integratie met meer dan 17 duizend aanroepen.",
+        "Ik heb end-to-end tracking met GA4, Meta Ads (CAPI) en Google Ads gebouwd, gesynchroniseerd met checkout en de verkoopdatabase, plus een eigen automatisering voor het terughalen van verlaten winkelwagens, met meer dan R$ 21 duizend aan teruggewonnen aankopen in de eerste tests in productie.",
       ],
-      resultValue: "1 maand",
-      resultLabel: "van front-end tot promotie naar full stack",
+      resultValue: "+R$ 100.000",
+      resultLabel: "per jaar aan SaaS- en infrastructuurkosten",
     },
     {
       role: "Full stack software engineer, AI-First",

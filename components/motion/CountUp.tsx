@@ -4,7 +4,7 @@ import { animate, useInView, useReducedMotion } from "motion/react";
 import { useEffect, useRef } from "react";
 
 /**
- * Conta de 0 até o número dentro do texto ("+R$ 20.000") quando aparece na tela.
+ * Conta de 0 até o número dentro do texto ("+R$ 100.000") quando aparece na tela.
  * O HTML já sai com o valor final, então SEO e quem está sem JS veem o número certo.
  */
 export function CountUp({ value, className }: { value: string; className?: string }) {

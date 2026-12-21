@@ -51,12 +51,12 @@ export const pt = {
   about: {
     title: "Do problema ao produto no ar.",
     photoAlt: "Rafael Blanco",
-    lead: "Meu nome é Rafael Henrique Blanco. Tenho 19 anos, moro em São Paulo e trabalho como desenvolvedor full stack. Crio SaaS, sistemas e apps de ponta a ponta, e é na construção de produto que eu rendo mais.",
-    savedValue: "+R$ 20.000",
+    lead: "Meu nome é Rafael Henrique Blanco. Tenho 19 anos, moro em São Paulo e, desde maio de 2026, sou desenvolvedor full stack na T2 Educação. Crio SaaS, sistemas e apps de ponta a ponta, e é na construção de produto que eu rendo mais.",
+    savedValue: "+R$ 100.000",
     savedLabel:
-      "economizados em ferramentas e infraestrutura. Eu construo em casa o que a empresa pagaria num SaaS. Assim ela gasta menos, o produto escala e a operação fica livre de fornecedor.",
+      "por ano (~R$ 8,6 mil/mês) em redução recorrente de custos de SaaS e infraestrutura. Na T2 eu substituo ferramentas pagas por código e arquitetura própria.",
     paragraphs: [
-      "Já construí um ERP com PDV, financeiro com conciliação e gateway de pagamento, apps publicados na App Store e na Google Play, marketplaces, sistemas internos com dezenas de integrações e um SaaS próprio que funciona até com sinal fraco.",
+      "Na T2 eu construo o site em Next.js, o design system próprio, a plataforma interna de operação, CRM e automação e o rastreamento de funil. Antes disso, já tinha construído um ERP com PDV, financeiro com conciliação e gateway de pagamento, apps publicados na App Store e na Google Play, marketplaces, sistemas internos com dezenas de integrações e um SaaS próprio que funciona até com sinal fraco.",
       "Gosto de entender a dor antes de abrir o editor. Levanto requisitos, escrevo a especificação, desenho a arquitetura e modelo o banco. Depois cuido das integrações, do deploy e da evolução do produto em produção. Trabalho bem com TypeScript, React, Next.js, Node.js, React Native e PostgreSQL, e me viro com Docker, VPS, Coolify, Cloudflare e CI/CD quando a infraestrutura também é minha.",
       "Acessibilidade e performance entram no começo do projeto. Criei o SeeB, um widget de acessibilidade open source que nasceu no meu TCC e hoje vai embutido nos meus produtos. Uso IA e automação no dia a dia, com agentes e MCP no fluxo, e sigo responsável pela arquitetura, pela revisão e pela qualidade do que vai para produção.",
       "Quem trabalhou comigo costuma destacar a calma em projetos complexos, a organização e a mania de antecipar problema no planejamento. Sou técnico em Informática para Internet pela ETEC Parque Belém, curso Engenharia de Software na Gran Faculdade e Inteligência Artificial e Automação Digital na UniFECAF com a Rocketseat, além da extensão em Arquitetura de Software com IA na Anhanguera. Me comunico bem em inglês, o que me ajuda com documentação, comunidade e times de fora.",

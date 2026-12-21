@@ -111,20 +111,20 @@ export const it: ContentText = {
     },
     t2: {
       summary:
-        "Sito di T2 Educação, una scuola che prepara alle certificazioni finanziarie come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Una home che porta il visitatore dalla prima schermata all'iscrizione, una pagina di vendita per ogni certificazione, abbonamento, combo e chi siamo. Rifatto in Next.js 16 con attenzione a prestazioni, SEO e conversione.",
+        "Sito di T2 Educação, una scuola che prepara alle certificazioni finanziarie come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Ho migrato il sito istituzionale, il blog e il centro materiali gratuiti da Framer e WordPress a Next.js 16 e React, con il design system interno Midas UI: 21 pagine principali e più di 110 URL indicizzati.",
       points: [
-        "T2 prepara i professionisti alle certificazioni del mercato finanziario, come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Il sito doveva caricarsi in fretta, posizionarsi bene su Google e portare il visitatore dalla prima schermata all'iscrizione, e prima dipendeva da un costruttore visuale.",
-        "Ho ricostruito tutto in Next.js 16 con App Router, React 19 e Tailwind CSS 4. La home ha un hero con il docente, un carosello con i piani e i prezzi di ogni corso, il metodo spiegato in tre passi, una garanzia di 15 giorni, le domande frequenti e un blocco di supporto.",
-        "Ogni certificazione ha la sua pagina di vendita, con i passi per padroneggiare i contenuti, il piano e il prezzo. Ci sono anche pagine per il corso Visione di Mercato, l'abbonamento con tutti i corsi, i combo, Chi siamo, il corso di HP-12C e un modulo di contatto.",
-        "Mi sono occupato di Core Web Vitals, SEO tecnica, accessibilità, animazioni con GSAP e Three.js e del tracciamento di conversioni e checkout in GA4. Il sito usa Supabase e Resend, e il dominio passa da Cloudflare.",
-        "Sono lo sviluppatore responsabile della tecnologia dell'azienda. Gli screenshot mostrano il sito pubblico com'era a ottobre 2026, solo con pagine pubbliche. L'Hub interno, le integrazioni e la piattaforma degli studenti non compaiono qui.",
+        "T2 prepara i professionisti alle certificazioni del mercato finanziario, come CPA, CPRO-R, CPRO-I, CFP e ANCORD. Il sito doveva caricarsi in fretta, posizionarsi bene su Google e portare il visitatore dalla prima schermata all'iscrizione. Prima, il sito istituzionale, il blog e il centro materiali gratuiti dipendevano da Framer e WordPress.",
+        "Ho ricostruito tutto in Next.js 16 con App Router, React 19, Tailwind CSS 4 e il design system interno Midas UI. La home ha un hero con il docente, un carosello con i piani e i prezzi di ogni corso, il metodo spiegato in tre passi, una garanzia di 15 giorni, le domande frequenti e un blocco di supporto.",
+        "Ogni certificazione ha la sua pagina di vendita, con i passi per padroneggiare i contenuti, il piano e il prezzo. Ci sono anche pagine per il corso Visione di Mercato, l'abbonamento con tutti i corsi, i combo, Chi siamo, il corso di HP-12C e un modulo di contatto. In totale, la migrazione copre 21 pagine principali e più di 110 URL indicizzati.",
+        "Mi sono occupato di Core Web Vitals, SEO tecnica, accessibilità, animazioni con GSAP e Three.js e del tracciamento end-to-end con GA4, Meta Ads (CAPI) e Google Ads, sincronizzato con il checkout e il database delle vendite. Il sito usa Supabase e Resend, e il dominio passa da Cloudflare.",
+        "Sono lo sviluppatore full stack dell'azienda da maggio 2026. Gli screenshot mostrano il sito pubblico, solo con pagine pubbliche. L'Hub interno, le integrazioni e la piattaforma degli studenti non compaiono qui.",
       ],
     },
     "t2-blog": {
       summary:
-        "Blog pubblico di T2 con articoli e guide su certificazioni finanziarie, carriera e mercato, con articolo in evidenza, ricerca, filtro per certificazione e lettura comoda su smartphone. Fatto in Next.js 16 con una SEO tecnica solida.",
+        "Blog pubblico di T2 con articoli e guide su certificazioni finanziarie, carriera e mercato, con articolo in evidenza, ricerca, filtro per certificazione e lettura comoda su smartphone. Ho migrato il blog da WordPress a Next.js 16, con il design system Midas UI e una SEO tecnica solida.",
       points: [
-        "Il blog è la principale porta d'ingresso organica di T2. Servivano una SEO tecnica solida, una lettura comoda su smartphone e un flusso semplice per far pubblicare il team.",
+        "Il blog è la principale porta d'ingresso organica di T2. Fa parte della migrazione del sito, del blog e del centro materiali gratuiti a Next.js, e servivano una SEO tecnica solida, una lettura comoda su smartphone e un flusso semplice per far pubblicare il team.",
         "La home si apre con un articolo in evidenza, la ricerca «Cosa vuoi imparare?», l'elenco dei più recenti e una griglia di articoli con filtro per certificazione (CPA, CPRO-R, CPRO-I, CFP e ANCORD) e paginazione.",
         "Ogni articolo ha un indice laterale («Vai dritto all'argomento»), autore, data e tempo di lettura, con schema JSON-LD e Open Graph per comparire bene su Google e sui social.",
         "I post vengono scritti e pubblicati nel pannello interno di T2, e il blog rivalida le pagine su richiesta: l'articolo va online in pochi secondi e resta veloce come pagina statica.",
@@ -134,9 +134,9 @@ export const it: ContentText = {
     "t2-docs": {
       title: "Materiali gratuiti T2",
       summary:
-        "Portale pubblico di materiali gratuiti di T2: fogli Excel, PDF e quaderni di domande per CPA, CPRO-R, CPRO-I, CFP e ANCORD, con ricerca e filtri per certificazione, tema e formato. Fatto con Next.js 16 e Supabase.",
+        "Portale pubblico di materiali gratuiti di T2: fogli Excel, PDF e quaderni di domande per CPA, CPRO-R, CPRO-I, CFP e ANCORD, con ricerca e filtri per certificazione, tema e formato. Ho migrato il centro materiali a Next.js 16 con Supabase e il design system Midas UI.",
       points: [
-        "T2 offre materiali di studio gratuiti a chi prepara una certificazione e a chi vuole allenarsi sul mercato finanziario. Il portale riunisce tutto in un unico catalogo, facile da sfogliare e da trovare su Google.",
+        "T2 offre materiali di studio gratuiti a chi prepara una certificazione e a chi vuole allenarsi sul mercato finanziario. Il portale riunisce tutto in un unico catalogo, facile da sfogliare e da trovare su Google, ed è entrato nella stessa migrazione del sito e del blog a Next.js.",
         "Ogni scheda mostra il formato (PDF o foglio Excel), il tema, la descrizione, la dimensione del file e la data di pubblicazione, con i pulsanti per aprire il file e un link alla lezione che lo spiega. Si va da un backtest di Petrobras e da un simulatore Black-Scholes ai quaderni di domande del CFP.",
         "I filtri funzionano in tempo reale: schede per certificazione (CPA, CPRO-R, CPRO-I, CFP e ANCORD), ricerca per titolo o argomento e selettori di tema e formato, con un pulsante per azzerare i filtri e una schermata vuota quando non c'è nulla.",
         "Il catalogo arriva da Supabase, quindi il team pubblica e aggiorna i materiali senza fare deploy. Ho fatto il portale in Next.js 16 con Tailwind CSS 4 e GSAP, con sitemap e robots dinamici per Google e un layout che funziona bene su smartphone.",
@@ -487,17 +487,15 @@ export const it: ContentText = {
       period: "mag. 2026 a oggi",
       mode: "Da remoto",
       summary:
-        "Sono lo sviluppatore responsabile della tecnologia di T2 Educação: l'Hub interno di gestione, le integrazioni tra piattaforme, le automazioni, il database, l'infrastruttura e tutta la presenza digitale. Sono entrato a maggio 2026 come sviluppatore front-end e, un mese dopo, sono stato promosso a full stack, con l'intera operatività tecnologica sotto la mia responsabilità.",
+        "Sono lo sviluppatore full stack di T2 Educação da maggio 2026. Costruisco il sito in Next.js, il design system interno, la piattaforma interna di operazioni, CRM e automazione e il tracciamento del funnel. Sono entrato come sviluppatore front-end e, un mese dopo, sono passato a full stack, con la tecnologia dell'azienda sotto la mia responsabilità.",
       did: [
-        "Ho trasformato un sistema legato a diverse integrazioni costose in una piattaforma ogni giorno più autonoma, portando in casa ciò che prima dipendeva da strumenti di terze parti.",
-        "Sviluppo e faccio evolvere l'Hub di T2, il sistema interno in Next.js, React e TypeScript con moduli per attività, assistenza, finanza con riconciliazione, marketing, centrale contatti, affiliati e rappresentanti, libreria delle lezioni e gestione delle vendite B2B.",
-        "Ho integrato l'Hub con più di dieci piattaforme: Crisp e Crisp AI per l'assistenza, ActiveCampaign, Hotmart, Pagar.me, Granatum, eNotas per le fatture, Instagram Graph API, YouTube Analytics, automazioni WhatsApp, Google Reviews, GitHub, Cloudflare Turnstile al login e GA4 per il tracciamento delle conversioni.",
-        "Modello e mantengo il database PostgreSQL su Supabase, con schemi per dominio, e mi occupo della nostra API, delle decine di cron su Vercel, della generazione di PDF, fogli di calcolo e presentazioni e degli health check che sorvegliano gli endpoint.",
-        "Ho creato un server MCP perché gli agenti IA consultino e operino l'Hub in sicurezza.",
-        "Ho ricostruito il sito, il blog, il portale dei materiali gratuiti e le landing page in Next.js 16, con Core Web Vitals, SEO tecnico, accessibilità e tracciamento. Mi occupo anche di Cloudflare (DNS, SSL, cache, regole e sicurezza), domini, ambienti di staging e produzione e pipeline CI/CD.",
+        "Ho ridotto i costi ricorrenti di SaaS e infrastruttura di più di R$ 100 mila all'anno (circa R$ 8,6 mila al mese), sostituendo strumenti a pagamento di sito, automazione ed email marketing con codice e architettura propri.",
+        "Ho migrato il sito istituzionale, il blog e il centro materiali gratuiti da Framer e WordPress a Next.js e React, con il design system interno Midas UI: 21 pagine principali e più di 110 URL indicizzati.",
+        "Ho fatto evolvere l'architettura dell'Hub, la piattaforma interna in produzione con PostgreSQL e Supabase: più di 68 mila contatti, più di 670 route API, più di 120 schermate e 200 tabelle, con un motore proprio di email marketing, percorsi automatizzati di WhatsApp ed email e integrazione MCP con più di 17 mila chiamate.",
+        "Ho implementato il tracciamento end-to-end con GA4, Meta Ads (CAPI) e Google Ads, sincronizzato con il checkout e il database delle vendite, e un'automazione propria di recupero del carrello abbandonato, con più di R$ 21 mila in acquisti recuperati nei primi test in produzione.",
       ],
-      resultValue: "1 mese",
-      resultLabel: "dal front-end alla promozione a full stack",
+      resultValue: "+R$ 100.000",
+      resultLabel: "all'anno in costi di SaaS e infrastruttura",
     },
     {
       role: "Ingegnere del Software Full Stack, AI-First",
