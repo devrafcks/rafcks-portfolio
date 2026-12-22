@@ -464,8 +464,8 @@ export const ko: ContentText = {
         "PostgreSQL과 Supabase로 운영 중인, 운영의 중심 시스템 Hub의 아키텍처를 발전시켰습니다. 연락처 6만 8천 이상, API 라우트 670개 이상, 화면 120개 이상, 테이블 200개, 자체 이메일 마케팅 엔진, WhatsApp과 이메일 자동 여정이 있습니다. 이 중심을 AI 에이전트에 열고 회사의 AI-First 운영을 이끈 MCP 서버(Model Context Protocol)를 만들었습니다. 지금은 CS, 마케팅, 리더십/경영, 기술 등 모든 팀이 Hub에서 바로 데이터를 조회하고 프로세스를 운영하기 위해 MCP를 매일 사용합니다. 호출은 1만 7천 회 이상입니다.",
         "GA4, Meta Ads(CAPI), Google Ads로 이어지는 추적을 넣고 결제와 판매 데이터베이스와 동기화했습니다. 자체 장바구니 이탈 복구 자동화는 운영 첫 테스트에서 R$ 2만 1천 이상의 구매를 되살렸습니다.",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "연간 SaaS와 인프라 비용 절감",
+      resultValue: "+17.000",
+      resultLabel: "자체 MCP의 AI 에이전트 호출",
     },
     {
       role: "풀스택 소프트웨어 엔지니어, AI 퍼스트",

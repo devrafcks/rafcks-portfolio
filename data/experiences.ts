@@ -40,7 +40,7 @@ export const experiences: Experience[] = [
       "Evoluí a arquitetura do Hub, o sistema central da operação em produção com PostgreSQL e Supabase: mais de 68 mil contatos, mais de 670 rotas de API, mais de 120 telas e 200 tabelas, com motor próprio de e-mail marketing e jornadas automatizadas de WhatsApp e e-mail. Criei o servidor MCP (Model Context Protocol) que disponibilizou essa central para agentes de IA e impulsionou a operação AI-First da empresa. Hoje todos os times — CS, Marketing, Liderança/Gestão e Tecnologia — usam o MCP no dia a dia para consultar dados e operar processos direto pelo Hub, com mais de 17 mil chamadas.",
       "Implementei o rastreamento ponta a ponta com GA4, Meta Ads (CAPI) e Google Ads, sincronizado com o checkout e o banco de vendas, e uma automação própria de recuperação de carrinho abandonado, com mais de R$ 21 mil em compras recuperadas nos primeiros testes em produção.",
     ],
-    result: { value: "+R$ 100.000", label: "por ano em custos de SaaS e infraestrutura" },
+    result: { value: "+17.000", label: "chamadas de agentes de IA no MCP próprio" },
     stack: [
       "Next.js",
       "React",

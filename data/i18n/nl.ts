@@ -467,8 +467,8 @@ export const nl: ContentText = {
         "Ik heb de architectuur van de Hub verder ontwikkeld, het centrale systeem van de operatie in productie met PostgreSQL en Supabase: meer dan 68 duizend contacten, meer dan 670 API-routes, meer dan 120 schermen en 200 tabellen, met een eigen e-mailmarketingmotor en geautomatiseerde WhatsApp- en e-mailtrajecten. Ik bouwde de MCP-server (Model Context Protocol) die deze centrale beschikbaar maakte voor AI-agents en de AI-First-operatie van het bedrijf vooruit hielp. Vandaag gebruiken alle teams — CS, Marketing, Leiderschap/Management en Technologie — de MCP dagelijks om data op te vragen en processen rechtstreeks vanuit de Hub te draaien, met meer dan 17 duizend aanroepen.",
         "Ik heb end-to-end tracking met GA4, Meta Ads (CAPI) en Google Ads gebouwd, gesynchroniseerd met checkout en de verkoopdatabase, plus een eigen automatisering voor het terughalen van verlaten winkelwagens, met meer dan R$ 21 duizend aan teruggewonnen aankopen in de eerste tests in productie.",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "per jaar aan SaaS- en infrastructuurkosten",
+      resultValue: "+17.000",
+      resultLabel: "AI-agentaanroepen op de eigen MCP",
     },
     {
       role: "Full stack software engineer, AI-First",

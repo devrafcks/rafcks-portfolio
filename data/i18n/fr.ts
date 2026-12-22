@@ -494,8 +494,8 @@ export const fr: ContentText = {
         "J'ai fait évoluer l'architecture du Hub, le système central de l'opération en production avec PostgreSQL et Supabase : plus de 68 mille contacts, plus de 670 routes d'API, plus de 120 écrans et 200 tables, avec un moteur maison d'e-mail marketing et des parcours automatisés WhatsApp et e-mail. J'ai créé le serveur MCP (Model Context Protocol) qui a rendu cette centrale disponible pour des agents IA et a poussé l'opération AI-First de l'entreprise. Aujourd'hui, toutes les équipes — CS, Marketing, Direction/Gestion et Technologie — utilisent le MCP au quotidien pour consulter des données et opérer des processus directement depuis le Hub, avec plus de 17 mille appels.",
         "J'ai mis en place le suivi de bout en bout avec GA4, Meta Ads (CAPI) et Google Ads, synchronisé avec le checkout et la base des ventes, ainsi qu'une automatisation maison de récupération de panier abandonné, avec plus de R$ 21 mille d'achats récupérés lors des premiers tests en production.",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "par an en coûts de SaaS et d'infrastructure",
+      resultValue: "+17.000",
+      resultLabel: "appels d'agents IA sur le MCP maison",
     },
     {
       role: "Ingénieur logiciel Full Stack, AI-First",

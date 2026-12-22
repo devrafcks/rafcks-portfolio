@@ -494,8 +494,8 @@ export const de: ContentText = {
         "Ich habe die Architektur des Hubs weiterentwickelt, des zentralen Systems des Betriebs in Produktion mit PostgreSQL und Supabase: mehr als 68 Tsd. Kontakte, mehr als 670 API-Routen, mehr als 120 Bildschirme und 200 Tabellen, mit eigener E-Mail-Marketing-Engine und automatisierten WhatsApp- und E-Mail-Strecken. Ich habe den MCP-Server (Model Context Protocol) gebaut, der diese Zentrale für KI-Agenten geöffnet und den AI-First-Betrieb des Unternehmens vorangetrieben hat. Heute nutzen alle Teams — CS, Marketing, Führung/Management und Technologie — den MCP täglich, um Daten abzufragen und Prozesse direkt über den Hub zu steuern, mit mehr als 17 Tsd. Aufrufen.",
         "Ich habe durchgängiges Tracking mit GA4, Meta Ads (CAPI) und Google Ads umgesetzt, synchronisiert mit Checkout und Verkaufsdatenbank, sowie eine eigene Automatisierung zur Rückgewinnung abgebrochener Warenkörbe, mit mehr als R$ 21 Tsd. an zurückgewonnenen Käufen in den ersten Tests in Produktion.",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "pro Jahr an SaaS- und Infrastrukturkosten",
+      resultValue: "+17.000",
+      resultLabel: "Aufrufe von KI-Agenten auf dem eigenen MCP",
     },
     {
       role: "Full-Stack-Softwareingenieur, AI-First",

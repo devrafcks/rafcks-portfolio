@@ -953,8 +953,8 @@ export const en: ContentText = {
         "I evolved the architecture of the Hub, the central system of the operation in production on PostgreSQL and Supabase: more than 68k contacts, more than 670 API routes, more than 120 screens and 200 tables, with our own email marketing engine and automated WhatsApp and email journeys. I created the MCP server (Model Context Protocol) that made this hub available to AI agents and drove the company's AI-First operation. Today every team — CS, Marketing, Leadership/Management and Technology — uses the MCP every day to query data and run processes straight from the Hub, with more than 17k calls.",
         "I implemented end-to-end tracking with GA4, Meta Ads (CAPI) and Google Ads, synced with checkout and the sales database, plus our own abandoned-cart recovery automation, with more than R$ 21k in recovered purchases in the first production tests.",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "a year in SaaS and infrastructure costs",
+      resultValue: "+17.000",
+      resultLabel: "AI agent calls on our custom MCP",
     },
     {
       role: "Full Stack Software Engineer, AI-First",

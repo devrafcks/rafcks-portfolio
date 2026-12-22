@@ -464,8 +464,8 @@ export const zh: ContentText = {
         "我推进了运营中枢系统 Hub 的架构，它在 PostgreSQL 和 Supabase 上生产运行：超过 6.8万 联系人、超过 670 条 API 路由、超过 120 个界面和 200 张表，并带有自有邮件营销引擎以及 WhatsApp 和邮件自动化旅程。我创建了 MCP 服务器（Model Context Protocol），把这个中枢开放给 AI 智能体，并推动公司转向 AI-First 运营。如今所有团队——客户成功、营销、管理层和技术——每天都用 MCP 直接从 Hub 查询数据并操作流程，调用超过 1.7万 次。",
         "我实现了 GA4、Meta Ads（CAPI）和 Google Ads 的端到端追踪，并与结账和销售数据库同步；还做了自有的弃购挽回自动化，在最初的生产测试中挽回了超过 R$ 2.1万 的购买。",
       ],
-      resultValue: "+R$ 100.000",
-      resultLabel: "每年节省的 SaaS 和基础设施成本",
+      resultValue: "+17.000",
+      resultLabel: "自有 MCP 上的 AI 智能体调用",
     },
     {
       role: "全栈软件工程师（AI 优先）",
