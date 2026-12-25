@@ -460,6 +460,58 @@ export const en: ContentText = {
         "The planet now on a phone",
       ],
     },
+    "merry-office": {
+      summary:
+        "A 2D virtual office on a pirate ship, where I watch my agents working live: the Claude Code sessions and the bots on my team. Each character shows its current action in a speech bubble, and the sky follows São Paulo time.",
+      points: [
+        "I use several AI agents at the same time and wanted to see, on a single screen, who is working, who has finished and who needs me. Merry Office turns that into a ship cut open from the side, like a dollhouse: each bot has its own room, each Claude Code project becomes a small boat sailing alongside, and each session becomes a crew member on it.",
+        "Each character shows what it is doing in a speech bubble, with an animated state: working, thinking, waiting for you, error, idle or finished. Claude Code sessions arrive through hooks (PreToolUse, PostToolUse, Notification, Stop and SubagentStop), and the status of remote bots arrives through a Cloudflare Worker.",
+        "The selector in the corner switches between three views: Ship, Board and List. The Board has one column per state, from the most urgent to the idle ones, and the List is a table that sorts by name, location, state or time. Both have filters and search by name, boat or action.",
+        "When a session asks for permission, the request shows up in the panel with the command and the Approve and Deny buttons. If I don't answer, the request goes back to the Claude Code terminal. Each session's panel also shows the latest tools used, errors and short excerpts of requests and answers.",
+        "The M key opens the ship's log, with the day's summary: finished tasks, Claude sessions, active bots and who needs me. The tab title shows how many are waiting, and a bell alerts with sound and a notification when someone starts waiting or hits an error. The sky follows São Paulo time, with sunset, stars and lanterns lit at night.",
+        "The front end is React 19 with PixiJS, and the local server uses Hono with SSE for real time. All the art is drawn in code. It runs only on localhost, with no telemetry, and can start with Docker. The screenshots are from demo mode, with sample data. It is a personal open source project, MIT licensed.",
+      ],
+      alts: [
+        "Merry Office overview, with the crew on the ship and the Claude Code boats alongside",
+        "The ship at sunset, with the sky following São Paulo time",
+        "The ship at night, with stars and lanterns lit",
+        "A character up close, with the panel showing the current action and the timeline",
+        "Crew board, with one column per state",
+        "Crew list, sortable by name, location, state or time",
+        "Permission request in the panel, with the Approve and Deny buttons",
+        "Ship with the session panel open, showing the permission request and the timeline and terminal tabs",
+        "Ship's log, with the day's summary",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Website for a school of health courses in São Paulo, with the 29 courses, the internship, testimonials, locations and pre-enrollment. A project developed for study purposes only: it is not the official Unicorp website and had no commercial purpose. All image rights belong entirely to the school (Unicorp).",
+      notice:
+        "Project developed for study purposes only. It is not the official Unicorp website and had no commercial purpose. All image rights belong entirely to the school (Unicorp).",
+      points: [
+        "This project was developed for study purposes only. It is not the official Unicorp website and had no commercial purpose. All image rights, photos, logo and other visual materials belong entirely to the school (Unicorp).",
+        "The site presents the school and leads visitors to pre-enrollment. The home page opens with the headline Health courses with guaranteed internship and the buttons Start pre-enrollment and See the 29 courses, with shortcuts to the office on WhatsApp.",
+        "The courses section lets visitors filter by type (Technical, Professional, Graduate and Youth and adult education) or search by name, and each course has its own page, with format, location, a class photo and the path to pre-enrollment.",
+        "Further down come the guaranteed health internship, with photos of the classes, the section about the school, student testimonials, the locations in São Paulo, João Pessoa and Rio Branco, and the frequently asked questions.",
+        "Pre-enrollment 2027 has a form with name, WhatsApp, email, course of interest and preferred shift, which builds the message for the office to confirm the spot on WhatsApp.",
+        "I built the site with Next.js 16, React 19, TypeScript and Tailwind CSS 4, published on Vercel, with a layout designed for both phone and desktop.",
+      ],
+      alts: [
+        "Home page of the Unicorp study site, with the headline Health courses with guaranteed internship",
+        "Courses section, with filter by type and search by name",
+        "Nursing Technician course page",
+        "Guaranteed health internship section, with photos of the classes",
+        "More than 10 years training professionals section",
+        "Student testimonials",
+        "Locations in São Paulo, João Pessoa and Rio Branco",
+        "Pre-enrollment 2027 form",
+        "Home page on mobile",
+        "Courses section on mobile",
+        "Nursing Technician course page on mobile",
+        "Internship section on mobile",
+        "Pre-enrollment on mobile",
+      ],
+    },
     gatoterra: {
       summary:
         "An independent environmental observatory for Brazil: today's fire hotspots, deforestation alerts, the smoke reaching your municipality and the memory of the forest, built on open data with the source of every number in plain sight, guided by a guardian cat. No account, no data server and no tracking.",

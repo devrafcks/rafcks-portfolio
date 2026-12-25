@@ -191,6 +191,32 @@ export const nl: ContentText = {
         "Het is ook expeditie 15 van Gatlas, mijn atlas van wetenswaardigheden, en de repository heeft één commando (verificar) dat typecontrole, tests en de build uitvoert.",
       ],
     },
+    "merry-office": {
+      summary:
+        "Een virtueel 2D-kantoor op een piratenschip, waar ik mijn agents live aan het werk zie: de Claude Code-sessies en de bots van mijn team. Elk personage toont zijn huidige actie in een tekstballon, en de lucht volgt de tijd van São Paulo.",
+      points: [
+        "Ik gebruik meerdere AI-agents tegelijk en wilde op één scherm zien wie er werkt, wie klaar is en wie mij nodig heeft. Merry Office maakt daar een schip van dat aan de zijkant is opengewerkt, als een poppenhuis: elke bot heeft zijn eigen ruimte, elk Claude Code-project wordt een bootje dat ernaast vaart en elke sessie wordt een bemanningslid daarop.",
+        "Elk personage laat in een tekstballon zien wat het doet, met een geanimeerde status: aan het werk, aan het denken, wacht op jou, fout, inactief of klaar. De Claude Code-sessies komen binnen via hooks (PreToolUse, PostToolUse, Notification, Stop en SubagentStop), en de status van externe bots komt binnen via een Cloudflare Worker.",
+        "De schakelaar in de hoek wisselt tussen drie weergaven: Schip, Bord en Lijst. Het Bord heeft één kolom per status, van de meest urgente tot de inactieve, en de Lijst is een tabel die sorteert op naam, plek, status of tijd. Beide hebben filters en zoeken op naam, boot of actie.",
+        "Wanneer een sessie om toestemming vraagt, verschijnt het verzoek in het paneel met het commando en de knoppen Goedkeuren en Weigeren. Als ik niet antwoord, gaat het verzoek terug naar de terminal van Claude Code. Het paneel van elke sessie toont ook de laatst gebruikte tools, fouten en korte fragmenten van verzoeken en antwoorden.",
+        "De toets M opent het logboek, met de samenvatting van de dag: afgeronde taken, Claude-sessies, actieve bots en wie mij nodig heeft. De titel van het tabblad laat zien hoeveel er wachten, en een bel waarschuwt met geluid en een melding wanneer iemand begint te wachten of een fout krijgt. De lucht volgt de tijd van São Paulo, met zonsondergang, sterren en lantaarns die 's nachts branden.",
+        "De frontend is React 19 met PixiJS, en de lokale server gebruikt Hono met SSE voor realtime. Alle illustraties zijn in code getekend. Het draait alleen op localhost, zonder telemetrie, en kan met Docker worden gestart. De screenshots komen uit de demomodus, met voorbeeldgegevens. Het is een persoonlijk opensourceproject, met MIT-licentie.",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Website van een school voor opleidingen in de gezondheidszorg in São Paulo, met de 29 opleidingen, de stage, ervaringen, vestigingen en de voorinschrijving. Project dat alleen voor studiedoeleinden is ontwikkeld: het is niet de officiële website van Unicorp en had geen commercieel doel. Alle beeldrechten behoren volledig toe aan de school (Unicorp).",
+      notice:
+        "Project dat alleen voor studiedoeleinden is ontwikkeld. Het is niet de officiële website van Unicorp en had geen commercieel doel. Alle beeldrechten behoren volledig toe aan de school (Unicorp).",
+      points: [
+        "Dit project is alleen voor studiedoeleinden ontwikkeld. Het is niet de officiële website van Unicorp en had geen commercieel doel. Alle beeldrechten, foto's, het logo en ander beeldmateriaal behoren volledig toe aan de school (Unicorp).",
+        "De site stelt de school voor en leidt de bezoeker naar de voorinschrijving. De startpagina opent met de titel Opleidingen in de gezondheidszorg met gegarandeerde stage en de knoppen Voorinschrijving doen en Bekijk de 29 opleidingen, met snelkoppelingen naar het secretariaat via WhatsApp.",
+        "In het opleidingengedeelte kun je filteren op soort (technisch, beroepsgericht, postacademisch en volwassenenonderwijs) of zoeken op naam, en elke opleiding heeft een eigen pagina met vorm, vestiging, klassenfoto en de weg naar de voorinschrijving.",
+        "Verderop komen de gegarandeerde stage in de zorg, met foto's van de klassen, het gedeelte over de school, ervaringen van leerlingen, de vestigingen in São Paulo, João Pessoa en Rio Branco en de veelgestelde vragen.",
+        "De voorinschrijving 2027 heeft een formulier met naam, WhatsApp, e-mail, gewenste opleiding en voorkeur voor dagdeel, dat het bericht maakt waarmee het secretariaat de plek via WhatsApp bevestigt.",
+        "Ik heb de site gebouwd met Next.js 16, React 19, TypeScript en Tailwind CSS 4, gepubliceerd op Vercel, met een layout voor mobiel en desktop.",
+      ],
+    },
     gatoterra: {
       summary:
         "Een onafhankelijk milieuobservatorium voor Brazilië: de brandhaarden van nu, ontbossingsmeldingen, de rook die jouw gemeente bereikt en het geheugen van het bos, met open data en de bron van elk getal in beeld, begeleid door een wachterskat. Geen account, geen dataserver en geen tracking.",

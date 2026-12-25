@@ -191,6 +191,32 @@ export const it: ContentText = {
         "È anche la spedizione 15 di Gatlas, il mio atlante di curiosità, e il repository ha un unico comando (verificar) che esegue il controllo dei tipi, i test e la build.",
       ],
     },
+    "merry-office": {
+      summary:
+        "Un ufficio virtuale 2D su una nave pirata, dove seguo dal vivo i miei agenti al lavoro: le sessioni di Claude Code e i bot del mio team. Ogni personaggio mostra l'azione attuale in un fumetto, e il cielo segue l'ora di São Paulo.",
+      points: [
+        "Uso più agenti di IA allo stesso tempo e volevo vedere, in un'unica schermata, chi sta lavorando, chi ha finito e chi ha bisogno di me. Merry Office trasforma tutto questo in una nave tagliata di lato, come una casa delle bambole: ogni bot ha la sua stanza, ogni progetto di Claude Code diventa una barchetta che naviga accanto e ogni sessione diventa un membro dell'equipaggio su di essa.",
+        "Ogni personaggio mostra cosa sta facendo in un fumetto, con uno stato animato: al lavoro, sta pensando, aspetta te, errore, inattivo o ha finito. Le sessioni di Claude Code arrivano tramite gli hook (PreToolUse, PostToolUse, Notification, Stop e SubagentStop), e lo stato dei bot remoti arriva tramite un Worker su Cloudflare.",
+        "Il selettore nell'angolo passa tra tre viste: Nave, Bacheca ed Elenco. La Bacheca ha una colonna per stato, dal più urgente agli inattivi, e l'Elenco è una tabella che si ordina per nome, luogo, stato o tempo. Entrambe hanno filtri e ricerca per nome, barca o azione.",
+        "Quando una sessione chiede un permesso, la richiesta compare nel pannello con il comando e i pulsanti Approva e Nega. Se non rispondo, la richiesta torna al terminale di Claude Code. Il pannello di ogni sessione mostra anche gli ultimi strumenti usati, gli errori e brevi estratti delle richieste e delle risposte.",
+        "Il tasto M apre il diario di bordo, con il riepilogo della giornata: attività concluse, sessioni di Claude, bot attivi e chi ha bisogno di me. Il titolo della scheda mostra quanti stanno aspettando, e una campanella avvisa con suono e notifica quando qualcuno inizia ad aspettare o va in errore. Il cielo segue l'ora di São Paulo, con tramonto, stelle e lanterne accese di notte.",
+        "Il front end è React 19 con PixiJS, e il server locale usa Hono con SSE per il tempo reale. Tutta la grafica è disegnata in codice. Funziona solo su localhost, senza telemetria, e può essere avviato con Docker. Gli screenshot sono della modalità demo, con dati di esempio. È un progetto personale open source, con licenza MIT.",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Sito di una scuola di corsi nell'area della salute a São Paulo, con i 29 corsi, il tirocinio, le testimonianze, le sedi e la preiscrizione. Progetto sviluppato solo a scopo di studio: non è il sito ufficiale di Unicorp e non ha avuto fini commerciali. Tutti i diritti sulle immagini appartengono integralmente alla scuola (Unicorp).",
+      notice:
+        "Progetto sviluppato solo a scopo di studio. Non è il sito ufficiale di Unicorp e non ha avuto fini commerciali. Tutti i diritti sulle immagini appartengono integralmente alla scuola (Unicorp).",
+      points: [
+        "Questo progetto è stato sviluppato solo a scopo di studio. Non è il sito ufficiale di Unicorp e non ha avuto alcun fine commerciale. Tutti i diritti sulle immagini, le foto, il logo e gli altri materiali visivi appartengono integralmente alla scuola (Unicorp).",
+        "Il sito presenta la scuola e porta il visitatore fino alla preiscrizione. La pagina iniziale si apre con il titolo Corsi nell'area della salute con tirocinio garantito e i pulsanti Fare la preiscrizione e Vedere i 29 corsi, con scorciatoie per la segreteria su WhatsApp.",
+        "La sezione dei corsi permette di filtrare per modalità (tecnico, professionalizzante, post laurea e istruzione per giovani e adulti) o cercare per nome, e ogni corso ha la sua pagina, con formato, sede, foto della classe e il percorso verso la preiscrizione.",
+        "Più in basso ci sono il tirocinio garantito nella salute, con foto delle classi, la sezione sulla scuola, le testimonianze degli studenti, le sedi di São Paulo, João Pessoa e Rio Branco e le domande frequenti.",
+        "La preiscrizione 2027 ha un modulo con nome, WhatsApp, e-mail, corso di interesse e turno preferito, che prepara il messaggio con cui la segreteria conferma il posto su WhatsApp.",
+        "Ho fatto il sito con Next.js 16, React 19, TypeScript e Tailwind CSS 4, pubblicato su Vercel, con un layout pensato per cellulare e computer.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un osservatorio ambientale indipendente del Brasile: i focolai di calore di adesso, gli allarmi di deforestazione, il fumo che arriva al tuo comune e la memoria della foresta, con dati aperti e la fonte di ogni numero in vista, guidato da un gatto guardiano. Niente account, niente server di dati e niente tracciamento.",

@@ -191,6 +191,32 @@ export const fr: ContentText = {
         "C'est aussi l'expédition 15 de Gatlas, mon atlas de curiosités, et le dépôt a une commande unique (verificar) qui lance la vérification des types, les tests et le build.",
       ],
     },
+    "merry-office": {
+      summary:
+        "Un bureau virtuel en 2D sur un bateau pirate, où je suis en direct mes agents au travail : les sessions de Claude Code et les bots de mon équipe. Chaque personnage affiche son action en cours dans une bulle, et le ciel suit l'heure de São Paulo.",
+      points: [
+        "J'utilise plusieurs agents d'IA en même temps et je voulais voir, sur un seul écran, qui travaille, qui a fini et qui a besoin de moi. Merry Office transforme cela en un bateau coupé sur le côté, comme une maison de poupée : chaque bot a sa pièce, chaque projet Claude Code devient un petit bateau qui navigue à côté et chaque session devient un membre d'équipage dessus.",
+        "Chaque personnage montre ce qu'il fait dans une bulle, avec un état animé : au travail, en réflexion, en attente de toi, erreur, inactif ou terminé. Les sessions de Claude Code arrivent par les hooks (PreToolUse, PostToolUse, Notification, Stop et SubagentStop), et le statut des bots distants arrive par un Worker Cloudflare.",
+        "Le sélecteur dans le coin bascule entre trois vues : Bateau, Tableau et Liste. Le Tableau a une colonne par état, du plus urgent aux inactifs, et la Liste est un tableau qui se trie par nom, lieu, état ou durée. Les deux ont des filtres et une recherche par nom, bateau ou action.",
+        "Quand une session demande une permission, la demande apparaît dans le panneau avec la commande et les boutons Approuver et Refuser. Si je ne réponds pas, la demande retourne au terminal de Claude Code. Le panneau de chaque session montre aussi les derniers outils utilisés, les erreurs et de courts extraits des demandes et des réponses.",
+        "La touche M ouvre le journal de bord, avec le résumé de la journée : tâches terminées, sessions Claude, bots actifs et qui a besoin de moi. Le titre de l'onglet indique combien attendent, et une cloche prévient par un son et une notification quand quelqu'un se met à attendre ou rencontre une erreur. Le ciel suit l'heure de São Paulo, avec coucher de soleil, étoiles et lanternes allumées la nuit.",
+        "Le front est en React 19 avec PixiJS, et le serveur local utilise Hono avec SSE pour le temps réel. Tous les dessins sont faits en code. Il tourne uniquement en localhost, sans télémétrie, et peut démarrer avec Docker. Les captures viennent du mode démo, avec des données d'exemple. C'est un projet personnel open source, sous licence MIT.",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Site d'une école de formations dans le domaine de la santé à São Paulo, avec les 29 formations, le stage, les témoignages, les sites et la préinscription. Projet développé uniquement à des fins d'étude : ce n'est pas le site officiel d'Unicorp et il n'avait aucune fin commerciale. Tous les droits d'image appartiennent intégralement à l'école (Unicorp).",
+      notice:
+        "Projet développé uniquement à des fins d'étude. Ce n'est pas le site officiel d'Unicorp et il n'avait aucune fin commerciale. Tous les droits d'image appartiennent intégralement à l'école (Unicorp).",
+      points: [
+        "Ce projet a été développé uniquement à des fins d'étude. Ce n'est pas le site officiel d'Unicorp et il n'avait aucune fin commerciale. Tous les droits d'image, photos, logo et autres supports visuels appartiennent intégralement à l'école (Unicorp).",
+        "Le site présente l'école et conduit le visiteur jusqu'à la préinscription. La page d'accueil s'ouvre sur le titre Formations dans le domaine de la santé avec stage garanti et les boutons Faire une préinscription et Voir les 29 formations, avec des raccourcis vers le secrétariat sur WhatsApp.",
+        "La section des formations permet de filtrer par modalité (technique, professionnalisante, troisième cycle et formation des jeunes et adultes) ou de chercher par nom, et chaque formation a sa propre page, avec format, site, photo de la classe et le chemin vers la préinscription.",
+        "Plus bas viennent le stage garanti dans la santé, avec des photos des classes, la section sur l'école, les témoignages d'élèves, les sites de São Paulo, João Pessoa et Rio Branco et les questions fréquentes.",
+        "La préinscription 2027 a un formulaire avec nom, WhatsApp, e-mail, formation souhaitée et créneau préféré, qui prépare le message pour que le secrétariat confirme la place sur WhatsApp.",
+        "J'ai fait le site avec Next.js 16, React 19, TypeScript et Tailwind CSS 4, publié sur Vercel, avec une mise en page pensée pour le mobile et l'ordinateur.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatoire environnemental indépendant du Brésil : les foyers de chaleur du moment, les alertes de déforestation, la fumée qui atteint ta commune et la mémoire de la forêt, avec des données ouvertes et la source de chaque chiffre bien visible, guidé par un chat gardien. Sans compte, sans serveur de données et sans pistage.",

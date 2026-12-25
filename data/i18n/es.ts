@@ -460,6 +460,58 @@ export const es: ContentText = {
         "El planeta ahora en el celular",
       ],
     },
+    "merry-office": {
+      summary:
+        "Oficina virtual 2D en un barco pirata, donde sigo en vivo a mis agentes trabajando: las sesiones de Claude Code y los bots de mi equipo. Cada personaje muestra su acción actual en un globo de diálogo, y el cielo sigue la hora de São Paulo.",
+      points: [
+        "Uso varios agentes de IA al mismo tiempo y quería ver, en una sola pantalla, quién está trabajando, quién terminó y quién me necesita. Merry Office convierte eso en un barco cortado de lado, como una casa de muñecas: cada bot tiene su camarote, cada proyecto de Claude Code se vuelve un barquito que navega al lado y cada sesión se vuelve un tripulante en él.",
+        "Cada personaje muestra lo que está haciendo en un globo de diálogo, con un estado animado: trabajando, pensando, esperando tu respuesta, error, ocioso o terminó. Las sesiones de Claude Code llegan por los hooks (PreToolUse, PostToolUse, Notification, Stop y SubagentStop), y el estado de los bots remotos llega por un Worker en Cloudflare.",
+        "El selector de la esquina cambia entre tres formas de ver: Barco, Tablero y Lista. El Tablero tiene una columna por estado, desde el más urgente hasta los ociosos, y la Lista es una tabla que ordena por nombre, lugar, estado o tiempo. Ambos tienen filtro y búsqueda por nombre, barco o acción.",
+        "Cuando una sesión pide permiso, la solicitud aparece en el panel con el comando y los botones Aprobar y Denegar. Si no respondo, la solicitud vuelve al terminal de Claude Code. El panel de cada sesión también muestra las últimas herramientas usadas, errores y fragmentos cortos de las solicitudes y respuestas.",
+        "La tecla M abre el diario de a bordo, con el resumen del día: tareas terminadas, sesiones de Claude, bots activos y quién me necesita. El título de la pestaña muestra cuántos están esperando, y una campana avisa con sonido y notificación cuando alguien pasa a esperar o da error. El cielo sigue la hora de São Paulo, con puesta de sol, estrellas y faroles encendidos de noche.",
+        "El front es React 19 con PixiJS, y el servidor local usa Hono con SSE para el tiempo real. Todo el arte está dibujado en código. Corre solo en localhost, sin telemetría, y puede levantarse con Docker. Las capturas son del modo demo, con datos de ejemplo. Es un proyecto personal de código abierto, con licencia MIT.",
+      ],
+      alts: [
+        "Vista general de Merry Office, con la tripulación en el barco y los barquitos de Claude Code al lado",
+        "El barco al atardecer, con el cielo siguiendo la hora de São Paulo",
+        "El barco de noche, con estrellas y faroles encendidos",
+        "Personaje de cerca, con el panel mostrando la acción actual y la línea de tiempo",
+        "Tablero de la tripulación, con una columna por estado",
+        "Lista de la tripulación, ordenable por nombre, lugar, estado o tiempo",
+        "Solicitud de permiso en el panel, con los botones Aprobar y Denegar",
+        "Barco con el panel de la sesión abierto, con la solicitud de permiso y las pestañas de línea de tiempo y terminal",
+        "Diario de a bordo, con el resumen del día",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Sitio de una escuela de cursos del área de la salud en São Paulo, con los 29 cursos, las prácticas, los testimonios, las sedes y la preinscripción. Proyecto desarrollado solo con fines de estudio: no es el sitio oficial de Unicorp y no tuvo fin comercial. Todos los derechos de imagen pertenecen íntegramente a la escuela (Unicorp).",
+      notice:
+        "Proyecto desarrollado solo con fines de estudio. No es el sitio oficial de Unicorp y no tuvo fin comercial. Todos los derechos de imagen pertenecen íntegramente a la escuela (Unicorp).",
+      points: [
+        "Este proyecto fue desarrollado solo con fines de estudio. No es el sitio oficial de Unicorp y no tuvo ningún fin comercial. Todos los derechos de imagen, fotos, logotipo y demás materiales visuales pertenecen íntegramente a la escuela (Unicorp).",
+        "El sitio presenta la escuela y lleva al visitante hasta la preinscripción. La página inicial abre con el título Cursos del área de la salud con prácticas garantizadas y los botones Hacer preinscripción y Ver los 29 cursos, con accesos a la secretaría por WhatsApp.",
+        "La sección de cursos permite filtrar por modalidad (Técnico, Profesionalizante, Posgrado y Educación de jóvenes y adultos) o buscar por nombre, y cada curso tiene su propia página, con formato, sede, foto del grupo y el camino a la preinscripción.",
+        "Más abajo vienen las prácticas garantizadas en salud, con fotos de los grupos, la sección sobre la escuela, los testimonios de alumnos, las sedes en São Paulo, João Pessoa y Rio Branco y las preguntas frecuentes.",
+        "La preinscripción 2027 tiene un formulario con nombre, WhatsApp, correo, curso de interés y turno preferido, que arma el mensaje para que la secretaría confirme la plaza por WhatsApp.",
+        "Hice el sitio en Next.js 16 con React 19, TypeScript y Tailwind CSS 4, publicado en Vercel, con un diseño pensado para el celular y para la computadora.",
+      ],
+      alts: [
+        "Página inicial del sitio de estudio de Unicorp, con el título Cursos del área de la salud con prácticas garantizadas",
+        "Sección de cursos, con filtro por modalidad y búsqueda por nombre",
+        "Página del curso Técnico en Enfermería",
+        "Sección Prácticas garantizadas en salud, con fotos de los grupos",
+        "Sección Más de 10 años formando profesionales",
+        "Testimonios de alumnos",
+        "Sedes en São Paulo, João Pessoa y Rio Branco",
+        "Formulario de preinscripción 2027",
+        "Página inicial en el celular",
+        "Sección de cursos en el celular",
+        "Página del curso Técnico en Enfermería en el celular",
+        "Sección de prácticas en el celular",
+        "Preinscripción en el celular",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatorio ambiental independiente de Brasil: los focos de calor de ahora, las alertas de deforestación, el humo que llega a tu municipio y la memoria del bosque, con datos abiertos y la fuente de cada número a la vista, guiado por un gato guardián. Sin cuenta, sin servidor de datos y sin rastreo.",

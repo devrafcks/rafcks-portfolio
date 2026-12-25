@@ -191,6 +191,32 @@ export const de: ContentText = {
         "Es ist außerdem Expedition 15 von Gatlas, meinem Atlas der Kuriositäten, und das Repository hat einen einzigen Befehl (verificar), der Typprüfung, Tests und Build ausführt.",
       ],
     },
+    "merry-office": {
+      summary:
+        "Ein virtuelles 2D-Büro auf einem Piratenschiff, in dem ich meine Agenten live bei der Arbeit sehe: die Claude-Code-Sitzungen und die Bots meines Teams. Jede Figur zeigt ihre aktuelle Aktion in einer Sprechblase, und der Himmel folgt der Uhrzeit von São Paulo.",
+      points: [
+        "Ich nutze mehrere KI-Agenten gleichzeitig und wollte auf einem einzigen Bildschirm sehen, wer arbeitet, wer fertig ist und wer mich braucht. Merry Office macht daraus ein seitlich aufgeschnittenes Schiff wie ein Puppenhaus: Jeder Bot hat seinen Raum, jedes Claude-Code-Projekt wird ein kleines Boot, das daneben segelt, und jede Sitzung wird ein Besatzungsmitglied darauf.",
+        "Jede Figur zeigt in einer Sprechblase, was sie gerade tut, mit einem animierten Zustand: arbeitet, denkt nach, wartet auf dich, Fehler, untätig oder fertig. Die Claude-Code-Sitzungen kommen über Hooks (PreToolUse, PostToolUse, Notification, Stop und SubagentStop), und der Status der entfernten Bots kommt über einen Cloudflare Worker.",
+        "Der Umschalter in der Ecke wechselt zwischen drei Ansichten: Schiff, Board und Liste. Das Board hat eine Spalte pro Zustand, vom dringendsten bis zu den untätigen, und die Liste ist eine Tabelle, die nach Name, Ort, Zustand oder Zeit sortiert. Beide haben Filter und eine Suche nach Name, Boot oder Aktion.",
+        "Wenn eine Sitzung um Erlaubnis bittet, erscheint die Anfrage im Panel mit dem Befehl und den Schaltflächen Genehmigen und Ablehnen. Wenn ich nicht antworte, geht die Anfrage zurück an das Terminal von Claude Code. Das Panel jeder Sitzung zeigt außerdem die zuletzt genutzten Werkzeuge, Fehler und kurze Ausschnitte der Anfragen und Antworten.",
+        "Die Taste M öffnet das Logbuch mit der Tagesübersicht: erledigte Aufgaben, Claude-Sitzungen, aktive Bots und wer mich braucht. Der Tab-Titel zeigt, wie viele warten, und eine Glocke meldet mit Ton und Benachrichtigung, wenn jemand zu warten beginnt oder einen Fehler hat. Der Himmel folgt der Uhrzeit von São Paulo, mit Sonnenuntergang, Sternen und nachts leuchtenden Laternen.",
+        "Das Frontend ist React 19 mit PixiJS, und der lokale Server nutzt Hono mit SSE für Echtzeit. Die gesamte Grafik ist in Code gezeichnet. Es läuft nur auf localhost, ohne Telemetrie, und lässt sich mit Docker starten. Die Screenshots stammen aus dem Demo-Modus mit Beispieldaten. Es ist ein persönliches Open-Source-Projekt unter MIT-Lizenz.",
+      ],
+    },
+    "unicorp": {
+      summary:
+        "Website einer Schule für Kurse im Gesundheitsbereich in São Paulo, mit den 29 Kursen, dem Praktikum, Erfahrungsberichten, Standorten und der Voranmeldung. Ein Projekt, das nur zu Studienzwecken entwickelt wurde: Es ist nicht die offizielle Website von Unicorp und hatte keinen kommerziellen Zweck. Alle Bildrechte liegen vollständig bei der Schule (Unicorp).",
+      notice:
+        "Projekt, das nur zu Studienzwecken entwickelt wurde. Es ist nicht die offizielle Website von Unicorp und hatte keinen kommerziellen Zweck. Alle Bildrechte liegen vollständig bei der Schule (Unicorp).",
+      points: [
+        "Dieses Projekt wurde nur zu Studienzwecken entwickelt. Es ist nicht die offizielle Website von Unicorp und hatte keinen kommerziellen Zweck. Alle Bildrechte, Fotos, das Logo und weitere visuelle Materialien liegen vollständig bei der Schule (Unicorp).",
+        "Die Website stellt die Schule vor und führt Besucher zur Voranmeldung. Die Startseite beginnt mit der Überschrift Kurse im Gesundheitsbereich mit garantiertem Praktikum und den Schaltflächen Voranmeldung starten und Die 29 Kurse ansehen, mit Abkürzungen zum Sekretariat über WhatsApp.",
+        "Im Kursbereich kann man nach Art filtern (technisch, beruflich, Weiterbildung und Erwachsenenbildung) oder nach Namen suchen, und jeder Kurs hat eine eigene Seite mit Format, Standort, Klassenfoto und dem Weg zur Voranmeldung.",
+        "Weiter unten folgen das garantierte Praktikum im Gesundheitsbereich mit Fotos der Klassen, der Abschnitt über die Schule, Erfahrungsberichte von Schülern, die Standorte in São Paulo, João Pessoa und Rio Branco und die häufigen Fragen.",
+        "Die Voranmeldung 2027 hat ein Formular mit Name, WhatsApp, E-Mail, gewünschtem Kurs und bevorzugter Schicht, das die Nachricht erstellt, mit der das Sekretariat den Platz über WhatsApp bestätigt.",
+        "Ich habe die Website mit Next.js 16, React 19, TypeScript und Tailwind CSS 4 gebaut und auf Vercel veröffentlicht, mit einem Layout für Handy und Computer.",
+      ],
+    },
     gatoterra: {
       summary:
         "Ein unabhängiges Umweltobservatorium für Brasilien: die aktuellen Brandherde, Entwaldungswarnungen, der Rauch, der deine Gemeinde erreicht, und das Gedächtnis des Waldes, mit offenen Daten und der Quelle jeder Zahl im Blick, geführt von einer Wächterkatze. Kein Konto, kein Datenserver und kein Tracking.",
