@@ -512,6 +512,27 @@ export const en: ContentText = {
         "Pre-enrollment on mobile",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Website for Profª Ana Clara's private lessons: Portuguese, essay writing, English and Latin for children, teenagers and adults, online across Brazil or in person in São Paulo.",
+      points: [
+        "Profª Ana Clara gives private lessons in Portuguese, essay writing, English and Latin, for children, teenagers and adults. The site presents her work and leads visitors to contact. Lessons are online across Brazil or in person in São Paulo.",
+        "The page is visual and interactive: SVG illustrations and characters, the Cachola mascot, a skippable animated opening, night mode, sound control and the SeeB accessibility widget.",
+        "The language notebook lets you hear the same word in six languages, with audio: Portuguese, English, Norwegian, Swedish, Latin and Ancient Greek. The essay sheet shows correction against the five Enem competencies.",
+        "The lesson path appears in four illustrated steps: Arrive, Listen, Do and Take home. On contact, the form builds the ready-to-send WhatsApp message.",
+        "I built the site with Next.js App Router and React, Tailwind CSS and CSS Modules, Lucide icons and Next image optimization. Technical SEO covers JSON-LD, Open Graph, a sitemap and a custom 404 page. Security headers include CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy and Permissions-Policy. The site is live on Vercel.",
+      ],
+      alts: [
+        "Profª Ana Clara home page in light mode, with the teacher's portrait, greetings and the Cachola mascots",
+        "Profª Ana Clara home page in night mode, dark blue with stars",
+        "Teaching section, with illustrated cards for Portuguese, Reading, Languages and Grammar",
+        "Interactive Languages notebook, with audio in six languages",
+        "Interactive essay correction sheet, using the five Enem competencies",
+        "Nice to meet you section, introducing the teacher",
+        "Illustrated path of the lesson steps",
+        "Contact section, with Cachola and the automatic WhatsApp message builder",
+      ],
+    },
     gatoterra: {
       summary:
         "An independent environmental observatory for Brazil: today's fire hotspots, deforestation alerts, the smoke reaching your municipality and the memory of the forest, built on open data with the source of every number in plain sight, guided by a guardian cat. No account, no data server and no tracking.",

@@ -214,6 +214,17 @@ export const zh: ContentText = {
         "我用 Next.js 16、React 19、TypeScript 和 Tailwind CSS 4 制作了这个网站，发布在 Vercel 上，布局同时考虑了手机和电脑。",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Profª Ana Clara 私人课程网站：面向儿童、青少年和成人的葡萄牙语、作文、英语和拉丁语，可在巴西全国在线上课，也可在圣保罗面授。",
+      points: [
+        "Profª Ana Clara 为儿童、青少年和成人提供葡萄牙语、作文、英语和拉丁语私人课程。网站介绍她的工作，并引导访客完成联系。课程可在巴西全国在线进行，也可在圣保罗面授。",
+        "页面具有视觉和互动体验：SVG 插画和角色、吉祥物 Cachola、可跳过的动画开场、夜间模式、声音控制和无障碍组件 SeeB。",
+        "语言笔记本可以用音频听同一个词的六种语言：葡萄牙语、英语、挪威语、瑞典语、拉丁语和古希腊语。作文页按 Enem 的五项能力展示批改。",
+        "课程路径以四个插画步骤呈现：到达、倾听、练习和带走。在联系区，表单会生成可直接发送的 WhatsApp 消息。",
+        "我用 Next.js App Router 和 React、Tailwind CSS 与 CSS Modules、Lucide 图标以及 Next 的图片优化制作了这个网站。技术 SEO 包括 JSON-LD、Open Graph、站点地图和独立的 404 页面。安全响应头包括 CSP、HSTS、X-Frame-Options、nosniff、Referrer-Policy 和 Permissions-Policy。网站部署在 Vercel。",
+      ],
+    },
     gatoterra: {
       summary:
         "巴西独立环境观测站：此刻的火点、森林砍伐预警、飘到你所在城市的烟雾，以及森林的记忆，全部基于开放数据并标明每个数字的来源，由一只守护猫带路。无需账号，没有数据服务器，也没有追踪。",

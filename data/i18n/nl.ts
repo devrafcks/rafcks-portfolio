@@ -217,6 +217,17 @@ export const nl: ContentText = {
         "Ik heb de site gebouwd met Next.js 16, React 19, TypeScript en Tailwind CSS 4, gepubliceerd op Vercel, met een layout voor mobiel en desktop.",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Website voor de privélessen van Profª Ana Clara: Portugees, schrijven, Engels en Latijn voor kinderen, tieners en volwassenen, online in heel Brazilië of persoonlijk in São Paulo.",
+      points: [
+        "Profª Ana Clara geeft privélessen Portugees, schrijven, Engels en Latijn, voor kinderen, tieners en volwassenen. De site stelt haar werk voor en leidt bezoekers naar het contact. De lessen zijn online in heel Brazilië of persoonlijk in São Paulo.",
+        "De pagina is visueel en interactief: illustraties en personages in SVG, de mascotte Cachola, een overslaanbare geanimeerde opening, nachtmodus, geluidsbediening en de toegankelijkheidswidget SeeB.",
+        "Het talenschrift laat hetzelfde woord in zes talen horen, met audio: Portugees, Engels, Noors, Zweeds, Latijn en Oudgrieks. Het schrijfblad toont de correctie volgens de vijf competenties van de Enem.",
+        "Het lespad verschijnt in vier geïllustreerde stappen: Aankomen, Luisteren, Doen en Meenemen. Bij contact maakt het formulier het kant-en-klare WhatsApp-bericht.",
+        "Ik heb de site gebouwd met Next.js App Router en React, Tailwind CSS en CSS Modules, Lucide-iconen en de beeldoptimalisatie van Next. De technische SEO omvat JSON-LD, Open Graph, een sitemap en een eigen 404-pagina. De beveiligingsheaders omvatten CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy en Permissions-Policy. De site staat online op Vercel.",
+      ],
+    },
     gatoterra: {
       summary:
         "Een onafhankelijk milieuobservatorium voor Brazilië: de brandhaarden van nu, ontbossingsmeldingen, de rook die jouw gemeente bereikt en het geheugen van het bos, met open data en de bron van elk getal in beeld, begeleid door een wachterskat. Geen account, geen dataserver en geen tracking.",

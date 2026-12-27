@@ -217,6 +217,17 @@ export const it: ContentText = {
         "Ho fatto il sito con Next.js 16, React 19, TypeScript e Tailwind CSS 4, pubblicato su Vercel, con un layout pensato per cellulare e computer.",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Sito per le lezioni private della Profª Ana Clara: portoghese, tema, inglese e latino per bambini, adolescenti e adulti, online in tutto il Brasile o in presenza a São Paulo.",
+      points: [
+        "La Profª Ana Clara dà lezioni private di portoghese, tema, inglese e latino, per bambini, adolescenti e adulti. Il sito presenta il suo lavoro e porta chi visita fino al contatto. Le lezioni sono online in tutto il Brasile o in presenza a São Paulo.",
+        "La pagina è visiva e interattiva: illustrazioni e personaggi in SVG, la mascotte Cachola, un'apertura animata che si può saltare, modalità notte, controllo del suono e il widget di accessibilità SeeB.",
+        "Il quaderno delle lingue fa ascoltare la stessa parola in sei lingue, con audio: portoghese, inglese, norvegese, svedese, latino e greco antico. Il foglio del tema mostra la correzione secondo le cinque competenze dell'Enem.",
+        "Il percorso della lezione compare in quattro tappe illustrate: Arrivare, Ascoltare, Fare e Portare. Nel contatto, il modulo prepara il messaggio pronto per WhatsApp.",
+        "Ho fatto il sito con Next.js App Router e React, Tailwind CSS e CSS Modules, icone Lucide e l'ottimizzazione delle immagini di Next. La SEO tecnica copre JSON-LD, Open Graph, sitemap e una pagina 404 propria. Gli header di sicurezza includono CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy e Permissions-Policy. Il sito è online su Vercel.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un osservatorio ambientale indipendente del Brasile: i focolai di calore di adesso, gli allarmi di deforestazione, il fumo che arriva al tuo comune e la memoria della foresta, con dati aperti e la fonte di ogni numero in vista, guidato da un gatto guardiano. Niente account, niente server di dati e niente tracciamento.",

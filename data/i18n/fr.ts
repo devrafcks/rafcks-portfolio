@@ -217,6 +217,17 @@ export const fr: ContentText = {
         "J'ai fait le site avec Next.js 16, React 19, TypeScript et Tailwind CSS 4, publié sur Vercel, avec une mise en page pensée pour le mobile et l'ordinateur.",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Site pour les cours particuliers de la Profª Ana Clara : portugais, rédaction, anglais et latin pour les enfants, les adolescents et les adultes, en ligne dans tout le Brésil ou en présentiel à São Paulo.",
+      points: [
+        "La Profª Ana Clara donne des cours particuliers de portugais, de rédaction, d'anglais et de latin, pour les enfants, les adolescents et les adultes. Le site présente son travail et conduit le visiteur jusqu'au contact. Les cours se font en ligne dans tout le Brésil ou en présentiel à São Paulo.",
+        "La page est visuelle et interactive : illustrations et personnages en SVG, la mascotte Cachola, une ouverture animée que l'on peut passer, un mode nuit, le contrôle du son et le widget d'accessibilité SeeB.",
+        "Le cahier de langues permet d'écouter le même mot en six langues, avec audio : portugais, anglais, norvégien, suédois, latin et grec ancien. La feuille de rédaction montre la correction selon les cinq compétences de l'Enem.",
+        "Le parcours du cours apparaît en quatre étapes illustrées : Arriver, Écouter, Faire et Emporter. Au contact, le formulaire prépare le message prêt pour WhatsApp.",
+        "J'ai fait le site avec Next.js App Router et React, Tailwind CSS et CSS Modules, les icônes Lucide et l'optimisation d'images de Next. Le SEO technique couvre JSON-LD, Open Graph, le sitemap et une page 404 dédiée. Les en-têtes de sécurité comprennent CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy et Permissions-Policy. Le site est en ligne sur Vercel.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatoire environnemental indépendant du Brésil : les foyers de chaleur du moment, les alertes de déforestation, la fumée qui atteint ta commune et la mémoire de la forêt, avec des données ouvertes et la source de chaque chiffre bien visible, guidé par un chat gardien. Sans compte, sans serveur de données et sans pistage.",

@@ -458,6 +458,32 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "ana-clara",
+    title: "Profª Ana Clara",
+    summary:
+      "Site para as aulas particulares da Profª Ana Clara: português, redação, inglês e latim para crianças, adolescentes e adultos, online para todo o Brasil ou presencial em São Paulo.",
+    points: [
+      "A Profª Ana Clara dá aulas particulares de português, redação, inglês e latim, para crianças, adolescentes e adultos. O site apresenta o trabalho dela e leva quem visita até o contato. As aulas são online para todo o Brasil ou presenciais em São Paulo.",
+      "A página é visual e interativa: ilustrações e personagens em SVG, a mascote Cachola, uma abertura animada que dá para pular, modo noite, controle de som e o widget de acessibilidade SeeB.",
+      "O caderno de idiomas deixa ouvir a mesma palavra em seis línguas, com áudio: português, inglês, norueguês, sueco, latim e grego antigo. A folha de redação mostra a correção pelas cinco competências do Enem.",
+      "O caminho da aula aparece em quatro etapas ilustradas: Chegar, Ouvir, Fazer e Levar. No contato, o formulário monta a mensagem pronta para o WhatsApp.",
+      "Fiz o site em Next.js com App Router e React, com Tailwind CSS e CSS Modules, ícones Lucide e a otimização de imagens do Next. O SEO técnico cobre JSON-LD, Open Graph, sitemap e uma página 404 própria. Os cabeçalhos de segurança incluem CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy e Permissions-Policy. O site está no ar na Vercel.",
+    ],
+    stack: ["Next.js", "React", "Tailwind CSS", "CSS Modules", "Lucide", "SeeB", "Vercel"],
+    tags: ["Sites"],
+    links: [{ href: "https://prof-anaclara.vercel.app/", label: "Site", kind: "site" }],
+    images: [
+      laptop("/images/projects/ana-clara-01-hero-claro.webp", "Página inicial da Profª Ana Clara no modo claro, com o retrato da professora, as saudações e as mascotes Cachola"),
+      laptop("/images/projects/ana-clara-02-hero-noite.webp", "Página inicial da Profª Ana Clara no modo noite, em azul escuro com estrelas"),
+      laptop("/images/projects/ana-clara-03-ensino.webp", "Seção Ensino, com cards ilustrados de Português, Leitura, Idiomas e Gramática"),
+      laptop("/images/projects/ana-clara-04-idiomas.webp", "Caderno interativo de Idiomas, com áudio em seis línguas"),
+      laptop("/images/projects/ana-clara-05-redacao.webp", "Folha interativa de correção de Redação pelas cinco competências do Enem"),
+      laptop("/images/projects/ana-clara-06-sobre.webp", "Seção Muito prazer, com a apresentação da professora"),
+      laptop("/images/projects/ana-clara-07-aula.webp", "Caminho ilustrado das etapas da aula"),
+      laptop("/images/projects/ana-clara-08-contato.webp", "Seção Contato, com a Cachola e o montador automático de mensagem para o WhatsApp"),
+    ],
+  },
+  {
     id: "cresce",
     title: "Cresce+ Futuro",
     summary:

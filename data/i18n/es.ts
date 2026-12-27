@@ -512,6 +512,27 @@ export const es: ContentText = {
         "Preinscripción en el celular",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Sitio para las clases particulares de la Profª Ana Clara: portugués, redacción, inglés y latín para niños, adolescentes y adultos, en línea para todo Brasil o presencial en São Paulo.",
+      points: [
+        "La Profª Ana Clara da clases particulares de portugués, redacción, inglés y latín, para niños, adolescentes y adultos. El sitio presenta su trabajo y lleva a quien visita hasta el contacto. Las clases son en línea para todo Brasil o presenciales en São Paulo.",
+        "La página es visual e interactiva: ilustraciones y personajes en SVG, la mascota Cachola, una apertura animada que se puede saltar, modo noche, control de sonido y el widget de accesibilidad SeeB.",
+        "El cuaderno de idiomas deja oír la misma palabra en seis lenguas, con audio: portugués, inglés, noruego, sueco, latín y griego antiguo. La hoja de redacción muestra la corrección por las cinco competencias del Enem.",
+        "El camino de la clase aparece en cuatro etapas ilustradas: Llegar, Escuchar, Hacer y Llevar. En el contacto, el formulario arma el mensaje listo para WhatsApp.",
+        "Hice el sitio en Next.js con App Router y React, con Tailwind CSS y CSS Modules, iconos Lucide y la optimización de imágenes de Next. El SEO técnico cubre JSON-LD, Open Graph, sitemap y una página 404 propia. Los encabezados de seguridad incluyen CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy y Permissions-Policy. El sitio está en línea en Vercel.",
+      ],
+      alts: [
+        "Página inicial de la Profª Ana Clara en modo claro, con el retrato de la profesora, los saludos y las mascotas Cachola",
+        "Página inicial de la Profª Ana Clara en modo noche, en azul oscuro con estrellas",
+        "Sección Enseñanza, con tarjetas ilustradas de Portugués, Lectura, Idiomas y Gramática",
+        "Cuaderno interactivo de Idiomas, con audio en seis lenguas",
+        "Hoja interactiva de corrección de Redacción por las cinco competencias del Enem",
+        "Sección Mucho gusto, con la presentación de la profesora",
+        "Camino ilustrado de las etapas de la clase",
+        "Sección Contacto, con Cachola y el armador automático de mensaje para WhatsApp",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatorio ambiental independiente de Brasil: los focos de calor de ahora, las alertas de deforestación, el humo que llega a tu municipio y la memoria del bosque, con datos abiertos y la fuente de cada número a la vista, guiado por un gato guardián. Sin cuenta, sin servidor de datos y sin rastreo.",

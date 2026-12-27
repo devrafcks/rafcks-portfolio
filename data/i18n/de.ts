@@ -217,6 +217,17 @@ export const de: ContentText = {
         "Ich habe die Website mit Next.js 16, React 19, TypeScript und Tailwind CSS 4 gebaut und auf Vercel veröffentlicht, mit einem Layout für Handy und Computer.",
       ],
     },
+    "ana-clara": {
+      summary:
+        "Website für den Privatunterricht von Profª Ana Clara: Portugiesisch, Aufsatz, Englisch und Latein für Kinder, Jugendliche und Erwachsene, online in ganz Brasilien oder vor Ort in São Paulo.",
+      points: [
+        "Profª Ana Clara gibt Privatunterricht in Portugiesisch, Aufsatz, Englisch und Latein, für Kinder, Jugendliche und Erwachsene. Die Website stellt ihre Arbeit vor und führt Besucher zum Kontakt. Der Unterricht findet online in ganz Brasilien oder vor Ort in São Paulo statt.",
+        "Die Seite ist visuell und interaktiv: Illustrationen und Figuren in SVG, das Maskottchen Cachola, ein überspringbarer animierter Einstieg, Nachtmodus, Tonsteuerung und das Barrierefreiheits-Widget SeeB.",
+        "Das Sprachenheft lässt dasselbe Wort in sechs Sprachen mit Audio hören: Portugiesisch, Englisch, Norwegisch, Schwedisch, Latein und Altgriechisch. Das Aufsatzblatt zeigt die Korrektur nach den fünf Kompetenzen des Enem.",
+        "Der Unterrichtsweg erscheint in vier illustrierten Schritten: Ankommen, Zuhören, Machen und Mitnehmen. Beim Kontakt erstellt das Formular die fertige WhatsApp-Nachricht.",
+        "Ich habe die Website mit Next.js App Router und React gebaut, mit Tailwind CSS und CSS Modules, Lucide-Icons und der Bildoptimierung von Next. Das technische SEO umfasst JSON-LD, Open Graph, eine Sitemap und eine eigene 404-Seite. Die Sicherheitsheader umfassen CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy und Permissions-Policy. Die Seite läuft auf Vercel.",
+      ],
+    },
     gatoterra: {
       summary:
         "Ein unabhängiges Umweltobservatorium für Brasilien: die aktuellen Brandherde, Entwaldungswarnungen, der Rauch, der deine Gemeinde erreicht, und das Gedächtnis des Waldes, mit offenen Daten und der Quelle jeder Zahl im Blick, geführt von einer Wächterkatze. Kein Konto, kein Datenserver und kein Tracking.",
