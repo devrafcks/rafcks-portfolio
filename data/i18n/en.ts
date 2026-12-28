@@ -810,6 +810,98 @@ export const en: ContentText = {
         "Evidence: review and verification",
       ],
     },
+    "neon-pulse": {
+      summary:
+        "Rhythm survival game that runs right in the browser. You attack and dodge on the beat to multiply your score, while the soundtrack is generated on the fly and enemies come in on tempo. A match lasts three minutes and has a boss along the way.",
+      points: [
+        "Neon Pulse is a rhythm survival game made for the browser, with no sign-up. The idea is simple and addictive: hitting the beat is worth more than just surviving.",
+        "You move with WASD, the arrow keys or the mouse, fire the pulse with space or a click, and dash with Shift or the right mouse button. Hitting the beat makes the wave explode and earns a PERFECT callout.",
+        "There are four tracks, each with its own tempo, rule and boss: Boate, at 122 BPM, on the classic floor; Patins, at 112 BPM, on ice, where you and the enemies slide; Cratera, at 130 BPM, with tiles that heat up and burst on the beat; and Vinil, at 126 BPM, which spins and carries everyone along. The bosses are Metrônomo, Globo, Paredão and Cassete.",
+        "Four robots to choose from: Bipe, balanced and with five health; Bumbo, slow and with the biggest wave; Faísca, very fast and fragile; and Vitrola, which starts with spinning discs. Each track has its own music and leaderboard.",
+        "Built with PixiJS 8 and Web Audio, bundled with Vite. Art and sounds are generated in code, and the music comes from oscillators, with no audio files. High scores and progress are saved on the device itself.",
+      ],
+      alts: [
+        "Neon Pulse title screen, with the track and robot selection and the robot Bipe",
+        "Level 1 match, with two PERFECT! callouts after hitting the beat",
+        "Pulse wave hitting enemies on the beat, over the lit tiles of the track",
+        "Dash leaving a blue trail across a track full of enemies",
+        "Arena surrounded by enemies, with the EARLY! and PERFECT! callouts and the edge of the track",
+      ],
+    },
+    "voo-de-papel": {
+      summary:
+        "A paper plane among sixteen floating islands at sunset. Free flight has no clock, just islands to stamp in the passport. In the six circuits, every ring you fly through gives seconds back.",
+      points: [
+        "Voo de Papel is a 3D flight game in the browser, with a paper look and low-poly islands. Before takeoff, you choose the mode and the plane fold.",
+        "Free flight has no clock: the passport records the islands you visit, from 0 to 16. In the six circuits, such as Ronda das Ilhas, Laço do Vento and Pico e Abismo, flying through the rings in order keeps the time going.",
+        "Three circuits have their own weather: Correio Noturno scatters lanterns to collect, Aviso de Chuva blows gusts from the side, and Encomenda Gelada puts kites in the way.",
+        "There are four folds, each with its own flight: Clássico, balanced; Flecha; Planador; and Andorinha. You steer with the mouse, WASD or the arrow keys, and the puff, with space or a click, speeds the plane up.",
+        "Built with Three.js and bundled with Vite. The island geometry, art and sounds are generated in code, in about 40 draw calls. High scores and progress are saved on the device itself.",
+      ],
+      alts: [
+        "Voo de Papel title screen, shaped like an envelope, with free flight, the six circuits and the four planes",
+        "Ronda das Ilhas, with the paper plane in front of the rings between the floating islands",
+        "Paper plane flying through a large ring between the islands, with balloons in the sky",
+        "Flight among the islands at sunset, with the plane's trail and the next ring ahead",
+        "Plane gliding between islands with mountains and trees, with 30 points and the second ring of the circuit",
+      ],
+    },
+    "alquimia-de-bolso": {
+      summary:
+        "A pixel-art sandbox with 27 elements that fall, burn, freeze, sprout, explode and react with each other. There are 14 maps to mess around in, 16 challenges and a notebook with 28 reactions to discover.",
+      points: [
+        "Alquimia de Bolso is an element simulation game in the browser. You pour materials onto the bench and watch what happens when they meet.",
+        "The palette includes sand, water, fire, lava, ice, gunpowder, acid, plant, metal, oil, firework and more. The brush, line, block and bucket tools help build the scene, with undo, pause, step forward, speed, wind and flipping the bench.",
+        "The 14 maps change the scenery, from Vulcão tampado and Ilha do tesouro to Noite de festa and Bolo de aniversário. The 16 challenges set goals such as Chuva no copo, Jardim vertical and Destilaria.",
+        "The notebook records the reactions you discover, such as water and lava turning into stone and steam, or mercury and lava turning into gold. What has not been seen yet is marked as not yet observed.",
+        "Built with Canvas 2D and a cellular automaton in a Uint8Array, with no libraries, bundled with Vite. Art and sounds are generated in code. Progress is saved on the device itself.",
+      ],
+      alts: [
+        "Starting bench of Alquimia de Bolso, with the element palette, a lava volcano and a well",
+        "Fireworks bursting on the Noite de festa map, with the new reaction of fire and oil",
+        "Lava running down Ilha do tesouro, with the new reaction of sand and lava turning into glass",
+        "Maps screen, with the 14 scenes to choose from",
+        "Reaction notebook, with 7 of 28 reactions recorded",
+        "Challenges screen, with the 16 challenges and their stars",
+      ],
+    },
+    "turno-zero": {
+      summary:
+        "Daily puzzle on a 5×5 panel. Every move slides all the pieces at once, and the beam has to reach the socket before the turns run out.",
+      points: [
+        "Turno Zero is a light puzzle on a space station, with an astronaut cat that sleeps until the light comes back. The goal is to carry the beam to the socket within the turn limit.",
+        "The mirror bends the beam by 90°, the battery has to be crossed by the beam, the breaker switches on and off every turn, and the bulkhead blocks everything. On every move, all the pieces slide together until they hit something.",
+        "The Daily mode brings one challenge per day. The Infinite mode crosses five sectors of the station: Base Lunar, Estufa, Mina de Gelo, Duna Vermelha and Parque Orbital.",
+        "Each sector introduces something new, such as the pinwheel that turns every turn, the bolted prism and the pair of portals. Every cleared stage earns a badge in the album, and tapping the badge plays the stage again.",
+        "Built with Canvas 2D, with no libraries, bundled with Vite. The rules, the generator and the solver are kept apart from the screen, and every generated stage is solved before it appears. It has undo, redo, restart and hint.",
+      ],
+      alts: [
+        "Turno Zero opening, with the rules of the mirror, the battery, the breaker and the bulkhead",
+        "Daily turn at Base Lunar, with the beam bent by two mirrors to the socket",
+        "Beam crossing the panel after a move that slid the pieces",
+        "Panel with mirrors and bulkheads, with the beam rising to the edge",
+        "Infinite mode, warm-up stage 1 at Base Lunar",
+      ],
+    },
+    "traco-firme": {
+      summary:
+        "You have three seconds to draw, freehand, the missing piece of each build. Then physics decides whether the drawing holds up.",
+      points: [
+        "Traço Firme is a drawing and physics game in the browser. Five builds are waiting for the missing piece, and the full inspection goes through all of them and closes with an average.",
+        "In Roda, the egg cart has to arrive without breaking anything. In Ponte, the truck carries a piano to the other side. In Contrapeso, you have to balance the capybara, the anvil or the fridge.",
+        "In Telhado, hail is coming and the capybara is asleep. In Tobogã, the capybara is on a float and the pool is down below.",
+        "At the end of each test, a report shows the score and the criteria, such as the span covered and the hail stopped on top, with the option to draw again or download the card.",
+        "Built with Canvas 2D and Matter.js, bundled with Vite. The physics of the five tests and the score calculation are kept apart from the screen, and art and sounds are generated in code.",
+      ],
+      alts: [
+        "Traço Firme title screen, with the five builds: Roda, Ponte, Contrapeso, Telhado and Tobogã",
+        "Truck with the piano crossing the bridge drawn over the river",
+        "Hail falling on the drawn roof, with the capybara sleeping underneath",
+        "Capybara on a float going down the drawn slide toward the pool",
+        "Egg cart riding on the drawn wheels",
+        "Roof test report, with a score of 75.0% and the span covered",
+      ],
+    },
     "steal-a-boo": {
       summary:
         "Social simulator for Roblox set in a night fair, for up to 8 players: catch Boos, build your base, generate Cash, steal from your friends and defend what's yours. Made with AI, for fun.",

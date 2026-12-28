@@ -376,6 +376,98 @@ export const it: ContentText = {
         "Il back-end è fatto di funzioni serverless Node.js su Vercel, con risposte in streaming NDJSON. Il front-end è HTML, CSS e moduli JavaScript, senza framework. Il modello è Gemini 3.5 Flash-Lite, con gemini-flash-lite-latest come riserva.",
       ],
     },
+    "neon-pulse": {
+      summary:
+        "Gioco di sopravvivenza a ritmo, direttamente nel browser. Attacchi e schivi a tempo per moltiplicare i punti, mentre la colonna sonora viene generata al momento e i nemici entrano a tempo. Una partita dura tre minuti e ha un boss lungo il percorso.",
+      points: [
+        "Neon Pulse è un gioco di sopravvivenza ritmica fatto per il browser, senza registrazione. L'idea è semplice e coinvolgente: prendere il tempo vale più che solo sopravvivere.",
+        "Ti muovi con WASD, le frecce o il mouse, lanci l'impulso con spazio o clic e fai un dash con Maiusc o il tasto destro. Prendere il tempo fa esplodere l'onda e dà l'avviso PERFETTO.",
+        "Ci sono quattro piste, ognuna con il suo tempo, la sua regola e il suo boss: Boate, a 122 BPM, sul pavimento classico; Patins, a 112 BPM, sul ghiaccio, dove tu e i nemici scivolate; Cratera, a 130 BPM, con lastre che si scaldano e scoppiano a tempo; e Vinil, a 126 BPM, che gira e trascina tutti. I boss sono Metrônomo, Globo, Paredão e Cassete.",
+        "Quattro robot tra cui scegliere: Bipe, equilibrato e con cinque vite; Bumbo, lento e con l'onda più grande; Faísca, velocissimo e fragile; e Vitrola, che entra già con dischi che girano. Ogni pista ha la sua musica e la sua classifica.",
+        "Fatto con PixiJS 8 e Web Audio, compilato con Vite. Grafica e suoni sono generati nel codice, e la musica nasce da oscillatori, senza file audio. Record e progressi restano salvati sul dispositivo.",
+      ],
+      alts: [
+        "Schermata iniziale di Neon Pulse, con la scelta di pista e robot e il robot Bipe",
+        "Partita al livello 1, con due avvisi PERFETTO! dopo aver preso il tempo",
+        "Onda dell'impulso che colpisce i nemici a tempo, sopra i blocchi accesi della pista",
+        "Dash che lascia una scia blu su una pista piena di nemici",
+        "Arena circondata da nemici, con gli avvisi di tempo e il bordo della pista",
+      ],
+    },
+    "voo-de-papel": {
+      summary:
+        "Un aeroplano di carta tra sedici isole fluttuanti al tramonto. Nel volo libero non c'è orologio, solo isole da timbrare sul passaporto. Nei sei circuiti, ogni anello attraversato restituisce secondi.",
+      points: [
+        "Voo de Papel è un gioco di volo in 3D nel browser, con aspetto di carta e isole low poly. Prima del decollo scegli la modalità e la piega dell'aereo.",
+        "Nel volo libero non c'è orologio: il passaporto registra le isole visitate, da 0 a 16. Nei sei circuiti, come Ronda das Ilhas, Laço do Vento e Pico e Abismo, passare gli anelli in ordine mantiene il tempo.",
+        "Tre circuiti hanno un clima proprio: Correio Noturno sparge lanterne da raccogliere, Aviso de Chuva soffia raffiche di lato e Encomenda Gelada mette aquiloni sul percorso.",
+        "Ci sono quattro pieghe, ognuna con il suo volo: Clássico, equilibrato; Flecha; Planador; e Andorinha. Guidi con il mouse, WASD o le frecce, e il soffio, con spazio o clic, accelera l'aereo.",
+        "Fatto con Three.js e compilato con Vite. La geometria delle isole, la grafica e i suoni sono generati nel codice, in circa 40 draw call. Record e progressi restano salvati sul dispositivo.",
+      ],
+      alts: [
+        "Schermata iniziale di Voo de Papel, a forma di busta, con il volo libero, i sei circuiti e i quattro aerei",
+        "Ronda das Ilhas, con l'aeroplano di carta davanti agli anelli tra le isole fluttuanti",
+        "Aeroplano di carta che attraversa un grande anello tra le isole, con mongolfiere nel cielo",
+        "Volo tra le isole al tramonto, con la scia dell'aereo e il prossimo anello davanti",
+        "Aereo che plana tra isole con montagne e alberi, con 30 punti e il secondo anello del circuito",
+      ],
+    },
+    "alquimia-de-bolso": {
+      summary:
+        "Una sandbox in pixel art con 27 elementi che cadono, bruciano, congelano, germogliano, esplodono e reagiscono tra loro. Ci sono 14 mappe da sconvolgere, 16 sfide e un quaderno con 28 reazioni da scoprire.",
+      points: [
+        "Alquimia de Bolso è un gioco di simulazione di elementi nel browser. Versi materiali sul banco e osservi cosa succede quando si incontrano.",
+        "La tavolozza offre sabbia, acqua, fuoco, lava, ghiaccio, polvere da sparo, acido, pianta, metallo, olio, razzo e altri. Gli strumenti pennello, linea, blocco e secchio aiutano a montare la scena, con annulla, pausa, avanza di un passo, velocità, vento e ribaltamento del banco.",
+        "Le 14 mappe cambiano lo scenario, da Vulcão tampado e Ilha do tesouro a Noite de festa e Bolo de aniversário. Le 16 sfide chiedono obiettivi come Chuva no copo, Jardim vertical e Destilaria.",
+        "Il quaderno registra le reazioni scoperte, come acqua e lava che diventano pietra e vapore, o mercurio e lava che diventano oro. Ciò che non è ancora stato visto resta segnato come non ancora osservato.",
+        "Fatto con Canvas 2D e un automa cellulare in un Uint8Array, senza librerie, compilato con Vite. Grafica e suoni sono generati nel codice. I progressi restano salvati sul dispositivo.",
+      ],
+      alts: [
+        "Banco iniziale di Alquimia de Bolso, con la tavolozza degli elementi, un vulcano di lava e un pozzo",
+        "Razzi che esplodono nella mappa Noite de festa, con la nuova reazione di fuoco e olio",
+        "Lava che scende su Ilha do tesouro, con la nuova reazione di sabbia e lava che diventano vetro",
+        "Schermata delle mappe, con i 14 scenari da scegliere",
+        "Quaderno delle reazioni, con 7 reazioni registrate su 28",
+        "Schermata delle sfide, con le 16 sfide e le loro stelle",
+      ],
+    },
+    "turno-zero": {
+      summary:
+        "Rompicapo giornaliero su un pannello 5×5. Ogni mossa fa scorrere tutti i pezzi insieme, e il raggio deve arrivare alla presa prima che finiscano i turni.",
+      points: [
+        "Turno Zero è un puzzle di luce in una stazione spaziale, con un gatto astronauta che dorme finché non torna la luce. L'obiettivo è portare il fascio fino alla presa entro il limite di turni.",
+        "Lo specchio devia il fascio di 90°, la batteria deve essere attraversata dal fascio, l'interruttore si accende e si spegne a ogni turno e la paratia blocca tutto. A ogni mossa tutti i pezzi scorrono insieme finché non urtano qualcosa.",
+        "La modalità Giornaliera porta una sfida al giorno. La modalità Infinita attraversa cinque settori della stazione: Base Lunar, Estufa, Mina de Gelo, Duna Vermelha e Parque Orbital.",
+        "Ogni settore presenta una novità, come la girandola che gira a ogni turno, il prisma avvitato e la coppia di portali. Ogni fase superata dà uno stemma nell'album, e toccare lo stemma rigioca la fase.",
+        "Fatto con Canvas 2D, senza librerie, compilato con Vite. Regole, generatore e risolutore restano separati dallo schermo, e ogni fase generata viene risolta prima di apparire. Ci sono annulla, ripeti, ricomincia e suggerimento.",
+      ],
+      alts: [
+        "Apertura di Turno Zero, con le regole di specchio, batteria, interruttore e paratia",
+        "Turno giornaliero alla Base Lunar, con il fascio deviato da due specchi fino alla presa",
+        "Fascio che attraversa il pannello dopo una mossa che ha fatto scorrere i pezzi",
+        "Pannello con specchi e paratie, con il fascio che sale fino al bordo",
+        "Modalità Infinita, fase 1 di riscaldamento alla Base Lunar",
+      ],
+    },
+    "traco-firme": {
+      summary:
+        "Hai tre secondi per disegnare, a mano libera, il pezzo che manca a ogni opera. Poi la fisica decide se il disegno funziona.",
+      points: [
+        "Traço Firme è un gioco di disegno e fisica nel browser. Cinque opere aspettano il pezzo che manca, e l'ispezione completa passa da tutte e chiude con una media.",
+        "In Roda, il carrello delle uova deve arrivare senza rompere nulla. In Ponte, il camion porta un pianoforte fino all'altro lato. In Contrapeso, bisogna bilanciare il capibara, l'incudine o il frigorifero.",
+        "In Telhado, sta per cadere la grandine e il capibara dorme. In Tobogã, il capibara è su un salvagente e la piscina è in basso.",
+        "Alla fine di ogni prova esce un verbale con il voto e i criteri, come la campata coperta e la grandine fermata sopra, con l'opzione di ridisegnare o scaricare la scheda.",
+        "Fatto con Canvas 2D e Matter.js, compilato con Vite. La fisica delle cinque prove e il calcolo del voto restano separati dallo schermo, e grafica e suoni sono generati nel codice.",
+      ],
+      alts: [
+        "Schermata iniziale di Traço Firme, con le cinque opere: Roda, Ponte, Contrapeso, Telhado e Tobogã",
+        "Camion con il pianoforte che attraversa il ponte disegnato sopra il fiume",
+        "Grandine che cade sul tetto disegnato, con il capibara che dorme sotto",
+        "Capibara sul salvagente che scende dallo scivolo disegnato verso la piscina",
+        "Carrello delle uova che avanza sulle ruote disegnate",
+        "Verbale della prova del tetto, con voto 75,0% e la campata coperta",
+      ],
+    },
     "steal-a-boo": {
       summary:
         "Simulatore sociale per Roblox ambientato in un luna park notturno, fino a 8 giocatori: cattura i Boo, costruisci la tua base, genera Cash, deruba gli amici e difendi ciò che è tuo. Fatto con l'IA, per divertimento.",

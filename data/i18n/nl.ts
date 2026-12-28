@@ -366,6 +366,98 @@ export const nl: ContentText = {
         "De back-end bestaat uit Node.js serverless functies op Vercel, met NDJSON-streaming. De front-end is HTML, CSS en JavaScript-modules, zonder framework. Het model is Gemini 3.5 Flash-Lite, met gemini-flash-lite-latest als terugval.",
       ],
     },
+    "neon-pulse": {
+      summary:
+        "Ritme-survival direct in de browser. Je valt aan en wijkt uit op de beat om de punten te vermenigvuldigen, terwijl de soundtrack ter plekke wordt gemaakt en de vijanden op de maat binnenkomen. Een potje duurt drie minuten en heeft onderweg een baas.",
+      points: [
+        "Neon Pulse is een ritmisch survivalspel voor de browser, zonder account. Het idee is simpel en verslavend: de beat raken levert meer op dan alleen overleven.",
+        "Je beweegt met WASD, de pijltjes of de muis, vuurt de puls af met spatie of een klik, en doet een dash met Shift of de rechtermuisknop. De beat raken laat de golf ontploffen en geeft de melding PERFECT.",
+        "Er zijn vier banen, elk met een eigen tempo, regel en baas: Boate, op 122 BPM, op de klassieke vloer; Patins, op 112 BPM, op ijs, waar jij en de vijanden glijden; Cratera, op 130 BPM, met tegels die opwarmen en op de beat barsten; en Vinil, op 126 BPM, die draait en iedereen meeneemt. De bazen zijn Metrônomo, Globo, Paredão en Cassete.",
+        "Vier robots om uit te kiezen: Bipe, evenwichtig en met vijf levens; Bumbo, traag en met de grootste golf; Faísca, heel snel en kwetsbaar; en Vitrola, die al begint met draaiende schijven. Elke baan heeft eigen muziek en een eigen ranglijst.",
+        "Gemaakt met PixiJS 8 en Web Audio, gebundeld met Vite. Beeld en geluid worden in code gegenereerd, en de muziek komt uit oscillatoren, zonder audiobestanden. Records en voortgang blijven op het apparaat zelf bewaard.",
+      ],
+      alts: [
+        "Startscherm van Neon Pulse, met de keuze van baan en robot en de robot Bipe",
+        "Potje op level 1, met twee meldingen PERFECT! na een treffer op de beat",
+        "Pulsgolf die vijanden op de beat raakt, boven de oplichtende tegels van de baan",
+        "Dash met een blauw spoor over een baan vol vijanden",
+        "Arena omringd door vijanden, met timingmeldingen en de rand van de baan",
+      ],
+    },
+    "voo-de-papel": {
+      summary:
+        "Een papieren vliegtuigje tussen zestien zwevende eilanden bij zonsondergang. In de vrije vlucht is er geen klok, alleen eilanden om in het paspoort te stempelen. In de zes circuits geeft elke ring waar je doorheen vliegt seconden terug.",
+      points: [
+        "Voo de Papel is een 3D-vliegspel in de browser, met een papieren uitstraling en low-poly eilanden. Voor het opstijgen kies je de modus en de vouw van het vliegtuig.",
+        "In de vrije vlucht is er geen klok: het paspoort houdt de bezochte eilanden bij, van 0 tot 16. In de zes circuits, zoals Ronda das Ilhas, Laço do Vento en Pico e Abismo, houdt het in volgorde door de ringen vliegen de tijd gaande.",
+        "Drie circuits hebben eigen weer: Correio Noturno strooit lantaarns om te verzamelen, Aviso de Chuva blaast windvlagen van opzij, en Encomenda Gelada zet vliegers in de weg.",
+        "Er zijn vier vouwen, elk met een eigen vlucht: Clássico, evenwichtig; Flecha; Planador; en Andorinha. Je stuurt met de muis, WASD of de pijltjes, en de blaas, met spatie of een klik, versnelt het vliegtuig.",
+        "Gemaakt met Three.js en gebundeld met Vite. De geometrie van de eilanden, het beeld en het geluid worden in code gegenereerd, in ongeveer 40 draw calls. Records en voortgang blijven op het apparaat zelf bewaard.",
+      ],
+      alts: [
+        "Startscherm van Voo de Papel, in de vorm van een envelop, met de vrije vlucht, de zes circuits en de vier vliegtuigen",
+        "Ronda das Ilhas, met het papieren vliegtuigje voor de ringen tussen de zwevende eilanden",
+        "Papieren vliegtuigje vliegt door een grote ring tussen de eilanden, met ballonnen in de lucht",
+        "Vlucht tussen de eilanden bij zonsondergang, met het spoor van het vliegtuig en de volgende ring vooruit",
+        "Vliegtuig zweeft tussen eilanden met bergen en bomen, met 30 punten en de tweede ring van het circuit",
+      ],
+    },
+    "alquimia-de-bolso": {
+      summary:
+        "Een pixel-art zandbak met 27 elementen die vallen, branden, bevriezen, uitlopen, ontploffen en met elkaar reageren. Er zijn 14 kaarten om te rommelen, 16 uitdagingen en een schrift met 28 reacties om te ontdekken.",
+      points: [
+        "Alquimia de Bolso is een elementensimulatie in de browser. Je giet materialen op de werkbank en kijkt wat er gebeurt als ze elkaar raken.",
+        "Het palet heeft zand, water, vuur, lava, ijs, buskruit, zuur, plant, metaal, olie, vuurpijl en meer. De gereedschappen penseel, lijn, blok en emmer helpen de scène op te bouwen, met ongedaan maken, pauze, één stap vooruit, snelheid, wind en het omdraaien van de werkbank.",
+        "De 14 kaarten veranderen het decor, van Vulcão tampado en Ilha do tesouro tot Noite de festa en Bolo de aniversário. De 16 uitdagingen vragen doelen zoals Chuva no copo, Jardim vertical en Destilaria.",
+        "Het schrift noteert de ontdekte reacties, zoals water en lava die steen en stoom worden, of kwik en lava die goud worden. Wat nog niet gezien is, blijft gemarkeerd als nog niet waargenomen.",
+        "Gemaakt met Canvas 2D en een cellulaire automaat in een Uint8Array, zonder bibliotheken, gebundeld met Vite. Beeld en geluid worden in code gegenereerd. De voortgang blijft op het apparaat zelf bewaard.",
+      ],
+      alts: [
+        "Startwerkbank van Alquimia de Bolso, met het elementenpalet, een lavavulkaan en een put",
+        "Vuurpijlen die ontploffen op de kaart Noite de festa, met de nieuwe reactie van vuur en olie",
+        "Lava die over Ilha do tesouro stroomt, met de nieuwe reactie van zand en lava die glas worden",
+        "Kaartenscherm, met de 14 decors om uit te kiezen",
+        "Reactieschrift, met 7 van de 28 reacties genoteerd",
+        "Uitdagingenscherm, met de 16 uitdagingen en hun sterren",
+      ],
+    },
+    "turno-zero": {
+      summary:
+        "Dagelijkse puzzel op een paneel van 5×5. Elke zet schuift alle stukken tegelijk, en de straal moet het stopcontact bereiken voordat de beurten op zijn.",
+      points: [
+        "Turno Zero is een lichtpuzzel op een ruimtestation, met een astronautenkat die slaapt tot het licht terugkomt. Het doel is de straal binnen de beurtenlimiet naar het stopcontact te leiden.",
+        "De spiegel buigt de straal 90°, de batterij moet door de straal worden gekruist, de schakelaar gaat elke beurt aan en uit, en de wand blokkeert alles. Bij elke zet schuiven alle stukken samen tot ze ergens tegenaan komen.",
+        "De dagelijkse modus brengt één uitdaging per dag. De oneindige modus gaat door vijf sectoren van het station: Base Lunar, Estufa, Mina de Gelo, Duna Vermelha en Parque Orbital.",
+        "Elke sector brengt iets nieuws, zoals het windmolentje dat elke beurt draait, het vastgeschroefde prisma en het paar portalen. Elke gehaalde fase levert een wapen in het album op, en tikken op het wapen speelt de fase opnieuw.",
+        "Gemaakt met Canvas 2D, zonder bibliotheken, gebundeld met Vite. De regels, de generator en de oplosser staan los van het scherm, en elke gegenereerde fase wordt opgelost voordat hij verschijnt. Er is ongedaan maken, opnieuw doen, herstarten en een hint.",
+      ],
+      alts: [
+        "Opening van Turno Zero, met de regels van de spiegel, de batterij, de schakelaar en de wand",
+        "Dagelijkse beurt op Base Lunar, met de straal die door twee spiegels naar het stopcontact wordt gebogen",
+        "Straal die het paneel kruist na een zet die de stukken verschoof",
+        "Paneel met spiegels en wanden, met de straal die omhoog gaat tot de rand",
+        "Oneindige modus, opwarmfase 1 op Base Lunar",
+      ],
+    },
+    "traco-firme": {
+      summary:
+        "Je hebt drie seconden om uit de vrije hand het ontbrekende stuk van elk bouwwerk te tekenen. Daarna beslist de natuurkunde of de tekening deugt.",
+      points: [
+        "Traço Firme is een teken- en natuurkundespel in de browser. Vijf bouwwerken wachten op het ontbrekende stuk, en de volledige inspectie gaat langs allemaal en sluit af met een gemiddelde.",
+        "Bij Roda moet de eierenkar aankomen zonder iets te breken. Bij Ponte brengt de vrachtwagen een piano naar de overkant. Bij Contrapeso moet je de capibara, het aambeeld of de koelkast in evenwicht houden.",
+        "Bij Telhado gaat het hagelen en slaapt de capibara. Bij Tobogã draagt de capibara een zwemband en ligt het zwembad beneden.",
+        "Aan het eind van elke proef komt er een rapport met het cijfer en de criteria, zoals de overdekte overspanning en de hagel die bovenop is tegengehouden, met de optie om opnieuw te tekenen of de kaart te downloaden.",
+        "Gemaakt met Canvas 2D en Matter.js, gebundeld met Vite. De natuurkunde van de vijf proeven en de berekening van het cijfer staan los van het scherm, en beeld en geluid worden in code gegenereerd.",
+      ],
+      alts: [
+        "Startscherm van Traço Firme, met de vijf bouwwerken: Roda, Ponte, Contrapeso, Telhado en Tobogã",
+        "Vrachtwagen met de piano rijdt over de getekende brug boven de rivier",
+        "Hagel valt op het getekende dak, met de capibara die eronder slaapt",
+        "Capibara met zwemband glijdt van de getekende glijbaan naar het zwembad",
+        "Eierenkar rijdt op de getekende wielen",
+        "Rapport van de dakproef, met cijfer 75,0% en de overdekte overspanning",
+      ],
+    },
     "steal-a-boo": {
       summary: "Sociale simulator voor Roblox op een nachtelijke kermis, voor maximaal 8 spelers: vang Boos, bouw je basis, verdien Cash, besteel je vrienden en verdedig wat van jou is. Gemaakt met AI, voor de lol.",
       points: [
