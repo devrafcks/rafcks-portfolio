@@ -34,7 +34,7 @@ function measure(width: number, height: number, tile: number, aspect: number, ga
   const columns = Math.min(60, Math.max(2, Math.ceil((2 * limit) / pitch)));
   const round = (n: number) => +n.toFixed(4);
   const sweep = round((columns * pitch) / 2);
-  return { columns, sweep, unit: round(unit), limit: round(Math.min(sweep, limit)) };
+  return { columns, sweep, unit: round(unit), limit: round(limit) };
 }
 
 export type TiltedGridImage = { src: string; alt?: string };
@@ -101,7 +101,14 @@ export function TiltedGridHero({
     for (const { src } of images) new Image().src = src;
   }, [images]);
 
-  const { columns, sweep, unit, limit } = layout ?? measure(1200, 560, tileHeight, aspectRatio, gap, bend);
+  const measured = layout ?? measure(1200, 560, tileHeight, aspectRatio, gap, bend);
+  // o arco visível cabe poucas telas; o cilindro leva a lista inteira, cada tile com a sua imagem,
+  // para o loop mostrar todos os projetos sem trocar o print no meio do caminho
+  const columns = Math.max(measured.columns, images.length);
+  const pitch = (aspectRatio + gap / 100) * measured.unit;
+  const sweep = +((columns * pitch) / 2).toFixed(4);
+  const unit = measured.unit;
+  const limit = Math.min(sweep, measured.limit);
 
   const u = (n: number) => `calc(${+n.toFixed(4)} * min(${tileHeight}cqh, ${+(MAX_WIDTH / aspectRatio).toFixed(4)}cqw))`;
 
@@ -138,8 +145,8 @@ export function TiltedGridHero({
       >
       <div className="absolute inset-0" style={{ transformStyle: "preserve-3d" }}>
         {Array.from({ length: columns }, (_, t) => {
-          // cada tile fica sempre com a mesma imagem: trocar a imagem a cada volta fazia o lado direito piscar
-          const img = images[(columns - 1 - t) % Math.max(images.length, 1)];
+          // cada tile fica com a própria imagem a volta inteira: o cilindro gira e a lista completa aparece
+          const img = images.length ? images[t % images.length] : undefined;
           return (
             <div
               key={t}
@@ -162,7 +169,12 @@ export function TiltedGridHero({
               {Array.from({ length: SLICES }, (_, k) => (
                 <div
                   key={k}
-                  className={cn("absolute top-0 overflow-hidden bg-cream dark:bg-night-2", k === 0 && "rounded-l-lg", k === SLICES - 1 && "rounded-r-lg")}
+                  className={cn(
+                    "absolute top-0 overflow-hidden bg-cream dark:bg-night-2",
+                    k === 0 && "rounded-l-[0.95rem]",
+                    k === SLICES - 1 && "rounded-r-[0.95rem]",
+                    "shadow-[0_16px_34px_-18px_rgba(43,30,32,0.46),0_1px_2px_rgba(43,30,32,0.10)] ring-1 ring-ink/20 dark:shadow-[0_20px_38px_-16px_rgba(0,0,0,0.74)] dark:ring-white/30",
+                  )}
                   style={{
                     left: u((aspectRatio - share) / 2),
                     width: k === SLICES - 1 ? u(share) : `calc(${u(share)} + 1px)`,
@@ -186,6 +198,10 @@ export function TiltedGridHero({
                       style={{ left: u(-k * share), width: u(aspectRatio * 1.04), height: u(1.04) }}
                     />
                   ) : null}
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute inset-0 rounded-[inherit] shadow-[inset_0_1px_0_rgba(255,255,255,0.62),inset_0_0_0_1px_rgba(43,30,32,0.10)] dark:shadow-[inset_0_1px_0_rgba(255,255,255,0.16)] dark:ring-1 dark:ring-inset dark:ring-white/12"
+                  />
                 </div>
               ))}
             </div>

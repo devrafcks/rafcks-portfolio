@@ -238,10 +238,13 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
   return (
     <section id="contato" className="relative isolate pb-24">
       {/* o título fica no HTML; a faixa curva de telas por trás só baixa quando o contato está chegando */}
-      <div className="relative h-[clamp(22rem,52vw,34rem)] w-full">
+      <div className="relative h-[clamp(22rem,52vw,34rem)] w-full overflow-hidden">
         <NearView className="absolute inset-0" fallback={null}>
-          <TiltedGridHero images={bandImages} className="h-full w-full" axis={62} tileHeight={28} gap={10} curve={48} speed={5} fade={20} />
+          <TiltedGridHero images={bandImages} className="h-full w-full" axis={62} tileHeight={28} gap={10} curve={48} speed={5} fade={26} />
         </NearView>
+        {/* as pontas dissolvem no papel da página, para o card da borda não terminar num corte reto */}
+        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 left-0 z-[1] w-[min(20vw,11rem)] bg-gradient-to-r from-paper from-0% via-paper/85 via-45% to-transparent dark:from-night dark:via-night/85" />
+        <div aria-hidden="true" className="pointer-events-none absolute inset-y-0 right-0 z-[1] w-[min(20vw,11rem)] bg-gradient-to-l from-paper from-0% via-paper/85 via-45% to-transparent dark:from-night dark:via-night/85" />
         <div className="relative z-10 mx-auto max-w-xl px-5 pt-10 sm:px-10">
           <h2 className="text-center font-display text-[clamp(2rem,1.2rem+2.4vw,3.4rem)] leading-none font-semibold tracking-[-0.04em]">
             <SplitText text={c.title} />

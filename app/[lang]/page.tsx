@@ -18,30 +18,34 @@ const Projects = dynamic(() => import("@/components/sections/Projects").then((mo
 const Contact = dynamic(() => import("@/components/sections/Contact").then((mod) => mod.Contact));
 const Footer = dynamic(() => import("@/components/sections/Footer").then((mod) => mod.Footer));
 
+// uma tela por projeto; sistemas e SaaS abrem o ritmo, sites entram no intervalo
+// claro/escuro para a emenda do loop não colar duas telas parecidas
 const bandShots = [
-  "diamond-01-hero",
-  "rogue-one-01-hero",
-  "fireflies-of-hope-01-hero",
-  "ana-clara-01-hero-claro",
-  "ana-clara-02-hero-noite",
-  "coachup-01-landing-hero",
-  "gatlas-01-inicio",
-  "diario-00-capa",
-  "gatelite-01-inicio",
-  "gatoterra-11-biomas",
-  "carretel-d",
+  "mirante-01-dashboard",
   "t2-01-home",
-  "velory-desktop",
-  "mirante-01b-faturamento",
-  "somnus-d",
-  "apertou-d",
-  "blog-01-home",
   "coachup-08-dashboard-visao-geral",
-  "voxx",
+  "diamond-01-hero",
+  "carretel-01-hoje",
+  "gatelite-01-inicio",
+  "xerox-02-admin-dashboard",
+  "rogue-one-01-hero",
+  "cresce-01-painel",
+  "merry-office-01-visao-geral",
+  "diario-07-painel-escuro",
+  "giz-04-site",
   "nlw-01-assistente",
+  "bicus",
+  "gatlas-01-inicio",
+  "somnus-d",
+  "unicorp-01-inicio",
+  "velory-desktop",
+  "gatoterra-01-inicio",
+  "ana-clara-02-hero-noite",
+  "fireflies-of-hope-01-hero",
+  "apertou-d",
   "junto-d",
+  "voxx",
   "seeb-hero",
-  "gatelite-03-explorar",
 ];
 
 const featuredIds = ["coachup", "gatlas", "gatelite", "gatoterra", "mirante", "t2", "carretel", "cresce"];
@@ -52,8 +56,8 @@ export default async function HomePage({ params }: { params: Promise<{ lang: str
   const t = getDictionary(lang);
   const content = getContent(lang);
 
-  // telas da faixa curva do contato: lista curada só com heros e telas de site e app (sem diagrama, código ou terminal), em 640px pelo otimizador
-  const bandImages = bandShots.map((name) => ({ src: `/_next/image?url=${encodeURIComponent(`/images/projects/${name}.webp`)}&w=640&q=75` }));
+  // telas da faixa curva do contato: uma imagem por projeto, sistemas e SaaS na frente, em 1080px pelo otimizador
+  const bandImages = bandShots.map((name) => ({ src: `/_next/image?url=${encodeURIComponent(`/images/projects/${name}.webp`)}&w=1080&q=75` }));
 
   return (
     <>
