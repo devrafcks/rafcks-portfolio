@@ -228,8 +228,6 @@ export const ko: ContentText = {
     diamond: {
       summary:
         "가상의 디자인, 브랜드, 기술 에이전시 DIAMOND를 위해 Webflow로 만든 학습용 사이트. 문구는 아이디어를 깎아 높은 가치의 브랜드로. 실제 고객이 없는 학술 프로젝트입니다.",
-      notice:
-        "학습을 위해 만든 학술적이고 가상인 프로젝트입니다. DIAMOND는 실제 에이전시가 아니며 사이트에 상업적 목적은 없습니다.",
       points: [
         "이 프로젝트는 학습 목적으로만 개발했습니다. DIAMOND는 디자인, 브랜드, 기술의 가상 에이전시이며 사이트에 상업적 목적은 없습니다.",
         "첫 화면은 어두운 테마로 열리며, 제목 아이디어를 깎아 높은 가치의 브랜드로, 메뉴 서비스, 작업, 소개, 블로그, 연락, 그리고 견적 요청 버튼이 있습니다.",
@@ -242,8 +240,6 @@ export const ko: ContentText = {
     "rogue-one": {
       summary:
         "ETEC Parque Belém의 GCW 과목 평가를 위해 WordPress로 만든 스타워즈 인터랙티브 사이트. 주제는 Rogue One, 반란에서 포스로. 퀴즈, R2-D2 3D 모델, 인물, 연표, 글, 사운드트랙이 있습니다.",
-      notice:
-        "ETEC Parque Belém의 학술 프로젝트이며, GCW 과목 평가를 위해 만들었습니다.",
       points: [
         "Rogue One Project는 ETEC Parque Belém의 GCW 과목 평가를 위해 WordPress로 만든 스타워즈 테마 사이트입니다. 디자인, 멀티미디어 콘텐츠, 팬덤을 묶어 포스의 표면 너머로 가고 싶은 사람을 위한 경험으로 만들었습니다.",
         "첫 화면은 사가 콜라주 위에서 스타워즈 우주를 탐험하세요라고 부르고, 구석에는 사운드트랙 Battle of the Heroes 플레이어가 있습니다.",
@@ -255,8 +251,6 @@ export const ko: ContentText = {
     "fireflies-of-hope": {
       summary:
         "ETEC Parque Belém에서 만든 학술 블로그이자 WordPress의 첫 경험. 우울과 감정의 어려움을 이겨 낸 실제 이야기를 담는 따뜻한 공간. 문구는 길을 밝히고, 희망을 나누다.",
-      notice:
-        "ETEC Parque Belém의 학술 프로젝트이자 WordPress의 첫 실습입니다.",
       points: [
         "The Fireflies of Hope는 ETEC Parque Belém에서 WordPress를 처음 실습하며 시작했습니다. 사이트는 극복의 이야기, 성찰, 감정의 지지를 위한 안전한 공간입니다.",
         "첫 화면은 제목 길을 밝히고, 희망을 나누다와 해 질 녘 반딧불이 그림으로 열립니다. 메뉴는 이야기, 자료, 소개, 연락으로 이어집니다.",

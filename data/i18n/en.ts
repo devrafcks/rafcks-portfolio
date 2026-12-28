@@ -536,8 +536,6 @@ export const en: ContentText = {
     diamond: {
       summary:
         "Study website in Webflow for DIAMOND, a fictional design, brand and technology agency. The line is We cut ideas until they become high-value brands. An academic project, with no real client.",
-      notice:
-        "Academic and fictional project, made for study. DIAMOND is not a real agency and the site had no commercial purpose.",
       points: [
         "This project was developed for study purposes only. DIAMOND is a fictional design, brand and technology agency, and the site had no commercial purpose.",
         "The home page opens in a dark theme, with the headline We cut ideas until they become high-value brands, the menu Services, Work, About, Blog and Contact, and the Request a quote button.",
@@ -561,8 +559,6 @@ export const en: ContentText = {
     "rogue-one": {
       summary:
         "Interactive Star Wars website built in WordPress for the GCW course assessment at ETEC Parque Belém. The theme is Rogue One, from the Rebellion to the Force, with a quiz, a 3D R2-D2 model, characters, a timeline, articles and a soundtrack.",
-      notice:
-        "Academic project at ETEC Parque Belém, made for the GCW course assessment.",
       points: [
         "Rogue One Project is a Star Wars themed site, built in WordPress for the GCW course assessment at ETEC Parque Belém. The idea is to join design, multimedia content and fandom in an experience for anyone who wants to go beyond the surface of the Force.",
         "The home page opens with the call Explore the Star Wars Universe, over a collage of the saga, and the Battle of the Heroes soundtrack player sits in the corner.",
@@ -582,8 +578,6 @@ export const en: ContentText = {
     "fireflies-of-hope": {
       summary:
         "Academic blog made at ETEC Parque Belém, the first experience with WordPress. A welcoming space for real stories of overcoming depression and emotional hardship, with the line Lighting Paths, Sharing Hope.",
-      notice:
-        "Academic project at ETEC Parque Belém and first hands-on experience with WordPress.",
       points: [
         "The Fireflies of Hope began at ETEC Parque Belém as the first hands-on experience with WordPress. The site is a safe space for stories of overcoming, reflection and emotional support.",
         "The home page opens with the headline Lighting Paths, Sharing Hope and an illustration of fireflies at dusk. The menu leads to Stories, Resources, About and Contact.",

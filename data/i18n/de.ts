@@ -231,8 +231,6 @@ export const de: ContentText = {
     diamond: {
       summary:
         "Studienwebsite in Webflow für DIAMOND, eine fiktive Agentur für Design, Marke und Technologie. Das Motto lautet: Wir schleifen Ideen, bis sie zu Marken von hohem Wert werden. Ein akademisches Projekt ohne echten Kunden.",
-      notice:
-        "Akademisches und fiktives Projekt, nur zu Studienzwecken. DIAMOND ist keine echte Agentur, und die Website hatte keinen kommerziellen Zweck.",
       points: [
         "Dieses Projekt wurde nur zu Studienzwecken entwickelt. DIAMOND ist eine fiktive Agentur für Design, Marke und Technologie, und die Website hatte keinen kommerziellen Zweck.",
         "Die Startseite öffnet im dunklen Thema, mit der Überschrift Wir schleifen Ideen, bis sie zu Marken von hohem Wert werden, dem Menü Leistungen, Arbeiten, Über uns, Blog und Kontakt und der Schaltfläche Angebot anfordern.",
@@ -245,8 +243,6 @@ export const de: ContentText = {
     "rogue-one": {
       summary:
         "Interaktive Star-Wars-Website in WordPress für die Prüfung im Fach GCW an der ETEC Parque Belém. Das Thema ist Rogue One, von der Rebellion zur Macht, mit Quiz, 3D-Modell von R2-D2, Figuren, Zeitleiste, Artikeln und Soundtrack.",
-      notice:
-        "Akademisches Projekt der ETEC Parque Belém, für die Prüfung im Fach GCW.",
       points: [
         "Rogue One Project ist eine thematische Star-Wars-Website, gebaut in WordPress für die Prüfung im Fach GCW an der ETEC Parque Belém. Die Idee ist, Design, multimediale Inhalte und Fandom in einem Erlebnis zu verbinden, für alle, die über die Oberfläche der Macht hinausgehen wollen.",
         "Die Startseite öffnet mit dem Aufruf Erkunde das Star-Wars-Universum über einer Collage der Saga, und der Player des Soundtracks Battle of the Heroes sitzt in der Ecke.",
@@ -258,8 +254,6 @@ export const de: ContentText = {
     "fireflies-of-hope": {
       summary:
         "Akademischer Blog an der ETEC Parque Belém, die erste Erfahrung mit WordPress. Ein einladender Raum für echte Geschichten über das Überwinden von Depression und emotionalen Schwierigkeiten, mit dem Motto Wege erhellen, Hoffnung teilen.",
-      notice:
-        "Akademisches Projekt der ETEC Parque Belém und erste praktische Erfahrung mit WordPress.",
       points: [
         "The Fireflies of Hope entstand an der ETEC Parque Belém als erste praktische Erfahrung mit WordPress. Die Website ist ein sicherer Raum für Geschichten vom Überwinden, für Reflexion und emotionale Unterstützung.",
         "Die Startseite öffnet mit der Überschrift Wege erhellen, Hoffnung teilen und einer Illustration von Glühwürmchen in der Dämmerung. Das Menü führt zu Berichten, Materialien, Über uns und Kontakt.",

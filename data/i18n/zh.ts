@@ -228,8 +228,6 @@ export const zh: ContentText = {
     diamond: {
       summary:
         "为虚构的设计、品牌与科技机构 DIAMOND 用 Webflow 做的学习网站。口号是“打磨想法，直到它们成为高价值品牌”。这是学术项目，没有真实客户。",
-      notice:
-        "为学习而做的学术虚构项目。DIAMOND 不是真实机构，网站也没有商业目的。",
       points: [
         "这个项目只为学习而开发。DIAMOND 是一家虚构的设计、品牌与科技机构，网站没有任何商业目的。",
         "首页以深色主题打开，标题是“打磨想法，直到它们成为高价值品牌”，菜单有服务、作品、关于、博客和联系，并有申请报价按钮。",
@@ -242,8 +240,6 @@ export const zh: ContentText = {
     "rogue-one": {
       summary:
         "为 ETEC Parque Belém 的 GCW 课程考核用 WordPress 做的星球大战互动网站。主题是 Rogue One，从反抗军到原力，包含测验、R2-D2 三维模型、角色、时间线、文章和原声。",
-      notice:
-        "ETEC Parque Belém 的学术项目，为 GCW 课程考核而做。",
       points: [
         "Rogue One Project 是为 ETEC Parque Belém 的 GCW 课程考核用 WordPress 做的星球大战主题站。想法是把设计、多媒体内容和粉丝文化合成一次体验，给想越过原力表面的人。",
         "首页在传奇拼贴上发出“探索星球大战宇宙”的邀请，角落里有原声 Battle of the Heroes 的播放器。",
@@ -255,8 +251,6 @@ export const zh: ContentText = {
     "fireflies-of-hope": {
       summary:
         "在 ETEC Parque Belém 做的学术博客，也是第一次使用 WordPress。一个温暖的空间，分享走出抑郁和情绪困境的真实故事，口号是“照亮道路，分享希望”。",
-      notice:
-        "ETEC Parque Belém 的学术项目，也是第一次动手使用 WordPress。",
       points: [
         "The Fireflies of Hope 诞生于 ETEC Parque Belém，是第一次动手使用 WordPress。网站是一个安全空间，用来放走出困境的故事、思考和情绪支持。",
         "首页以标题“照亮道路，分享希望”和黄昏萤火虫插画打开。菜单通往故事、资料、关于和联系。",

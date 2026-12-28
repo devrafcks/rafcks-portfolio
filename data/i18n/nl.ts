@@ -231,8 +231,6 @@ export const nl: ContentText = {
     diamond: {
       summary:
         "Studiesite in Webflow voor DIAMOND, een fictief bureau voor design, merk en technologie. Het motto is Wij slijpen ideeën tot merken van hoge waarde. Een academisch project, zonder echte klant.",
-      notice:
-        "Academisch en fictief project, gemaakt voor studie. DIAMOND is geen echt bureau en de site had geen commercieel doel.",
       points: [
         "Dit project is alleen voor studiedoeleinden ontwikkeld. DIAMOND is een fictief bureau voor design, merk en technologie, en de site had geen commercieel doel.",
         "De startpagina opent in een donker thema, met de titel Wij slijpen ideeën tot merken van hoge waarde, het menu Diensten, Werk, Over, Blog en Contact en de knop Offerte aanvragen.",
@@ -245,8 +243,6 @@ export const nl: ContentText = {
     "rogue-one": {
       summary:
         "Interactieve Star Wars-site in WordPress voor de toets van het vak GCW aan ETEC Parque Belém. Het thema is Rogue One, van de Rebellie naar de Force, met quiz, 3D-model van R2-D2, personages, tijdlijn, artikelen en soundtrack.",
-      notice:
-        "Academisch project van ETEC Parque Belém, gemaakt voor de toets van het vak GCW.",
       points: [
         "Rogue One Project is een thematische Star Wars-site, gebouwd in WordPress voor de toets van het vak GCW aan ETEC Parque Belém. Het idee is design, multimedia-inhoud en fandom samen te brengen in een ervaring voor wie verder wil kijken dan het oppervlak van de Force.",
         "De startpagina opent met de oproep Verken het Star Wars-universum, over een collage van de saga, en de speler van de soundtrack Battle of the Heroes staat in de hoek.",
@@ -258,8 +254,6 @@ export const nl: ContentText = {
     "fireflies-of-hope": {
       summary:
         "Academische blog gemaakt aan ETEC Parque Belém, de eerste ervaring met WordPress. Een gastvrije ruimte voor echte verhalen over het overwinnen van depressie en emotionele moeilijkheden, met het motto Paden verlichten, hoop delen.",
-      notice:
-        "Academisch project van ETEC Parque Belém en eerste praktische ervaring met WordPress.",
       points: [
         "The Fireflies of Hope ontstond aan ETEC Parque Belém als eerste praktische ervaring met WordPress. De site is een veilige ruimte voor verhalen van overwinning, reflectie en emotionele steun.",
         "De startpagina opent met de titel Paden verlichten, hoop delen en een illustratie van vuurvliegjes bij schemering. Het menu leidt naar Verhalen, Materialen, Over en Contact.",
