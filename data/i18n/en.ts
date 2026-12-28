@@ -533,6 +533,73 @@ export const en: ContentText = {
         "Contact section, with Cachola and the automatic WhatsApp message builder",
       ],
     },
+    diamond: {
+      summary:
+        "Study website in Webflow for DIAMOND, a fictional design, brand and technology agency. The line is We cut ideas until they become high-value brands. An academic project, with no real client.",
+      notice:
+        "Academic and fictional project, made for study. DIAMOND is not a real agency and the site had no commercial purpose.",
+      points: [
+        "This project was developed for study purposes only. DIAMOND is a fictional design, brand and technology agency, and the site had no commercial purpose.",
+        "The home page opens in a dark theme, with the headline We cut ideas until they become high-value brands, the menu Services, Work, About, Blog and Contact, and the Request a quote button.",
+        "The sections present what the studio does, a selection of work, the about page with figures and differences, the Design journal and contact with the Let's talk strip. The Tell us your idea popup asks for name, phone, email and the project.",
+        "There is a custom 404 page, with the message Page not found and the Back to home button. The footer makes it explicit that this is a fictional study project.",
+        "I built the site in Webflow with Webflow CMS, starting from elemis's Nutshell template, customized in the dark theme #12181A with the Urbanist and Playfair Display typefaces.",
+        "Each new lead triggers an email alert and goes through a webhook to Google Apps Script, which writes the contact into Google Sheets with status New, notes and source.",
+      ],
+      alts: [
+        "DIAMOND home page, with the headline We cut ideas until they become high-value brands",
+        "What we do best section, with strategy, branding, marketing and UX",
+        "Raw ideas that became brands section, with two featured works",
+        "About section, with studio figures and what makes DIAMOND different",
+        "Design journal, with four articles on brand, CTA, process and design system",
+        "Contact section, with the Let's talk strip and the fictional project footer",
+        "Tell us your idea popup, with name, phone, email and the project",
+        "DIAMOND 404 page, with the message Page not found",
+        "DIAMOND leads spreadsheet in Google Sheets, with status New and source Contact",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "Interactive Star Wars website built in WordPress for the GCW course assessment at ETEC Parque Belém. The theme is Rogue One, from the Rebellion to the Force, with a quiz, a 3D R2-D2 model, characters, a timeline, articles and a soundtrack.",
+      notice:
+        "Academic project at ETEC Parque Belém, made for the GCW course assessment.",
+      points: [
+        "Rogue One Project is a Star Wars themed site, built in WordPress for the GCW course assessment at ETEC Parque Belém. The idea is to join design, multimedia content and fandom in an experience for anyone who wants to go beyond the surface of the Force.",
+        "The home page opens with the call Explore the Star Wars Universe, over a collage of the saga, and the Battle of the Heroes soundtrack player sits in the corner.",
+        "The About us section shows the 3D R2-D2 model. The Voices of the Galaxy section presents Anakin Skywalker, Luke Skywalker, Cassian Andor and Ahsoka Tano.",
+        "The Universe page brings the galactic timeline, starting with Star Wars: Young Jedi Adventures. The Quiz asks about planets, Jedi masters and the Andor series.",
+        "The Holocron gathers articles such as Tales of the Empire and the story of Ahsoka Tano. The menu also leads to Quiz, Universe, Holocron and Contact.",
+      ],
+      alts: [
+        "Rogue One Project home page, with the headline Explore the Star Wars Universe",
+        "About us section, with the 3D R2-D2 model",
+        "Voices of the Galaxy section, with Anakin, Luke, Cassian Andor and Ahsoka Tano",
+        "Universe page, with the galactic timeline",
+        "Star Wars quiz, with questions about planets, Jedi masters and Andor",
+        "Holocron, with articles on Tales of the Empire and Ahsoka Tano",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "Academic blog made at ETEC Parque Belém, the first experience with WordPress. A welcoming space for real stories of overcoming depression and emotional hardship, with the line Lighting Paths, Sharing Hope.",
+      notice:
+        "Academic project at ETEC Parque Belém and first hands-on experience with WordPress.",
+      points: [
+        "The Fireflies of Hope began at ETEC Parque Belém as the first hands-on experience with WordPress. The site is a safe space for stories of overcoming, reflection and emotional support.",
+        "The home page opens with the headline Lighting Paths, Sharing Hope and an illustration of fireflies at dusk. The menu leads to Stories, Resources, About and Contact.",
+        "The stories area presents texts such as The Force of Resilience, Sea of Thoughts and Fresh Starts, with clean reading and cards in two columns.",
+        "Each story opens its own page, with a cover image and the full text. The About page tells the history and purpose of the project.",
+        "The A Resource of Hope section sums up the platform: share and read stories, connect with people who understand the journey and find resources for mental health. The focus was welcoming navigation, curation of stories and support materials.",
+      ],
+      alts: [
+        "The Fireflies of Hope home page, with the headline Lighting Paths, Sharing Hope",
+        "Stories area, with the firefly text and the first story cards",
+        "Two-column list of stories, with titles such as The Force of Resilience and Fresh Starts",
+        "The Force of Resilience story, with the cover image and the text",
+        "About page, with the history, the purpose and Rafael's introduction",
+        "A Resource of Hope section, with what the platform offers",
+      ],
+    },
     gatoterra: {
       summary:
         "An independent environmental observatory for Brazil: today's fire hotspots, deforestation alerts, the smoke reaching your municipality and the memory of the forest, built on open data with the source of every number in plain sight, guided by a guardian cat. No account, no data server and no tracking.",

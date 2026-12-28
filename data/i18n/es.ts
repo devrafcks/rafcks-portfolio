@@ -533,6 +533,73 @@ export const es: ContentText = {
         "Sección Contacto, con Cachola y el armador automático de mensaje para WhatsApp",
       ],
     },
+    diamond: {
+      summary:
+        "Sitio de estudio en Webflow para DIAMOND, agencia ficticia de diseño, marca y tecnología. El lema es Tallamos ideas hasta que se vuelven marcas de alto valor. Proyecto académico, sin cliente real.",
+      notice:
+        "Proyecto académico y ficticio, hecho para estudio. DIAMOND no es una agencia real y el sitio no tuvo fin comercial.",
+      points: [
+        "Este proyecto se desarrolló solo con fines de estudio. DIAMOND es una agencia ficticia de diseño, marca y tecnología, y el sitio no tuvo ningún fin comercial.",
+        "La página inicial abre en tema oscuro, con el título Tallamos ideas hasta que se vuelven marcas de alto valor, el menú Servicios, Trabajos, Sobre, Blog y Contacto y el botón Solicitar presupuesto.",
+        "Las secciones presentan lo que hace el estudio, una selección de trabajos, el sobre con números y diferenciales, el Diario de diseño y el contacto con la franja Vamos a conversar. El popup Cuéntanos tu idea pide nombre, teléfono, correo y el proyecto.",
+        "Hay una página 404 propia, con el aviso Página no encontrada y el botón Volver al inicio. El pie deja explícito que es un proyecto ficticio de estudio.",
+        "Hice el sitio en Webflow con Webflow CMS, a partir de la plantilla Nutshell de elemis, personalizada en el tema oscuro #12181A con las fuentes Urbanist y Playfair Display.",
+        "Cada nuevo lead dispara una alerta por correo y sigue por webhook hasta Google Apps Script, que graba el contacto en Google Sheets con estado Nuevo, observaciones y origen.",
+      ],
+      alts: [
+        "Página inicial de DIAMOND, con el título Tallamos ideas hasta que se vuelven marcas de alto valor",
+        "Sección Lo que hacemos mejor, con estrategia, branding, marketing y UX",
+        "Sección Ideas brutas que se volvieron marca, con dos trabajos destacados",
+        "Sección Sobre, con números del estudio y lo que hace diferente a DIAMOND",
+        "Diario de diseño, con cuatro artículos sobre marca, CTA, proceso y design system",
+        "Sección de contacto, con la franja Vamos a conversar y el pie del proyecto ficticio",
+        "Popup Cuéntanos tu idea, con nombre, teléfono, correo y el proyecto",
+        "Página 404 de DIAMOND, con el aviso Página no encontrada",
+        "Hoja de leads de DIAMOND en Google Sheets, con estado Nuevo y origen Contacto",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "Sitio interactivo de Star Wars hecho en WordPress para la evaluación de la materia de GCW en la ETEC Parque Belém. El tema es Rogue One, de la Rebelión a la Fuerza, con quiz, modelo 3D de R2-D2, personajes, línea de tiempo, artículos y banda sonora.",
+      notice:
+        "Proyecto académico de la ETEC Parque Belém, hecho para la evaluación de la materia de GCW.",
+      points: [
+        "Rogue One Project es un sitio temático de Star Wars, hecho en WordPress para la evaluación de la materia de GCW en la ETEC Parque Belém. La propuesta es unir diseño, contenido multimedia y fandom en una experiencia para quien quiere ir más allá de la superficie de la Fuerza.",
+        "La página inicial abre con el llamado Explora el Universo de Star Wars, sobre un collage de la saga, y el reproductor de la banda Battle of the Heroes queda en la esquina.",
+        "En Sobre nosotros aparece el modelo 3D de R2-D2. La sección Voces de la Galaxia presenta a Anakin Skywalker, Luke Skywalker, Cassian Andor y Ahsoka Tano.",
+        "La página Universo trae la línea de tiempo galáctica, empezando por Star Wars: Aventuras de los Jóvenes Jedi. El Quiz pregunta sobre planetas, maestros Jedi y la serie Andor.",
+        "El Holocron reúne artículos como Tales of the Empire y la historia de Ahsoka Tano. El menú también lleva a Quiz, Universo, Holocron y Contacto.",
+      ],
+      alts: [
+        "Página inicial de Rogue One Project, con el título Explora el Universo de Star Wars",
+        "Sección Sobre nosotros, con el modelo 3D de R2-D2",
+        "Sección Voces de la Galaxia, con Anakin, Luke, Cassian Andor y Ahsoka Tano",
+        "Página Universo, con la línea de tiempo galáctica",
+        "Quiz de Star Wars, con preguntas sobre planetas, maestros Jedi y Andor",
+        "Holocron, con artículos sobre Tales of the Empire y Ahsoka Tano",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "Blog académico hecho en la ETEC Parque Belém, la primera experiencia con WordPress. Un espacio acogedor para relatos reales de superación de la depresión y de dificultades emocionales, con el lema Iluminando Caminos, Compartiendo Esperanza.",
+      notice:
+        "Proyecto académico de la ETEC Parque Belém y primera experiencia práctica con WordPress.",
+      points: [
+        "The Fireflies of Hope nació en la ETEC Parque Belém como la primera experiencia práctica con WordPress. El sitio es un espacio seguro para historias de superación, reflexiones y apoyo emocional.",
+        "La página inicial abre con el título Iluminando Caminos, Compartiendo Esperanza y una ilustración de luciérnagas al atardecer. El menú lleva a Relatos, Materiales, Sobre y Contacto.",
+        "El área de relatos presenta textos como La Fuerza de la Resiliencia, Mar de Pensamientos y Recomienzos, con lectura limpia y tarjetas en dos columnas.",
+        "Cada relato abre su propia página, con imagen de portada y el texto corrido. La página Sobre cuenta la historia y el propósito del proyecto.",
+        "La sección Un Recurso de Esperanza resume la plataforma: compartir y leer historias, conectarse con quien entiende el camino y encontrar recursos para la salud mental. El foco fue una navegación acogedora, curaduría de relatos y materiales de apoyo.",
+      ],
+      alts: [
+        "Página inicial de The Fireflies of Hope, con el título Iluminando Caminos, Compartiendo Esperanza",
+        "Área de relatos, con el texto sobre luciérnagas y las primeras tarjetas de historias",
+        "Lista de relatos en dos columnas, con títulos como La Fuerza de la Resiliencia y Recomienzos",
+        "Relato La Fuerza de la Resiliencia, con la imagen de portada y el texto",
+        "Página Sobre, con la historia, el propósito y la presentación de Rafael",
+        "Sección Un Recurso de Esperanza, con lo que ofrece la plataforma",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatorio ambiental independiente de Brasil: los focos de calor de ahora, las alertas de deforestación, el humo que llega a tu municipio y la memoria del bosque, con datos abiertos y la fuente de cada número a la vista, guiado por un gato guardián. Sin cuenta, sin servidor de datos y sin rastreo.",

@@ -228,6 +228,46 @@ export const nl: ContentText = {
         "Ik heb de site gebouwd met Next.js App Router en React, Tailwind CSS en CSS Modules, Lucide-iconen en de beeldoptimalisatie van Next. De technische SEO omvat JSON-LD, Open Graph, een sitemap en een eigen 404-pagina. De beveiligingsheaders omvatten CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy en Permissions-Policy. De site staat online op Vercel.",
       ],
     },
+    diamond: {
+      summary:
+        "Studiesite in Webflow voor DIAMOND, een fictief bureau voor design, merk en technologie. Het motto is Wij slijpen ideeën tot merken van hoge waarde. Een academisch project, zonder echte klant.",
+      notice:
+        "Academisch en fictief project, gemaakt voor studie. DIAMOND is geen echt bureau en de site had geen commercieel doel.",
+      points: [
+        "Dit project is alleen voor studiedoeleinden ontwikkeld. DIAMOND is een fictief bureau voor design, merk en technologie, en de site had geen commercieel doel.",
+        "De startpagina opent in een donker thema, met de titel Wij slijpen ideeën tot merken van hoge waarde, het menu Diensten, Werk, Over, Blog en Contact en de knop Offerte aanvragen.",
+        "De secties tonen wat de studio doet, een selectie van werk, de over-pagina met cijfers en verschillen, het Design-dagboek en het contact met de strook Laten we praten. De popup Vertel ons je idee vraagt naam, telefoon, e-mail en het project.",
+        "Er is een eigen 404-pagina, met de melding Pagina niet gevonden en de knop Terug naar home. De voettekst maakt duidelijk dat het een fictief studieproject is.",
+        "Ik bouwde de site in Webflow met Webflow CMS, uitgaande van het Nutshell-sjabloon van elemis, aangepast in het donkere thema #12181A met de lettertypen Urbanist en Playfair Display.",
+        "Elke nieuwe lead stuurt een e-mailmelding en gaat via een webhook naar Google Apps Script, dat het contact in Google Sheets zet met status Nieuw, notities en herkomst.",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "Interactieve Star Wars-site in WordPress voor de toets van het vak GCW aan ETEC Parque Belém. Het thema is Rogue One, van de Rebellie naar de Force, met quiz, 3D-model van R2-D2, personages, tijdlijn, artikelen en soundtrack.",
+      notice:
+        "Academisch project van ETEC Parque Belém, gemaakt voor de toets van het vak GCW.",
+      points: [
+        "Rogue One Project is een thematische Star Wars-site, gebouwd in WordPress voor de toets van het vak GCW aan ETEC Parque Belém. Het idee is design, multimedia-inhoud en fandom samen te brengen in een ervaring voor wie verder wil kijken dan het oppervlak van de Force.",
+        "De startpagina opent met de oproep Verken het Star Wars-universum, over een collage van de saga, en de speler van de soundtrack Battle of the Heroes staat in de hoek.",
+        "In Over ons verschijnt het 3D-model van R2-D2. De sectie Stemmen van de Melkweg stelt Anakin Skywalker, Luke Skywalker, Cassian Andor en Ahsoka Tano voor.",
+        "De pagina Universum brengt de galactische tijdlijn, te beginnen bij Star Wars: Avonturen van de Jonge Jedi. De Quiz vraagt naar planeten, Jedi-meesters en de serie Andor.",
+        "De Holocron verzamelt artikelen zoals Tales of the Empire en het verhaal van Ahsoka Tano. Het menu leidt ook naar Quiz, Universum, Holocron en Contact.",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "Academische blog gemaakt aan ETEC Parque Belém, de eerste ervaring met WordPress. Een gastvrije ruimte voor echte verhalen over het overwinnen van depressie en emotionele moeilijkheden, met het motto Paden verlichten, hoop delen.",
+      notice:
+        "Academisch project van ETEC Parque Belém en eerste praktische ervaring met WordPress.",
+      points: [
+        "The Fireflies of Hope ontstond aan ETEC Parque Belém als eerste praktische ervaring met WordPress. De site is een veilige ruimte voor verhalen van overwinning, reflectie en emotionele steun.",
+        "De startpagina opent met de titel Paden verlichten, hoop delen en een illustratie van vuurvliegjes bij schemering. Het menu leidt naar Verhalen, Materialen, Over en Contact.",
+        "Het verhalengebied toont teksten zoals De Kracht van Veerkracht, Zee van Gedachten en Opnieuw Beginnen, met helder lezen en kaarten in twee kolommen.",
+        "Elk verhaal opent een eigen pagina, met omslagbeeld en de lopende tekst. De pagina Over vertelt de geschiedenis en het doel van het project.",
+        "De sectie Een Bron van Hoop vat het platform samen: verhalen delen en lezen, verbinden met wie de reis begrijpt en bronnen vinden voor mentale gezondheid. De focus lag op gastvrije navigatie, selectie van verhalen en steunmateriaal.",
+      ],
+    },
     gatoterra: {
       summary:
         "Een onafhankelijk milieuobservatorium voor Brazilië: de brandhaarden van nu, ontbossingsmeldingen, de rook die jouw gemeente bereikt en het geheugen van het bos, met open data en de bron van elk getal in beeld, begeleid door een wachterskat. Geen account, geen dataserver en geen tracking.",

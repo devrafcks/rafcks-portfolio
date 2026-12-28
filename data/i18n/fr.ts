@@ -228,6 +228,46 @@ export const fr: ContentText = {
         "J'ai fait le site avec Next.js App Router et React, Tailwind CSS et CSS Modules, les icônes Lucide et l'optimisation d'images de Next. Le SEO technique couvre JSON-LD, Open Graph, le sitemap et une page 404 dédiée. Les en-têtes de sécurité comprennent CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy et Permissions-Policy. Le site est en ligne sur Vercel.",
       ],
     },
+    diamond: {
+      summary:
+        "Site d'étude en Webflow pour DIAMOND, agence fictive de design, de marque et de technologie. La devise est Nous taillons les idées jusqu'à en faire des marques de grande valeur. Projet académique, sans client réel.",
+      notice:
+        "Projet académique et fictif, réalisé pour l'étude. DIAMOND n'est pas une agence réelle et le site n'avait aucun but commercial.",
+      points: [
+        "Ce projet a été développé uniquement à des fins d'étude. DIAMOND est une agence fictive de design, de marque et de technologie, et le site n'avait aucun but commercial.",
+        "La page d'accueil s'ouvre en thème sombre, avec le titre Nous taillons les idées jusqu'à en faire des marques de grande valeur, le menu Services, Travaux, À propos, Blog et Contact et le bouton Demander un devis.",
+        "Les sections présentent ce que fait le studio, une sélection de travaux, la page à propos avec des chiffres et des différences, le Journal de design et le contact avec le bandeau Parlons-en. La fenêtre Racontez-nous votre idée demande le nom, le téléphone, l'e-mail et le projet.",
+        "Il y a une page 404 dédiée, avec le message Page introuvable et le bouton Retour à l'accueil. Le pied de page indique clairement qu'il s'agit d'un projet fictif d'étude.",
+        "J'ai construit le site dans Webflow avec Webflow CMS, à partir du modèle Nutshell d'elemis, personnalisé dans le thème sombre #12181A avec les polices Urbanist et Playfair Display.",
+        "Chaque nouveau lead déclenche une alerte par e-mail et passe par un webhook jusqu'à Google Apps Script, qui enregistre le contact dans Google Sheets avec le statut Nouveau, des notes et l'origine.",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "Site interactif Star Wars réalisé en WordPress pour l'évaluation de la matière GCW à l'ETEC Parque Belém. Le thème est Rogue One, de la Rébellion à la Force, avec un quiz, un modèle 3D de R2-D2, des personnages, une frise, des articles et une bande-son.",
+      notice:
+        "Projet académique de l'ETEC Parque Belém, réalisé pour l'évaluation de la matière GCW.",
+      points: [
+        "Rogue One Project est un site thématique Star Wars, réalisé en WordPress pour l'évaluation de la matière GCW à l'ETEC Parque Belém. L'idée est d'unir design, contenu multimédia et fandom dans une expérience pour qui veut aller au-delà de la surface de la Force.",
+        "La page d'accueil s'ouvre sur l'appel Explorez l'univers Star Wars, sur un collage de la saga, et le lecteur de la bande Battle of the Heroes reste dans le coin.",
+        "La section À propos montre le modèle 3D de R2-D2. La section Voix de la Galaxie présente Anakin Skywalker, Luke Skywalker, Cassian Andor et Ahsoka Tano.",
+        "La page Univers apporte la frise galactique, en commençant par Star Wars: Aventures des Jeunes Jedi. Le Quiz pose des questions sur les planètes, les maîtres Jedi et la série Andor.",
+        "L'Holocron rassemble des articles comme Tales of the Empire et l'histoire d'Ahsoka Tano. Le menu mène aussi à Quiz, Univers, Holocron et Contact.",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "Blog académique réalisé à l'ETEC Parque Belém, première expérience avec WordPress. Un espace accueillant pour des récits réels de dépassement de la dépression et des difficultés émotionnelles, avec la devise Éclairer les chemins, partager l'espoir.",
+      notice:
+        "Projet académique de l'ETEC Parque Belém et première expérience pratique avec WordPress.",
+      points: [
+        "The Fireflies of Hope est né à l'ETEC Parque Belém comme première expérience pratique avec WordPress. Le site est un espace sûr pour des histoires de dépassement, des réflexions et un soutien émotionnel.",
+        "La page d'accueil s'ouvre sur le titre Éclairer les chemins, partager l'espoir et une illustration de lucioles au crépuscule. Le menu mène à Récits, Ressources, À propos et Contact.",
+        "L'espace des récits présente des textes comme La Force de la résilience, Mer de pensées et Recommencements, avec une lecture claire et des cartes en deux colonnes.",
+        "Chaque récit ouvre sa propre page, avec une image de couverture et le texte. La page À propos raconte l'histoire et le but du projet.",
+        "La section Une ressource d'espoir résume la plateforme : partager et lire des histoires, se relier à qui comprend le parcours et trouver des ressources pour la santé mentale. L'accent était une navigation accueillante, une sélection de récits et des supports d'aide.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un observatoire environnemental indépendant du Brésil : les foyers de chaleur du moment, les alertes de déforestation, la fumée qui atteint ta commune et la mémoire de la forêt, avec des données ouvertes et la source de chaque chiffre bien visible, guidé par un chat gardien. Sans compte, sans serveur de données et sans pistage.",

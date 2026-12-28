@@ -228,6 +228,46 @@ export const it: ContentText = {
         "Ho fatto il sito con Next.js App Router e React, Tailwind CSS e CSS Modules, icone Lucide e l'ottimizzazione delle immagini di Next. La SEO tecnica copre JSON-LD, Open Graph, sitemap e una pagina 404 propria. Gli header di sicurezza includono CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy e Permissions-Policy. Il sito è online su Vercel.",
       ],
     },
+    diamond: {
+      summary:
+        "Sito di studio in Webflow per DIAMOND, agenzia fittizia di design, marca e tecnologia. Il motto è Tagliamo le idee finché diventano marchi di alto valore. Progetto accademico, senza cliente reale.",
+      notice:
+        "Progetto accademico e fittizio, fatto per studio. DIAMOND non è un'agenzia reale e il sito non ha avuto scopo commerciale.",
+      points: [
+        "Questo progetto è stato sviluppato solo a fini di studio. DIAMOND è un'agenzia fittizia di design, marca e tecnologia, e il sito non ha avuto alcuno scopo commerciale.",
+        "La pagina iniziale si apre in tema scuro, con il titolo Tagliamo le idee finché diventano marchi di alto valore, il menu Servizi, Lavori, Chi siamo, Blog e Contatto e il pulsante Richiedi un preventivo.",
+        "Le sezioni presentano ciò che fa lo studio, una selezione di lavori, il chi siamo con numeri e differenze, il Diario di design e il contatto con la fascia Parliamone. Il popup Raccontaci la tua idea chiede nome, telefono, email e il progetto.",
+        "C'è una pagina 404 propria, con il messaggio Pagina non trovata e il pulsante Torna all'inizio. Il piè di pagina rende esplicito che è un progetto fittizio di studio.",
+        "Ho costruito il sito in Webflow con Webflow CMS, a partire dal template Nutshell di elemis, personalizzato nel tema scuro #12181A con i caratteri Urbanist e Playfair Display.",
+        "Ogni nuovo lead attiva un avviso via email e passa da un webhook a Google Apps Script, che registra il contatto in Google Sheets con stato Nuovo, note e origine.",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "Sito interattivo di Star Wars fatto in WordPress per la valutazione della materia GCW all'ETEC Parque Belém. Il tema è Rogue One, dalla Ribellione alla Forza, con quiz, modello 3D di R2-D2, personaggi, linea del tempo, articoli e colonna sonora.",
+      notice:
+        "Progetto accademico dell'ETEC Parque Belém, fatto per la valutazione della materia GCW.",
+      points: [
+        "Rogue One Project è un sito a tema Star Wars, fatto in WordPress per la valutazione della materia GCW all'ETEC Parque Belém. La proposta è unire design, contenuti multimediali e fandom in un'esperienza per chi vuole andare oltre la superficie della Forza.",
+        "La pagina iniziale si apre con l'invito Esplora l'Universo di Star Wars, su un collage della saga, e il player della colonna Battle of the Heroes resta nell'angolo.",
+        "Nella sezione Chi siamo compare il modello 3D di R2-D2. La sezione Voci della Galassia presenta Anakin Skywalker, Luke Skywalker, Cassian Andor e Ahsoka Tano.",
+        "La pagina Universo porta la linea del tempo galattica, a partire da Star Wars: Avventure dei Giovani Jedi. Il Quiz chiede di pianeti, maestri Jedi e della serie Andor.",
+        "L'Holocron raccoglie articoli come Tales of the Empire e la storia di Ahsoka Tano. Il menu porta anche a Quiz, Universo, Holocron e Contatto.",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "Blog accademico fatto all'ETEC Parque Belém, la prima esperienza con WordPress. Uno spazio accogliente per racconti reali di superamento della depressione e delle difficoltà emotive, con il motto Illuminare i cammini, condividere la speranza.",
+      notice:
+        "Progetto accademico dell'ETEC Parque Belém e prima esperienza pratica con WordPress.",
+      points: [
+        "The Fireflies of Hope è nato all'ETEC Parque Belém come prima esperienza pratica con WordPress. Il sito è uno spazio sicuro per storie di superamento, riflessioni e sostegno emotivo.",
+        "La pagina iniziale si apre con il titolo Illuminare i cammini, condividere la speranza e un'illustrazione di lucciole al tramonto. Il menu porta a Racconti, Materiali, Chi siamo e Contatto.",
+        "L'area dei racconti presenta testi come La Forza della Resilienza, Mare di Pensieri e Ricominciamenti, con lettura pulita e schede su due colonne.",
+        "Ogni racconto apre la propria pagina, con immagine di copertina e il testo. La pagina Chi siamo racconta la storia e lo scopo del progetto.",
+        "La sezione Una Risorsa di Speranza riassume la piattaforma: condividere e leggere storie, collegarsi a chi capisce il percorso e trovare risorse per la salute mentale. Il fuoco era una navigazione accogliente, la cura dei racconti e i materiali di sostegno.",
+      ],
+    },
     gatoterra: {
       summary:
         "Un osservatorio ambientale indipendente del Brasile: i focolai di calore di adesso, gli allarmi di deforestazione, il fumo che arriva al tuo comune e la memoria della foresta, con dati aperti e la fonte di ogni numero in vista, guidato da un gatto guardiano. Niente account, niente server di dati e niente tracciamento.",

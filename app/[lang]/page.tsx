@@ -19,6 +19,9 @@ const Contact = dynamic(() => import("@/components/sections/Contact").then((mod)
 const Footer = dynamic(() => import("@/components/sections/Footer").then((mod) => mod.Footer));
 
 const bandShots = [
+  "diamond-01-hero",
+  "rogue-one-01-hero",
+  "fireflies-of-hope-01-hero",
   "ana-clara-01-hero-claro",
   "ana-clara-02-hero-noite",
   "coachup-01-landing-hero",

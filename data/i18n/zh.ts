@@ -225,6 +225,46 @@ export const zh: ContentText = {
         "我用 Next.js App Router 和 React、Tailwind CSS 与 CSS Modules、Lucide 图标以及 Next 的图片优化制作了这个网站。技术 SEO 包括 JSON-LD、Open Graph、站点地图和独立的 404 页面。安全响应头包括 CSP、HSTS、X-Frame-Options、nosniff、Referrer-Policy 和 Permissions-Policy。网站部署在 Vercel。",
       ],
     },
+    diamond: {
+      summary:
+        "为虚构的设计、品牌与科技机构 DIAMOND 用 Webflow 做的学习网站。口号是“打磨想法，直到它们成为高价值品牌”。这是学术项目，没有真实客户。",
+      notice:
+        "为学习而做的学术虚构项目。DIAMOND 不是真实机构，网站也没有商业目的。",
+      points: [
+        "这个项目只为学习而开发。DIAMOND 是一家虚构的设计、品牌与科技机构，网站没有任何商业目的。",
+        "首页以深色主题打开，标题是“打磨想法，直到它们成为高价值品牌”，菜单有服务、作品、关于、博客和联系，并有申请报价按钮。",
+        "各区块介绍工作室做什么、一组作品、带数字与差异的关于页、设计日记，以及带“来聊聊”横条的联系区。弹窗“告诉我们你的想法”会询问姓名、电话、邮箱和项目。",
+        "有独立的 404 页面，提示“页面未找到”，并有返回首页按钮。页脚写明这是虚构的学习项目。",
+        "我在 Webflow 和 Webflow CMS 里搭建网站，从 elemis 的 Nutshell 模板出发，改成深色主题 #12181A，并使用 Urbanist 与 Playfair Display 字体。",
+        "每条新线索都会发出邮件提醒，并经 webhook 进入 Google Apps Script，把联系人写入 Google 表格，带上状态“新”、备注和来源。",
+      ],
+    },
+    "rogue-one": {
+      summary:
+        "为 ETEC Parque Belém 的 GCW 课程考核用 WordPress 做的星球大战互动网站。主题是 Rogue One，从反抗军到原力，包含测验、R2-D2 三维模型、角色、时间线、文章和原声。",
+      notice:
+        "ETEC Parque Belém 的学术项目，为 GCW 课程考核而做。",
+      points: [
+        "Rogue One Project 是为 ETEC Parque Belém 的 GCW 课程考核用 WordPress 做的星球大战主题站。想法是把设计、多媒体内容和粉丝文化合成一次体验，给想越过原力表面的人。",
+        "首页在传奇拼贴上发出“探索星球大战宇宙”的邀请，角落里有原声 Battle of the Heroes 的播放器。",
+        "关于我们区块展示 R2-D2 的三维模型。银河之声区块介绍阿纳金·天行者、卢克·天行者、卡西安·安多和阿索卡·塔诺。",
+        "宇宙页带来银河时间线，从《星球大战：幼徒冒险》开始。测验询问行星、绝地大师和剧集 Andor。",
+        "全息记录仪汇集 Tales of the Empire 和阿索卡·塔诺的故事等文章。菜单也通往测验、宇宙、全息记录仪和联系。",
+      ],
+    },
+    "fireflies-of-hope": {
+      summary:
+        "在 ETEC Parque Belém 做的学术博客，也是第一次使用 WordPress。一个温暖的空间，分享走出抑郁和情绪困境的真实故事，口号是“照亮道路，分享希望”。",
+      notice:
+        "ETEC Parque Belém 的学术项目，也是第一次动手使用 WordPress。",
+      points: [
+        "The Fireflies of Hope 诞生于 ETEC Parque Belém，是第一次动手使用 WordPress。网站是一个安全空间，用来放走出困境的故事、思考和情绪支持。",
+        "首页以标题“照亮道路，分享希望”和黄昏萤火虫插画打开。菜单通往故事、资料、关于和联系。",
+        "故事区呈现“韧性的力量”“思绪之海”“重新开始”等文章，阅读干净，卡片分成两列。",
+        "每篇故事打开自己的页面，有封面图和正文。关于页讲述项目的来历和目的。",
+        "“希望的资源”区块概括平台：分享和阅读故事、与理解这段路的人连接、找到心理健康资料。重点是亲切的导航、故事筛选和支持材料。",
+      ],
+    },
     gatoterra: {
       summary:
         "巴西独立环境观测站：此刻的火点、森林砍伐预警、飘到你所在城市的烟雾，以及森林的记忆，全部基于开放数据并标明每个数字的来源，由一只守护猫带路。无需账号，没有数据服务器，也没有追踪。",

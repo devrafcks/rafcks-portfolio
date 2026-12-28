@@ -484,6 +484,88 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "diamond",
+    title: "DIAMOND",
+    summary:
+      "Site de estudo em Webflow para a DIAMOND, agência fictícia de design, marca e tecnologia. O mote é Lapidamos ideias até virarem marcas de alto valor. Projeto acadêmico, sem cliente real.",
+    notice:
+      "Projeto acadêmico e fictício, feito para estudo. A DIAMOND não é uma agência real e o site não teve fim comercial.",
+    points: [
+      "Este projeto foi desenvolvido apenas para fins de estudo. A DIAMOND é uma agência fictícia de design, marca e tecnologia, e o site não teve nenhum fim comercial.",
+      "A página inicial abre em tema escuro, com o título Lapidamos ideias até virarem marcas de alto valor, o menu Serviços, Trabalhos, Sobre, Blog e Contato e o botão Solicitar orçamento.",
+      "As seções apresentam o que o estúdio faz, uma seleção de trabalhos, o sobre com números e diferenciais, o Diário de design e o contato com a faixa Vamos conversar. O popup Conte sua ideia pra gente pede nome, telefone, e-mail e o projeto.",
+      "Há uma página 404 própria, com o recado Página não encontrada e o botão Voltar ao início. O rodapé deixa explícito que é um projeto fictício de estudo.",
+      "Construí o site no Webflow com Webflow CMS, a partir do template Nutshell da elemis, customizado no tema escuro #12181A com as fontes Urbanist e Playfair Display.",
+      "Cada novo lead dispara um alerta por e-mail e segue por webhook até o Google Apps Script, que grava o contato no Google Planilhas com status Novo, observações e origem.",
+    ],
+    stack: ["Webflow", "Webflow CMS", "Google Apps Script", "Google Sheets"],
+    tags: ["Sites"],
+    links: [{ href: "https://agencia-diamond.webflow.io", label: "Site", kind: "site" }],
+    images: [
+      laptop("/images/projects/diamond-01-hero.webp", "Página inicial da DIAMOND, com o título Lapidamos ideias até virarem marcas de alto valor"),
+      laptop("/images/projects/diamond-02-servicos.webp", "Seção O que fazemos de melhor, com estratégia, branding, marketing e UX"),
+      laptop("/images/projects/diamond-03-trabalhos.webp", "Seção Ideias brutas que viraram marca, com dois trabalhos em destaque"),
+      laptop("/images/projects/diamond-04-sobre.webp", "Seção Sobre, com números do estúdio e o que torna a DIAMOND diferente"),
+      laptop("/images/projects/diamond-05-blog.webp", "Diário de design, com quatro artigos sobre marca, CTA, processo e design system"),
+      laptop("/images/projects/diamond-06-contato.webp", "Seção de contato, com a faixa Vamos conversar e o rodapé do projeto fictício"),
+      laptop("/images/projects/diamond-07-formulario.webp", "Popup Conte sua ideia pra gente, com nome, telefone, e-mail e o projeto"),
+      laptop("/images/projects/diamond-08-404.webp", "Página 404 da DIAMOND, com o recado Página não encontrada"),
+      laptop("/images/projects/diamond-09-planilha-leads.webp", "Planilha de leads da DIAMOND no Google Planilhas, com status Novo e origem Contato"),
+    ],
+  },
+  {
+    id: "rogue-one",
+    title: "Rogue One Project",
+    summary:
+      "Site interativo de Star Wars feito em WordPress para a avaliação da matéria de GCW na ETEC Parque Belém. O tema é Rogue One, da Rebelião à Força, com quiz, modelo 3D do R2-D2, personagens, linha do tempo, artigos e trilha sonora.",
+    notice:
+      "Projeto acadêmico da ETEC Parque Belém, feito para a avaliação da matéria de GCW.",
+    points: [
+      "O Rogue One Project é um site temático de Star Wars, feito em WordPress para a avaliação da matéria de GCW na ETEC Parque Belém. A proposta é unir design, conteúdo multimídia e fandom numa experiência para quem quer ir além da superfície da Força.",
+      "A página inicial abre com o chamado Explore o Universo de Star Wars, sobre uma colagem da saga, e o player da trilha Battle of the Heroes fica no canto.",
+      "Em Sobre nós aparece o modelo 3D do R2-D2. A seção Vozes da Galáxia apresenta Anakin Skywalker, Luke Skywalker, Cassian Andor e Ahsoka Tano.",
+      "A página Universo traz a linha do tempo galáctica, começando por Star Wars: Aventuras dos Jovens Jedi. O Quiz pergunta sobre planetas, mestres Jedi e a série Andor.",
+      "O Holocron reúne artigos como Tales of the Empire e a história da Ahsoka Tano. O menu também leva a Quiz, Universo, Holocron e Contato.",
+    ],
+    stack: ["WordPress"],
+    tags: ["Sites"],
+    links: [{ href: "https://wp-rafcks.infinityfreeapp.com", label: "Site", kind: "site" }],
+    images: [
+      laptop("/images/projects/rogue-one-01-hero.webp", "Página inicial do Rogue One Project, com o título Explore o Universo de Star Wars"),
+      laptop("/images/projects/rogue-one-02-sobre-r2d2.webp", "Seção Sobre nós, com o modelo 3D do R2-D2"),
+      laptop("/images/projects/rogue-one-03-personagens.webp", "Seção Vozes da Galáxia, com Anakin, Luke, Cassian Andor e Ahsoka Tano"),
+      laptop("/images/projects/rogue-one-04-universo.webp", "Página Universo, com a linha do tempo galáctica"),
+      laptop("/images/projects/rogue-one-05-quiz.webp", "Quiz de Star Wars, com perguntas sobre planetas, mestres Jedi e Andor"),
+      laptop("/images/projects/rogue-one-06-holocron.webp", "Holocron, com artigos sobre Tales of the Empire e Ahsoka Tano"),
+    ],
+  },
+  {
+    id: "fireflies-of-hope",
+    title: "The Fireflies of Hope",
+    summary:
+      "Blog acadêmico feito na ETEC Parque Belém, a primeira experiência com WordPress. Um espaço acolhedor para relatos reais de superação da depressão e de dificuldades emocionais, com o mote Iluminando Caminhos, Compartilhando Esperança.",
+    notice:
+      "Projeto acadêmico da ETEC Parque Belém e primeira experiência prática com WordPress.",
+    points: [
+      "The Fireflies of Hope nasceu na ETEC Parque Belém como a primeira experiência prática com WordPress. O site é um espaço seguro para histórias de superação, reflexões e apoio emocional.",
+      "A página inicial abre com o título Iluminando Caminhos, Compartilhando Esperança e uma ilustração de vaga-lumes ao entardecer. O menu leva a Relatos, Materiais, Sobre e Contato.",
+      "A área de relatos apresenta textos como A Força da Resiliência, Mar de Pensamentos e Recomeços, com leitura limpa e cards em duas colunas.",
+      "Cada relato abre a própria página, com imagem de capa e o texto corrido. A página Sobre conta a história e o propósito do projeto.",
+      "A seção Um Recurso de Esperança resume a plataforma: compartilhar e ler histórias, conectar-se com quem entende a jornada e encontrar recursos para a saúde mental. O foco foi uma navegação acolhedora, curadoria de relatos e materiais de apoio.",
+    ],
+    stack: ["WordPress"],
+    tags: ["Sites"],
+    links: [{ href: "https://thefirefliesofhope.wordpress.com/", label: "Site", kind: "site" }],
+    images: [
+      laptop("/images/projects/fireflies-of-hope-01-hero.webp", "Página inicial do The Fireflies of Hope, com o título Iluminando Caminhos, Compartilhando Esperança"),
+      laptop("/images/projects/fireflies-of-hope-02-relatos.webp", "Área de relatos, com o texto sobre vaga-lumes e os primeiros cards de histórias"),
+      laptop("/images/projects/fireflies-of-hope-03-lista-relatos.webp", "Lista de relatos em duas colunas, com títulos como A Força da Resiliência e Recomeços"),
+      laptop("/images/projects/fireflies-of-hope-04-artigo.webp", "Relato A Força da Resiliência, com a imagem de capa e o texto"),
+      laptop("/images/projects/fireflies-of-hope-05-sobre.webp", "Página Sobre, com a história, o propósito e a apresentação do Rafael"),
+      laptop("/images/projects/fireflies-of-hope-06-plataforma.webp", "Seção Um Recurso de Esperança, com o que a plataforma oferece"),
+    ],
+  },
+  {
     id: "cresce",
     title: "Cresce+ Futuro",
     summary:
