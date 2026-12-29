@@ -203,6 +203,23 @@ export const fr: ContentText = {
         "Le front est en React 19 avec PixiJS, et le serveur local utilise Hono avec SSE pour le temps réel. Tous les dessins sont faits en code. Il tourne uniquement en localhost, sans télémétrie, et peut démarrer avec Docker. Les captures viennent du mode démo, avec des données d'exemple. C'est un projet personnel open source, sous licence MIT.",
       ],
     },
+    insightdesk: {
+      summary:
+        "Étude de cas universitaire, dans le cours Fondamentaux de la gestion de projets : la planification d'un produit numérique avec IA générative qui lit les conversations du support client et fait ressortir les sujets les plus importants, avec Lean Canvas, feuille de route et matrice des risques.",
+      points: [
+        "Le défi était de planifier, et non de programmer, un produit d'IA générative pour un client qui a des milliers de tickets, de chats et d'e-mails de support et n'arrive ni à prioriser les sujets critiques ni à monter rapidement des plans d'action.",
+        "La proposition est InsightDesk : chaque semaine, l'équipe envoie les conversations du support en CSV et reçoit les sujets les plus importants, par ordre de priorité, avec 3 exemples réels et une action suggérée pour chacun. L'IA suggère et la personne décide.",
+        "La planification suit le chemin de décision d'un manager : problème et valeur dans le Lean Canvas, périmètre du MVP avec la priorisation MoSCoW, feuille de route en 3 phases sur 16 semaines avec des points de décision, cycle de vie de la découverte à l'évolution, et matrice des risques projet et IA, avec atténuation, plan de contingence et responsable.",
+        "La décision centrale a été de valider la qualité de l'IA avec des données réelles avant de construire, car le plus grand risque n'est pas de programmer le produit, mais que l'IA ne soit pas assez fiable pour que l'équipe agisse sur cette base.",
+        "Les tableaux ont été publiés sur un site GitHub Pages, avec le document théorique et le document du MVP. Tous les chiffres sont des estimations de planification, pas des résultats mesurés.",
+      ],
+      alts: [
+        "Lean Canvas d'InsightDesk, avec la vision du produit sur une page",
+        "Feuille de route visuelle d'InsightDesk, en 3 phases sur 16 semaines",
+        "Matrice des risques d'InsightDesk, avec 6 risques et 6 responsables",
+        "Page d'accueil d'InsightDesk, avec les liens vers les tableaux et les documents",
+      ],
+    },
     "unicorp": {
       summary:
         "Site d'une école de formations dans le domaine de la santé à São Paulo, avec les 29 formations, le stage, les témoignages, les sites et la préinscription. Projet développé uniquement à des fins d'étude : ce n'est pas le site officiel d'Unicorp et il n'avait aucune fin commerciale. Tous les droits d'image appartiennent intégralement à l'école (Unicorp).",
@@ -353,6 +370,21 @@ export const fr: ContentText = {
         "Le client suit sa commande sur le site et parle à la boutique sur WhatsApp. La boutique peut aussi s'installer comme une app sur le téléphone. L'idée de la boutique est venue de moi, et j'ai fait le reste : prototype, produit, développement full stack et infrastructure.",
       ],
     },
+    econverse: {
+      summary:
+        "Test technique d'un processus de recrutement pour un poste de développeur front-end : une vitrine de produits Econverse qui consomme une API externe, avec onglets de catégorie, carrousel et fenêtre de détails avec contrôle de quantité.",
+      points: [
+        "Le test demandait une vitrine fidèle à la mise en page d'Econverse, en récupérant les produits depuis une API externe. Je l'ai faite en React avec TypeScript et Vite, avec les styles en Sass.",
+        "Les produits arrivent de l'API via Axios, et la réponse est validée avec Zod avant d'atteindre l'écran. TanStack Query gère les requêtes et garde les données en cache pendant 5 minutes.",
+        "La vitrine « Produtos relacionados » a des onglets de catégorie et un carrousel. Un clic sur un produit ouvre une fenêtre avec photo, prix, description, contrôle de quantité et bouton d'achat.",
+        "La mise en page est responsive et la page soigne l'accessibilité, avec ARIA, navigation au clavier et HTML sémantique.",
+      ],
+      alts: [
+        "Page d'accueil de la vitrine Econverse, avec la bannière Black Friday et les catégories",
+        "Vitrine des produits associés, avec les cartes de téléphones, les prix et le paiement en plusieurs fois",
+        "Fenêtre avec les détails du produit, le contrôle de quantité et le bouton d'achat",
+      ],
+    },
     seeb: {
       summary:
         "Widget et extension d'accessibilité open source, créés pour mon projet de fin d'études. Avec une ligne de script, n'importe quel site gagne contraste, filtres pour daltoniens, lecteur vocal et plus, sans collecter de données.",
@@ -362,6 +394,24 @@ export const fr: ContentText = {
         "Le widget est servi par CDN sur Cloudflare Pages, donc chaque amélioration atteint tout de suite ceux qui l'utilisent déjà. La documentation publique montre comment l'intégrer en HTML pur, Vite, Vue, Angular et Next.js avec App Router, y compris les détails de SSR et d'hydratation que j'ai résolus moi-même en l'intégrant à des projets Next.js.",
         "L'extension utilise Manifest V3, ne demande que les permissions storage et activeTab et est sur le Chrome Web Store. Rien n'est collecté : les préférences restent dans le navigateur.",
         "Aujourd'hui SeeB est intégré à mes projets, comme Carretel, Xerox Manager, Somnus, Giz, Velory, le tableau de bord Excel, l'Agência Voxx et le site institutionnel de Cresce+ Futuro. J'ai fait la partie technique du projet de fin d'études à l'ETEC Parque Belém et je continue à le maintenir comme projet ouvert sur GitHub.",
+      ],
+    },
+    "domlayers-3d": {
+      summary:
+        "Extension pour Chrome et Firefox qui ouvre n'importe quelle page en couches 3D, repère les problèmes de z-index, explique pourquoi un élément passe derrière un autre et teste la correction CSS directement sur la page.",
+      points: [
+        "Vous mettez z-index: 9999 et l'élément reste derrière. DOMLayers 3D est né pour régler ce genre de problème : il ouvre la page comme une pile de couches en 3D et montre qui recouvre quoi.",
+        "L'extension trouve les défauts toute seule, comme un z-index enfermé dans une boîte, un z-index sans effet ou un menu coupé par overflow, et explique chacun en une phrase, par exemple : « le z-index 9999 de #period-menu ne vaut qu'à l'intérieur de #toolbar ».",
+        "Elle propose le CSS de la correction et le teste sur la page : elle l'applique, reprend une capture, vérifie si cela a fonctionné et vous laisse copier ou annuler. Elle prévient aussi des effets de bord, en indiquant ce qui changerait de place.",
+        "En 3D, vous pouvez tourner, zoomer, regarder de dessus ou de côté et filtrer par contexte d'empilement, avec des raccourcis clavier. À la fermeture, l'extension disparaît sans laisser de trace.",
+        "Réalisée avec TypeScript, Three.js et WebExtensions, avec WXT, et des tests en Vitest et Playwright. Elle fonctionne 100 % en local : aucune requête réseau, et la capture de l'onglet est supprimée à la fermeture. C'est un projet open source sous licence MIT, avec son propre site et une démo à essayer sans installation.",
+      ],
+      alts: [
+        "Site de DOMLayers 3D, avec le titre « Votre z-index ne fonctionne pas. Voyez pourquoi. »",
+        "Démo de DOMLayers 3D avec la page ouverte en couches et la liste des 4 problèmes trouvés",
+        "Problème de z-index expliqué dans le panneau latéral, avec le CSS de la correction suggérée",
+        "Correction en test : le menu passe maintenant devant les cartes et le CSS peut être copié",
+        "Vue de côté des couches après la correction en test",
       ],
     },
     giz: {
@@ -512,6 +562,33 @@ export const fr: ContentText = {
         "L'API est aussi de moi : Node.js avec Express, MongoDB avec Mongoose, mots de passe avec bcrypt, connexion avec un JWT de 15 jours et images sur Cloudinary. Le fil est paginé, l'avatar est généré par DiceBear et un cron garde le serveur éveillé.",
       ],
     },
+    readflow: {
+      summary:
+        "Application mobile pour composer votre liste de lecture : vous ajoutez des livres, les marquez comme lus et retirez ceux dont vous ne voulez plus, avec les données enregistrées dans Supabase et mises à jour en temps réel.",
+      points: [
+        "ReadFlow est une application de gestion de lecture faite en React Native avec Expo et TypeScript.",
+        "Sur l'écran principal, vous tapez le nom du livre et l'ajoutez à la liste. Chaque livre peut être marqué comme lu ou non lu, et les livres lus apparaissent barrés et en vert. Vous pouvez aussi retirer un livre de la liste.",
+        "Le backend est Supabase, qui stocke les livres et synchronise les changements en temps réel, pour garder la même liste sur tous les appareils.",
+      ],
+      alts: [
+        "Écran de ReadFlow avec la liste de lecture, le champ pour ajouter un livre et les livres lus marqués en vert",
+      ],
+    },
+    "fullstack-spotify": {
+      summary:
+        "Projet d'étude de la Jornada Fullstack : une simulation de Spotify avec artistes et titres populaires, une page par artiste et un lecteur, qui consomme sa propre API faite avec Node.js, Express et MongoDB.",
+      points: [
+        "L'objectif était de monter une application semblable à Spotify, de bout en bout, avec front-end, back-end et base de données.",
+        "La page d'accueil montre les artistes et les titres populaires, avec une option pour en voir plus. Chaque artiste a sa propre page, avec ses titres les plus populaires et la durée de chacun, et un lecteur permet d'écouter les morceaux.",
+        "Le front-end est en React avec Vite, React Router et Axios. Le back-end est une API maison en Node.js avec Express, qui récupère les artistes et les titres dans MongoDB.",
+      ],
+      alts: [
+        "Page d'accueil de Fullstack Spotify, avec artistes et titres populaires",
+        "Liste complète des artistes populaires",
+        "Liste des titres populaires",
+        "Page de l'artiste Henrique & Juliano, avec les titres populaires et le lecteur",
+      ],
+    },
     "excel-dashboard": {
       title: "Tableau de bord des ventes Excel",
       summary:
@@ -578,6 +655,64 @@ export const fr: ContentText = {
         "Un projet personnel pour pratiquer l'animation et la narration visuelle sur une longue page.",
         "La mise en page utilise Flexbox, Grid et des variables de couleur, avec le point de rupture principal à 768px.",
         "GSAP 3 avec ScrollTrigger gère les entrées et les effets de défilement. Les albums arrivent par l'intégration Spotify, et les icônes viennent de Font Awesome et Material Symbols.",
+      ],
+    },
+    moviesearch: {
+      summary:
+        "Moteur de recherche de films qui interroge l'API de TMDb par titre et affiche les résultats en cartes avec affiche, année et titre, avec un chargement et un message quand rien n'est trouvé.",
+      points: [
+        "MovieSearch est un projet d'étude en React avec Vite pour pratiquer la consommation d'API et les états d'interface.",
+        "Vous tapez le titre, et la recherche ramène les films de TMDb dans une grille de cartes avec affiche, année de sortie et nom.",
+        "Pendant la recherche, un indicateur de chargement apparaît. Si aucun film n'est trouvé, la page le signale.",
+      ],
+      alts: [
+        "Page d'accueil de MovieSearch, avec les films à la une",
+        "Résultats de la recherche Duna, avec les affiches des films",
+        "Résultats de la recherche Batman",
+      ],
+    },
+    "dune-landing-page": {
+      summary:
+        "Landing page du film Dune, faite avec soin pour un univers dont je suis un grand fan. Elle présente le voyage de Paul Atréides sur Arrakis, avec la bande-annonce, des citations du film et les principaux acteurs et personnages.",
+      points: [
+        "Dune est l'une de mes franchises préférées, et cette landing page était une façon de mêler cette passion à l'apprentissage de Tailwind CSS.",
+        "L'ouverture affiche « O Destino de Arrakis », avec le bouton pour regarder et une citation de Paul Atréides. Plus bas, la page montre un paysage d'Arrakis et présente les acteurs et leurs personnages, comme Timothée Chalamet, Florence Pugh, Jessica Chastain et Zendaya.",
+        "Je l'ai faite avec HTML, Tailwind CSS et des composants Flowbite, comme des cartes, des boutons et des fenêtres modales. La page est responsive et s'adapte à l'ordinateur, à la tablette et au mobile.",
+      ],
+      alts: [
+        "Ouverture de la landing page de Dune, avec « O Destino de Arrakis » et une citation de Paul Atréides",
+        "Section « Explorando as Dunas de Arrakis », avec l'image d'une foule dans le désert",
+        "Section « Conheça os atores », avec Timothée Chalamet, Florence Pugh, Jessica Chastain et Zendaya",
+      ],
+    },
+    sandman: {
+      summary:
+        "Landing page inspirée de Sandman, la série de comics de Neil Gaiman, avec un carrousel d'images, une section sur les arcs narratifs, des onglets avec les figures du Rêve et un formulaire de contact.",
+      points: [
+        "La page présente l'univers du Rêve avec un style sombre et des polices qui rappellent les comics.",
+        "Le haut de la page a un carrousel d'images, et le menu mène aux sections Sobre o Reino, Arcos Narrativos, Figuras Oníricas et Contato.",
+        "Dans Figuras Oníricas, des onglets interactifs séparent Os Perpétuos, Aliados e Inimigos et Habitantes e Artefatos do Sonhar, avec les profils de personnages comme Morphée, Désir, Délire et Mort.",
+        "Je l'ai faite avec HTML, CSS et Bootstrap 5, avec Bootstrap Icons, et la mise en page est responsive.",
+      ],
+      alts: [
+        "Carrousel de la landing page de Sandman, avec Morphée devant la lune",
+        "Carrousel de la landing page de Sandman, avec un paysage du Rêve",
+        "Section Figuras Oníricas, avec les onglets de personnages, et le formulaire de contact",
+      ],
+    },
+    "hollow-knight": {
+      summary:
+        "Landing page sur Hollow Knight, avec l'atmosphère sombre du jeu, des sections sur Hallownest, une carte, une galerie d'images et une inscription pour recevoir des nouvelles.",
+      points: [
+        "L'idée était de capturer l'essence sombre et mystique de l'univers de Hollow Knight sur une seule page.",
+        "L'ouverture invite à embarquer dans le voyage de Hallownest. Viennent ensuite la présentation du jeu, la carte de Hallownest, la galerie d'images et une section pour s'inscrire et recevoir des nouvelles.",
+        "Je l'ai faite avec HTML et CSS, avec un menu de navigation vers Início, Sobre, Mapa, Galeria et Contato.",
+      ],
+      alts: [
+        "Ouverture de la landing page de Hollow Knight, avec « Embarque na jornada de Hallownest »",
+        "Sections sur le jeu et la carte de Hallownest",
+        "Galerie d'images de Hollow Knight",
+        "Galerie et section d'inscription pour recevoir des nouvelles de Hallownest",
       ],
     },
     velory: {

@@ -424,6 +424,31 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "insightdesk",
+    title: "InsightDesk",
+    summary:
+      "Case de estudo da faculdade, na disciplina Fundamentos de Gestão de Projetos: o planejamento de um produto digital com IA generativa que lê as conversas de atendimento e aponta os temas mais importantes, com Lean Canvas, roadmap e matriz de riscos.",
+    points: [
+      "O desafio era planejar, e não programar, um produto com IA generativa para um cliente que tem milhares de tickets, chats e e-mails de atendimento e não consegue priorizar os temas críticos nem montar planos de ação rápidos.",
+      "A proposta é o InsightDesk: toda semana a equipe envia as conversas de atendimento em CSV e recebe os temas mais importantes, em ordem de prioridade, com 3 exemplos reais e uma ação sugerida para cada um. A IA sugere e a pessoa decide.",
+      "O planejamento segue o caminho de decisão de um gestor: problema e valor no Lean Canvas, corte do MVP com priorização MoSCoW, roadmap de 3 fases em 16 semanas com portões de decisão, ciclo de vida da descoberta à evolução e matriz de riscos de projeto e de IA, com mitigação, contingência e responsável.",
+      "A decisão central foi validar a qualidade da IA com dados reais antes de construir, porque o maior risco não é programar o produto, e sim a IA não ser confiável o bastante para a equipe agir com base nela.",
+      "Os quadros foram publicados num site no GitHub Pages, junto com o documento teórico e o documento de MVP. Todos os números são estimativas de planejamento, não resultados medidos.",
+    ],
+    stack: ["Planejamento de produto", "IA generativa", "Lean Canvas", "MoSCoW", "Roadmap", "Matriz de riscos", "HTML", "CSS", "GitHub Pages"],
+    tags: ["IA"],
+    links: [
+      { href: "https://devrafcks.github.io/entrega-produto-ia/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/entrega-produto-ia", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/insightdesk-02-lean-canvas.webp", "Lean Canvas do InsightDesk, com a visão do produto em uma página"),
+      laptop("/images/projects/insightdesk-03-roadmap.webp", "Roadmap visual do InsightDesk, com 3 fases em 16 semanas"),
+      laptop("/images/projects/insightdesk-04-riscos.webp", "Matriz de riscos do InsightDesk, com 6 riscos e 6 donos"),
+      laptop("/images/projects/insightdesk-01-inicio.webp", "Página inicial do InsightDesk, com os links para os quadros e os documentos"),
+    ],
+  },
+  {
     id: "unicorp",
     title: "Unicorp",
     summary:
@@ -962,6 +987,29 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "econverse",
+    title: "Econverse",
+    summary:
+      "Teste técnico de um processo seletivo para Desenvolvedor Front-End: uma vitrine de produtos da Econverse que consome uma API externa, com abas de categoria, carrossel e modal de detalhes com controle de quantidade.",
+    points: [
+      "O teste pedia uma vitrine fiel ao layout da Econverse, buscando os produtos numa API externa. Fiz em React com TypeScript e Vite, com a estilização em Sass.",
+      "Os produtos chegam pela API com Axios, e a resposta é validada com Zod antes de chegar à tela. O TanStack Query cuida das requisições e guarda os dados em cache por 5 minutos.",
+      "A vitrine \"Produtos relacionados\" tem abas de categoria e carrossel. Ao clicar em um produto, abre um modal com foto, preço, descrição, controle de quantidade e o botão de comprar.",
+      "O layout é responsivo e a página cuida da acessibilidade, com ARIA, navegação por teclado e HTML semântico.",
+    ],
+    stack: ["React 19", "TypeScript", "Vite", "Sass", "TanStack Query", "Zod", "Axios", "Vercel"],
+    tags: ["E-commerce", "Sites"],
+    links: [
+      { href: "https://econverse-rafael.vercel.app/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/teste-front-end", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/econverse-01-inicio.webp", "Página inicial da vitrine Econverse, com o banner de Black Friday e as categorias"),
+      laptop("/images/projects/econverse-02-vitrine.webp", "Vitrine de produtos relacionados, com os cards de celulares, preços e parcelamento"),
+      laptop("/images/projects/econverse-03-modal.webp", "Modal com os detalhes do produto, controle de quantidade e botão de comprar"),
+    ],
+  },
+  {
     id: "seeb",
     title: "SeeB",
     summary:
@@ -985,6 +1033,32 @@ export const projects: Project[] = [
       laptop("/images/projects/seeb-recursos.webp", "Recursos do SeeB"),
       laptop("/images/projects/seeb-docs-d.webp", "Documentação pública do SeeB"),
       laptop("/images/projects/seeb-docs-d-2.webp", "Trecho da documentação do SeeB"),
+    ],
+  },
+  {
+    id: "domlayers-3d",
+    title: "DOMLayers 3D",
+    summary:
+      "Extensão para Chrome e Firefox que abre qualquer página em camadas 3D, encontra problemas de z-index, explica por que um elemento fica atrás de outro e testa o conserto de CSS na própria página.",
+    points: [
+      "Você põe z-index: 9999 e o elemento continua atrás. O DOMLayers 3D nasceu para resolver esse tipo de dor: ele abre a página como uma pilha de camadas em 3D e mostra quem está cobrindo quem.",
+      "A extensão acha os defeitos sozinha, como z-index preso dentro de uma caixa, z-index sem efeito e menu cortado por overflow, e explica cada um em uma frase, por exemplo: \"o z-index 9999 de #period-menu só vale dentro de #toolbar\".",
+      "Ela propõe o CSS do conserto e testa na página: aplica, fotografa de novo, confere se funcionou e deixa você copiar ou desfazer. Também avisa dos efeitos colaterais, dizendo quem mais mudaria de lugar.",
+      "No 3D dá para girar, aproximar, olhar de cima ou de lado e filtrar por contexto de empilhamento, com atalhos de teclado. Ao fechar, a extensão some sem deixar rastro.",
+      "Feita com TypeScript, Three.js e WebExtensions, usando WXT, com testes em Vitest e Playwright. Roda 100% local: não faz nenhum pedido de rede e descarta a foto da aba ao fechar. É código aberto, com licença MIT, e tem site próprio com uma demo para testar sem instalar.",
+    ],
+    stack: ["TypeScript", "Three.js", "WebExtensions", "WXT", "Vite", "Vitest", "Playwright", "GitHub Pages"],
+    tags: ["Extensões"],
+    links: [
+      { href: "https://devrafcks.github.io/domlayers-3d-extension/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/domlayers-3d-extension", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/domlayers-3d-01-site.webp", "Página do DOMLayers 3D, com o título \"Seu z-index não funciona. Veja por quê.\""),
+      laptop("/images/projects/domlayers-3d-02-demo.webp", "Demo do DOMLayers 3D com a página aberta em camadas e a lista de 4 problemas encontrados"),
+      laptop("/images/projects/domlayers-3d-03-problema.webp", "Problema de z-index explicado no painel lateral, com o CSS do conserto sugerido"),
+      laptop("/images/projects/domlayers-3d-04-conserto.webp", "Conserto em teste: o menu agora fica na frente dos cartões e o CSS pode ser copiado"),
+      laptop("/images/projects/domlayers-3d-05-lado.webp", "Vista de lado das camadas depois do conserto em teste"),
     ],
   },
   {
@@ -1270,6 +1344,48 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "readflow",
+    title: "ReadFlow",
+    summary:
+      "App móvel para montar a sua lista de leitura: você adiciona livros, marca como lidos e remove os que não quer mais, com os dados salvos no Supabase e atualizados em tempo real.",
+    points: [
+      "O ReadFlow é um app de gerenciamento de leitura feito em React Native com Expo e TypeScript.",
+      "Na tela principal, você digita o nome do livro e adiciona à lista. Cada livro pode ser marcado como lido ou não lido, e os lidos aparecem riscados e em verde. Também dá para remover um livro da lista.",
+      "O backend é o Supabase, que guarda os livros e sincroniza as mudanças em tempo real, mantendo a lista igual entre dispositivos.",
+    ],
+    stack: ["React Native", "Expo", "TypeScript", "Supabase", "React Native Elements"],
+    tags: ["Apps"],
+    links: [
+      { href: "https://github.com/devrafcks/ReadFlow-app", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/readflow-01-lista.webp", "Tela do ReadFlow com a lista de leitura, o campo para adicionar livro e os livros lidos marcados em verde"),
+    ],
+  },
+  {
+    id: "fullstack-spotify",
+    title: "Fullstack Spotify",
+    summary:
+      "Projeto de estudo da Jornada Fullstack: uma simulação do Spotify com artistas e músicas populares, página de cada artista e player, consumindo uma API própria feita com Node.js, Express e MongoDB.",
+    points: [
+      "O objetivo era montar uma aplicação parecida com o Spotify, de ponta a ponta, com front-end, back-end e banco de dados.",
+      "A página inicial mostra os artistas e as músicas populares, com a opção de ver mais. Cada artista tem a própria página, com as músicas mais populares e a duração de cada uma, e há um player para tocar as faixas.",
+      "O front-end é em React com Vite, React Router e Axios. O back-end é uma API própria em Node.js com Express, que busca os artistas e as músicas no MongoDB.",
+    ],
+    stack: ["React 19", "Vite", "React Router", "Axios", "Node.js", "Express", "MongoDB", "Render"],
+    tags: ["Sites", "APIs"],
+    links: [
+      { href: "https://deploy-fullstack-spotify.onrender.com/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/Fullstack-Spotify-", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/fullstack-spotify-01-inicio.webp", "Página inicial do Fullstack Spotify, com artistas e músicas populares"),
+      laptop("/images/projects/fullstack-spotify-02-artistas.webp", "Lista completa de artistas populares"),
+      laptop("/images/projects/fullstack-spotify-03-musicas.webp", "Lista de músicas populares"),
+      laptop("/images/projects/fullstack-spotify-04-artista.webp", "Página do artista Henrique & Juliano, com as músicas populares e o player"),
+    ],
+  },
+  {
     id: "excel-dashboard",
     title: "Dashboard de vendas do Excel",
     summary:
@@ -1410,6 +1526,96 @@ export const projects: Project[] = [
     images: [
       laptop("/images/projects/epic-desktop.webp", "Abertura da landing de Epic: The Musical"),
       phone("/images/projects/epic-mobile.webp", "Landing de Epic: The Musical no celular"),
+    ],
+  },
+  {
+    id: "moviesearch",
+    title: "MovieSearch",
+    summary:
+      "Buscador de filmes que consulta a API do TMDb pelo título e mostra os resultados em cards com pôster, ano e título, com carregamento e aviso quando nada é encontrado.",
+    points: [
+      "O MovieSearch é um projeto de estudo em React com Vite para praticar consumo de API e estados de interface.",
+      "Você digita o título, e a busca traz os filmes do TMDb em uma grade de cards com pôster, ano de lançamento e nome.",
+      "Enquanto os filmes estão sendo buscados, aparece um indicador de carregamento. Se nenhum filme for encontrado, a página avisa.",
+    ],
+    stack: ["React", "Vite", "TMDb API", "CSS", "Google Fonts", "Vercel"],
+    tags: ["Sites"],
+    links: [
+      { href: "https://movie-search-sooty-sigma.vercel.app/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/MovieSearch", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/moviesearch-01-inicio.webp", "Página inicial do MovieSearch, com os filmes em destaque"),
+      laptop("/images/projects/moviesearch-02-busca-duna.webp", "Resultado da busca por Duna, com os pôsteres dos filmes"),
+      laptop("/images/projects/moviesearch-03-busca-batman.webp", "Resultado da busca por Batman"),
+    ],
+  },
+  {
+    id: "dune-landing-page",
+    title: "Duna, landing page",
+    summary:
+      "Landing page do filme Duna, feita com carinho para um universo de que sou muito fã. Apresenta a jornada de Paul Atreides em Arrakis, com trailer, frases do filme e os principais atores e personagens.",
+    points: [
+      "Duna é uma das minhas franquias favoritas, e essa landing page foi um jeito de juntar esse gosto com o estudo de Tailwind CSS.",
+      "A abertura traz \"O Destino de Arrakis\", com o botão para assistir e uma frase de Paul Atreides. Mais abaixo, a página mostra uma paisagem de Arrakis e apresenta os atores e seus personagens, como Timothée Chalamet, Florence Pugh, Jessica Chastain e Zendaya.",
+      "Fiz com HTML, Tailwind CSS e componentes do Flowbite, como cards, botões e modais. A página é responsiva e se adapta a desktop, tablet e celular.",
+    ],
+    stack: ["HTML", "Tailwind CSS", "Flowbite", "GitHub Pages"],
+    tags: ["Landing pages"],
+    links: [
+      { href: "https://devrafcks.github.io/Dune-landing-page/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/Dune-landing-page", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/dune-01-inicio.webp", "Abertura da landing page de Duna, com \"O Destino de Arrakis\" e uma frase de Paul Atreides"),
+      laptop("/images/projects/dune-02-arrakis.webp", "Seção \"Explorando as Dunas de Arrakis\", com a imagem de uma multidão no deserto"),
+      laptop("/images/projects/dune-03-atores.webp", "Seção \"Conheça os atores\", com Timothée Chalamet, Florence Pugh, Jessica Chastain e Zendaya"),
+    ],
+  },
+  {
+    id: "sandman",
+    title: "Sandman, landing page",
+    summary:
+      "Landing page inspirada em Sandman, a série de HQs de Neil Gaiman, com carrossel de imagens, seção sobre os arcos narrativos, abas com as figuras do Sonhar e formulário de contato.",
+    points: [
+      "A página apresenta o universo do Sonhar com um visual escuro e fontes que lembram as HQs.",
+      "O topo tem um carrossel de imagens, e o menu leva às seções Sobre o Reino, Arcos Narrativos, Figuras Oníricas e Contato.",
+      "Em Figuras Oníricas, abas interativas separam Os Perpétuos, Aliados e Inimigos e Habitantes e Artefatos do Sonhar, com perfis de personagens como Morpheus, Desejo, Delírio e Morte.",
+      "Fiz com HTML, CSS e Bootstrap 5, com Bootstrap Icons, e o layout é responsivo.",
+    ],
+    stack: ["HTML", "CSS", "Bootstrap 5", "Bootstrap Icons", "Vercel"],
+    tags: ["Landing pages"],
+    links: [
+      { href: "https://sandman-page.vercel.app", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/Sandman-page", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/sandman-01-carrossel.webp", "Carrossel da landing page de Sandman, com Morpheus diante da lua"),
+      laptop("/images/projects/sandman-02-carrossel-paisagem.webp", "Carrossel da landing page de Sandman, com uma paisagem do Sonhar"),
+      laptop("/images/projects/sandman-03-figuras.webp", "Seção Figuras Oníricas, com as abas de personagens, e o formulário de contato"),
+    ],
+  },
+  {
+    id: "hollow-knight",
+    title: "Hollow Knight, landing page",
+    summary:
+      "Landing page sobre Hollow Knight, com a atmosfera sombria do jogo, seções sobre Hallownest, mapa, galeria de imagens e inscrição para receber notícias.",
+    points: [
+      "A ideia era capturar a essência sombria e mística do universo de Hollow Knight numa página só.",
+      "A abertura convida a embarcar na jornada de Hallownest. Depois vêm a apresentação do jogo, o mapa de Hallownest, a galeria de imagens e uma seção para se inscrever e receber notícias.",
+      "Fiz com HTML e CSS, com menu de navegação para Início, Sobre, Mapa, Galeria e Contato.",
+    ],
+    stack: ["HTML", "CSS", "Vercel"],
+    tags: ["Landing pages"],
+    links: [
+      { href: "https://hollow-knight-landing-page.vercel.app/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/Hollow-Knight---Landing-page", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/hollow-knight-01-inicio.webp", "Abertura da landing page de Hollow Knight, com \"Embarque na jornada de Hallownest\""),
+      laptop("/images/projects/hollow-knight-02-sobre.webp", "Seções sobre o jogo e o mapa de Hallownest"),
+      laptop("/images/projects/hollow-knight-03-galeria.webp", "Galeria de imagens de Hollow Knight"),
+      laptop("/images/projects/hollow-knight-04-noticias.webp", "Galeria e seção de inscrição para receber notícias de Hallownest"),
     ],
   },
   {

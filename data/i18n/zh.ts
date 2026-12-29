@@ -200,6 +200,23 @@ export const zh: ContentText = {
         "前端是 React 19 加 PixiJS，本地服务器用 Hono 和 SSE 实现实时更新。所有画面都用代码绘制。它只在 localhost 运行，没有遥测，也可以用 Docker 启动。截图来自演示模式，使用示例数据。这是一个采用 MIT 许可证的个人开源项目。",
       ],
     },
+    insightdesk: {
+      summary:
+        "大学“项目管理基础”课程的案例研究：规划一款生成式 AI 数字产品，它读取客户服务对话并指出最重要的主题，包含 Lean Canvas、路线图和风险矩阵。",
+      points: [
+        "任务是为一个拥有数千个客服工单、聊天和邮件，却无法为关键主题排优先级、也无法快速制定行动计划的客户，规划一款生成式 AI 产品，而不是把它开发出来。",
+        "提出的方案是 InsightDesk：每周团队把客服对话以 CSV 发送，就会按优先级收到最重要的主题，每个主题附带 3 个真实示例和一条建议行动。AI 负责建议，由人来决定。",
+        "规划遵循管理者的决策路径：在 Lean Canvas 中梳理问题和价值，用 MoSCoW 确定 MVP 范围，制定带决策关口的 16 周 3 阶段路线图，从探索到持续优化的生命周期，以及带有缓解措施、应急方案和负责人的项目与 AI 风险矩阵。",
+        "核心决定是在开发之前用真实数据验证 AI 的质量，因为最大的风险不是开发产品，而是 AI 不够可靠，团队无法据此采取行动。",
+        "这些看板与理论文档和 MVP 文档一起发布在 GitHub Pages 网站上。所有数字都是规划阶段的估计，不是实测结果。",
+      ],
+      alts: [
+        "InsightDesk 的 Lean Canvas，以及一页纸的产品愿景",
+        "InsightDesk 的可视化路线图，16 周 3 个阶段",
+        "InsightDesk 的风险矩阵，包含 6 个风险和 6 位负责人",
+        "InsightDesk 首页，带有指向看板和文档的链接",
+      ],
+    },
     "unicorp": {
       summary:
         "圣保罗一所健康领域课程学校的网站，包含 29 门课程、实习、学员评价、校区和预报名。该项目仅为学习目的而开发：它不是 Unicorp 的官方网站，也没有任何商业用途。所有图像权利完全归学校（Unicorp）所有。",
@@ -342,6 +359,21 @@ export const zh: ContentText = {
         "顾客在网站上追踪订单，并通过 WhatsApp 与店铺沟通。商店也可以作为应用安装到手机上。商店的想法是我提出的，其余也都由我完成：原型、产品、全栈开发和基础设施。",
       ],
     },
+    econverse: {
+      summary:
+        "前端开发岗位招聘流程中的技术测试：一个从外部 API 获取商品的 Econverse 商品展示页，带有分类标签、轮播，以及可以调整数量的详情弹窗。",
+      points: [
+        "测试要求做一个忠实于 Econverse 布局的展示页，并从外部 API 获取商品。我用 React、TypeScript 和 Vite 开发，样式用 Sass。",
+        "商品通过 Axios 从 API 获取，响应在显示到页面之前会用 Zod 校验。TanStack Query 负责请求，并把数据缓存 5 分钟。",
+        "“Produtos relacionados”展示区有分类标签和轮播。点击商品会打开弹窗，显示图片、价格、描述、数量调整和购买按钮。",
+        "布局是响应式的，页面也注重无障碍，使用了 ARIA、键盘导航和语义化 HTML。",
+      ],
+      alts: [
+        "Econverse 展示页首页，有黑色星期五横幅和分类",
+        "相关商品展示区，有手机卡片、价格和分期信息",
+        "显示商品详情、数量调整和购买按钮的弹窗",
+      ],
+    },
     seeb: {
       summary: "在毕业设计中创建的开源无障碍组件和浏览器扩展。只需一行脚本，任何网站都能获得对比度、色盲滤镜、语音朗读等功能，且不收集任何数据。",
       points: [
@@ -350,6 +382,24 @@ export const zh: ContentText = {
         "组件通过 Cloudflare Pages 的 CDN 分发，每次改进都能立即到达现有用户。公开文档展示了如何在纯 HTML、Vite、Vue、Angular 和 Next.js（App Router）中集成，包括我自己在 Next.js 项目中嵌入组件时解决的 SSR 和水合细节。",
         "扩展使用 Manifest V3，只申请 storage 和 activeTab 权限，已上架 Chrome 应用商店。不收集任何数据：偏好设置保存在浏览器本地。",
         "如今 SeeB 已集成在我的项目中，例如 Carretel、Xerox Manager、Somnus、Giz、Velory、Excel 看板、Agência Voxx 和 Cresce+ Futuro 官网。我在 ETEC Parque Belém 的毕业设计中负责技术部分，并继续在 GitHub 上作为开放项目维护。",
+      ],
+    },
+    "domlayers-3d": {
+      summary:
+        "适用于 Chrome 和 Firefox 的扩展程序。它把任意页面以 3D 图层的形式打开，找出 z-index 问题，解释某个元素为什么会被另一个元素挡住，并直接在页面上测试 CSS 修复方案。",
+      points: [
+        "设置了 z-index: 9999，元素却还是在后面。DOMLayers 3D 就是为了解决这类问题而做的：它把页面打开成一叠 3D 图层，显示谁盖住了谁。",
+        "扩展会自动找出问题，比如被困在某个容器里的 z-index、不起作用的 z-index，以及被 overflow 裁掉的菜单，并用一句话解释每个问题，例如：“#period-menu 的 z-index 9999 只在 #toolbar 内部生效”。",
+        "它会提出修复用的 CSS 并在页面上测试：先应用，再重新截图，检查是否生效，然后让你复制或撤销。它还会提示副作用，说明还有哪些元素会改变位置。",
+        "在 3D 视图里可以旋转、缩放、从上方或侧面查看，并按层叠上下文筛选，还支持键盘快捷键。关闭后，扩展会消失，不留任何痕迹。",
+        "使用 TypeScript、Three.js 和 WebExtensions，基于 WXT 开发，测试用 Vitest 和 Playwright。完全在本地运行：不发出任何网络请求，关闭时会丢弃标签页截图。采用 MIT 许可证开源，并有自己的网站，提供无需安装即可试用的演示。",
+      ],
+      alts: [
+        "DOMLayers 3D 网站，标题为“你的 z-index 不起作用？看看原因”",
+        "DOMLayers 3D 演示，页面以图层形式打开，并列出发现的 4 个问题",
+        "侧边面板中解释的 z-index 问题，以及建议的修复 CSS",
+        "正在测试修复：菜单现在显示在卡片前面，可以复制 CSS",
+        "测试修复后图层的侧面视图",
       ],
     },
     giz: {
@@ -495,6 +545,33 @@ export const zh: ContentText = {
         "API 也是我写的：Node.js 加 Express、MongoDB 加 Mongoose、bcrypt 加密密码、15 天有效的 JWT 登录，图片存放在 Cloudinary。信息流分页，头像由 DiceBear 生成，并用定时任务保持服务器唤醒。",
       ],
     },
+    readflow: {
+      summary:
+        "用来建立阅读清单的移动应用：你可以添加书籍、标记为已读，并删除不再需要的书，数据保存在 Supabase 中并实时更新。",
+      points: [
+        "ReadFlow 是用 React Native、Expo 和 TypeScript 开发的阅读管理应用。",
+        "在主界面输入书名并添加到清单。每本书都可以标记为已读或未读，已读的书会显示删除线并变成绿色。也可以从清单中删除一本书。",
+        "后端是 Supabase，它保存书籍并实时同步更改，让不同设备上的清单保持一致。",
+      ],
+      alts: [
+        "ReadFlow 界面，有阅读清单、添加书籍的输入框，以及用绿色标记的已读书籍",
+      ],
+    },
+    "fullstack-spotify": {
+      summary:
+        "Jornada Fullstack 课程的学习项目：一个模拟 Spotify 的应用，有热门艺人和歌曲、每位艺人的页面和播放器，使用用 Node.js、Express 和 MongoDB 自建的 API。",
+      points: [
+        "目标是从前端、后端到数据库，完整做一个类似 Spotify 的应用。",
+        "首页展示热门艺人和歌曲，并可以查看更多。每位艺人都有自己的页面，显示最热门的歌曲和每首歌的时长，还有播放器可以播放曲目。",
+        "前端使用 React、Vite、React Router 和 Axios。后端是用 Node.js 和 Express 自建的 API，从 MongoDB 读取艺人和歌曲。",
+      ],
+      alts: [
+        "Fullstack Spotify 首页，有热门艺人和歌曲",
+        "热门艺人完整列表",
+        "热门歌曲列表",
+        "Henrique & Juliano 艺人页面，有热门歌曲和播放器",
+      ],
+    },
     "excel-dashboard": {
       title: "Excel 销售看板",
       summary: "技术测试：上传一份销售表格，应用会清洗数据并生成包含指标、四张图表、筛选和完整表格的看板，全部在浏览器中完成。",
@@ -554,6 +631,64 @@ export const zh: ContentText = {
         "一个个人项目，用来在长页面上练习动画和视觉叙事。",
         "布局使用 Flexbox、Grid 和颜色变量，主断点为 768px。",
         "GSAP 3 配合 ScrollTrigger 负责进场和滚动效果。专辑通过 Spotify 嵌入，图标来自 Font Awesome 和 Material Symbols。",
+      ],
+    },
+    moviesearch: {
+      summary:
+        "电影搜索工具，按片名查询 TMDb API，并以带海报、年份和片名的卡片显示结果，有加载提示，找不到结果时也会给出提示。",
+      points: [
+        "MovieSearch 是用 React 和 Vite 做的学习项目，用来练习调用 API 和处理界面状态。",
+        "输入片名后，搜索会以卡片网格显示 TMDb 的电影，卡片上有海报、上映年份和名称。",
+        "查找电影时会显示加载提示。如果没有找到电影，页面会给出提示。",
+      ],
+      alts: [
+        "MovieSearch 首页，展示精选电影",
+        "搜索 Duna 的结果，显示电影海报",
+        "搜索 Batman 的结果",
+      ],
+    },
+    "dune-landing-page": {
+      summary:
+        "电影《沙丘》的落地页，为我非常喜爱的这个宇宙用心制作。页面介绍保罗·厄崔迪在厄拉科斯的旅程，包含预告片、电影台词以及主要演员和角色。",
+      points: [
+        "《沙丘》是我最喜欢的系列之一，这个落地页让我把这份热爱和 Tailwind CSS 的学习结合在一起。",
+        "开头是“O Destino de Arrakis”，有观看按钮和保罗·厄崔迪的一句台词。往下，页面展示厄拉科斯的风景，并介绍演员和他们饰演的角色，比如提莫西·柴勒梅德、弗洛伦丝·皮尤、杰西卡·查斯坦和赞达亚。",
+        "我用 HTML、Tailwind CSS 和 Flowbite 的组件制作，比如卡片、按钮和弹窗。页面是响应式的，能适配电脑、平板和手机。",
+      ],
+      alts: [
+        "《沙丘》落地页开头，有“O Destino de Arrakis”和保罗·厄崔迪的台词",
+        "“Explorando as Dunas de Arrakis”部分，有沙漠中人群的图片",
+        "“Conheça os atores”部分，有提莫西·柴勒梅德、弗洛伦丝·皮尤、杰西卡·查斯坦和赞达亚",
+      ],
+    },
+    sandman: {
+      summary:
+        "灵感来自尼尔·盖曼漫画系列《睡魔》的落地页，有图片轮播、故事篇章介绍、展示梦境世界人物的标签页和联系表单。",
+      points: [
+        "页面以深色风格和让人联想到漫画的字体，介绍梦境世界。",
+        "顶部有图片轮播，菜单可以前往 Sobre o Reino、Arcos Narrativos、Figuras Oníricas 和 Contato 几个部分。",
+        "在 Figuras Oníricas 中，交互式标签页分为 Os Perpétuos、Aliados e Inimigos 和 Habitantes e Artefatos do Sonhar，介绍墨菲斯、欲望、谵妄和死亡等角色。",
+        "我用 HTML、CSS 和 Bootstrap 5 制作，使用了 Bootstrap Icons，布局是响应式的。",
+      ],
+      alts: [
+        "《睡魔》落地页轮播，墨菲斯站在月亮前",
+        "《睡魔》落地页轮播，展示梦境世界的风景",
+        "Figuras Oníricas 部分，有角色标签页和联系表单",
+      ],
+    },
+    "hollow-knight": {
+      summary:
+        "关于 Hollow Knight 的落地页，呈现游戏的黑暗氛围，包含圣巢介绍、地图、图片画廊和接收新闻的订阅栏。",
+      points: [
+        "目标是在一个页面里呈现 Hollow Knight 世界黑暗而神秘的气质。",
+        "开头邀请你踏上圣巢之旅。之后依次是游戏介绍、圣巢地图、图片画廊，以及订阅接收新闻的部分。",
+        "我用 HTML 和 CSS 制作，导航菜单包含 Início、Sobre、Mapa、Galeria 和 Contato。",
+      ],
+      alts: [
+        "Hollow Knight 落地页开头，有“Embarque na jornada de Hallownest”",
+        "关于游戏和圣巢地图的部分",
+        "Hollow Knight 图片画廊",
+        "画廊和接收圣巢新闻的订阅部分",
       ],
     },
     velory: {

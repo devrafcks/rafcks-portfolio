@@ -483,6 +483,23 @@ export const en: ContentText = {
         "Ship's log, with the day's summary",
       ],
     },
+    insightdesk: {
+      summary:
+        "College case study, from the Project Management Fundamentals course: the planning of a digital product with generative AI that reads customer support conversations and points out the most important topics, with a Lean Canvas, a roadmap and a risk matrix.",
+      points: [
+        "The challenge was to plan, not to code, a generative AI product for a client that has thousands of support tickets, chats and e-mails and cannot prioritize the critical topics or put together action plans quickly.",
+        "The proposal is InsightDesk: every week the team sends the support conversations as a CSV and gets back the most important topics, in order of priority, with 3 real examples and a suggested action for each one. The AI suggests and the person decides.",
+        "The planning follows a manager's decision path: problem and value in the Lean Canvas, MVP scope cut with MoSCoW prioritization, a roadmap of 3 phases over 16 weeks with decision gates, a lifecycle from discovery to evolution, and a matrix of project and AI risks, with mitigation, contingency and owner.",
+        "The central decision was to validate the AI quality with real data before building, because the biggest risk is not coding the product, but the AI not being reliable enough for the team to act on it.",
+        "The boards were published on a GitHub Pages site, together with the theoretical document and the MVP document. All numbers are planning estimates, not measured results.",
+      ],
+      alts: [
+        "InsightDesk Lean Canvas, with the product vision on one page",
+        "InsightDesk visual roadmap, with 3 phases over 16 weeks",
+        "InsightDesk risk matrix, with 6 risks and 6 owners",
+        "InsightDesk home page, with links to the boards and documents",
+      ],
+    },
     "unicorp": {
       summary:
         "Website for a school of health courses in São Paulo, with the 29 courses, the internship, testimonials, locations and pre-enrollment. A project developed for study purposes only: it is not the official Unicorp website and had no commercial purpose. All image rights belong entirely to the school (Unicorp).",
@@ -773,6 +790,21 @@ export const en: ContentText = {
         "Another Jotape Relógios screen on a phone",
       ],
     },
+    econverse: {
+      summary:
+        "Technical test from a hiring process for a Front-End Developer role: an Econverse product showcase that consumes an external API, with category tabs, a carousel and a details modal with quantity control.",
+      points: [
+        "The test asked for a showcase faithful to the Econverse layout, fetching the products from an external API. I built it in React with TypeScript and Vite, styled with Sass.",
+        "The products come from the API through Axios, and the response is validated with Zod before it reaches the screen. TanStack Query handles the requests and caches the data for 5 minutes.",
+        "The \"Produtos relacionados\" showcase has category tabs and a carousel. Clicking a product opens a modal with photo, price, description, quantity control and the buy button.",
+        "The layout is responsive, and the page takes care of accessibility with ARIA, keyboard navigation and semantic HTML.",
+      ],
+      alts: [
+        "Econverse showcase home page, with the Black Friday banner and the categories",
+        "Related products showcase, with phone cards, prices and installments",
+        "Modal with the product details, quantity control and buy button",
+      ],
+    },
     seeb: {
       summary:
         "Open source accessibility widget and extension, created in my final school project. With one line of script, any site gets contrast, color blindness filters, a voice reader and more, without collecting data.",
@@ -788,6 +820,24 @@ export const en: ContentText = {
         "SeeB features",
         "SeeB public documentation",
         "Section of the SeeB documentation",
+      ],
+    },
+    "domlayers-3d": {
+      summary:
+        "Extension for Chrome and Firefox that opens any page as 3D layers, finds z-index problems, explains why one element sits behind another and tests the CSS fix right on the page.",
+      points: [
+        "You set z-index: 9999 and the element is still behind. DOMLayers 3D was built to solve exactly that: it opens the page as a stack of 3D layers and shows what is covering what.",
+        "The extension finds the bugs on its own, such as a z-index trapped inside a box, a z-index with no effect and a menu cut off by overflow, and explains each one in a sentence, for example: \"the z-index 9999 of #period-menu only applies inside #toolbar\".",
+        "It suggests the CSS fix and tests it on the page: it applies the fix, takes a new snapshot, checks whether it worked and lets you copy or undo it. It also warns about side effects, saying what else would change place.",
+        "In 3D you can rotate, zoom, look from above or from the side and filter by stacking context, with keyboard shortcuts. When you close it, the extension disappears without leaving a trace.",
+        "Built with TypeScript, Three.js and WebExtensions, using WXT, with tests in Vitest and Playwright. It runs 100% locally: it makes no network requests and discards the tab snapshot when closed. It is open source under the MIT license and has its own site with a demo you can try without installing.",
+      ],
+      alts: [
+        "DOMLayers 3D site, with the title \"Your z-index doesn't work. See why.\"",
+        "DOMLayers 3D demo with the page opened as layers and the list of 4 problems found",
+        "Z-index problem explained in the side panel, with the suggested fix CSS",
+        "Fix being tested: the menu now sits in front of the cards and the CSS can be copied",
+        "Side view of the layers after the fix being tested",
       ],
     },
     giz: {
@@ -979,6 +1029,33 @@ export const en: ContentText = {
         "Mapinion new recommendation screen",
       ],
     },
+    readflow: {
+      summary:
+        "Mobile app to build your reading list: you add books, mark them as read and remove the ones you no longer want, with the data saved in Supabase and updated in real time.",
+      points: [
+        "ReadFlow is a reading management app built with React Native, Expo and TypeScript.",
+        "On the main screen, you type the book name and add it to the list. Each book can be marked as read or unread, and read books appear crossed out and in green. You can also remove a book from the list.",
+        "The backend is Supabase, which stores the books and syncs changes in real time, keeping the list the same across devices.",
+      ],
+      alts: [
+        "ReadFlow screen with the reading list, the field to add a book and read books marked in green",
+      ],
+    },
+    "fullstack-spotify": {
+      summary:
+        "Study project from the Jornada Fullstack course: a Spotify simulation with popular artists and songs, a page for each artist and a player, consuming its own API built with Node.js, Express and MongoDB.",
+      points: [
+        "The goal was to build an app similar to Spotify, end to end, with front end, back end and database.",
+        "The home page shows popular artists and songs, with an option to see more. Each artist has its own page, with the most popular songs and the length of each one, and there is a player to play the tracks.",
+        "The front end uses React with Vite, React Router and Axios. The back end is its own API in Node.js with Express, which fetches artists and songs from MongoDB.",
+      ],
+      alts: [
+        "Fullstack Spotify home page, with popular artists and songs",
+        "Full list of popular artists",
+        "List of popular songs",
+        "Henrique & Juliano artist page, with popular songs and the player",
+      ],
+    },
     "excel-dashboard": {
       title: "Excel sales dashboard",
       summary:
@@ -1071,6 +1148,64 @@ export const en: ContentText = {
       alts: [
         "Opening of the Epic: The Musical landing page",
         "Epic: The Musical landing page on a phone",
+      ],
+    },
+    moviesearch: {
+      summary:
+        "Movie search that queries the TMDb API by title and shows the results as cards with poster, year and title, with a loading state and a message when nothing is found.",
+      points: [
+        "MovieSearch is a study project in React with Vite to practice consuming an API and handling interface states.",
+        "You type the title, and the search brings the movies from TMDb in a grid of cards with poster, release year and name.",
+        "While the movies are being fetched, a loading indicator appears. If no movie is found, the page says so.",
+      ],
+      alts: [
+        "MovieSearch home page, with featured movies",
+        "Search results for Duna, with the movie posters",
+        "Search results for Batman",
+      ],
+    },
+    "dune-landing-page": {
+      summary:
+        "Landing page for the movie Dune, made with care for a universe I am a big fan of. It presents Paul Atreides' journey on Arrakis, with a trailer, quotes from the movie and the main actors and characters.",
+      points: [
+        "Dune is one of my favorite franchises, and this landing page was a way to combine that passion with studying Tailwind CSS.",
+        "The opening shows \"O Destino de Arrakis\", with the watch button and a quote from Paul Atreides. Further down, the page shows an Arrakis landscape and introduces the actors and their characters, such as Timothée Chalamet, Florence Pugh, Jessica Chastain and Zendaya.",
+        "I built it with HTML, Tailwind CSS and Flowbite components, such as cards, buttons and modals. The page is responsive and adapts to desktop, tablet and phone.",
+      ],
+      alts: [
+        "Dune landing page opening, with \"O Destino de Arrakis\" and a quote from Paul Atreides",
+        "\"Explorando as Dunas de Arrakis\" section, with the image of a crowd in the desert",
+        "\"Conheça os atores\" section, with Timothée Chalamet, Florence Pugh, Jessica Chastain and Zendaya",
+      ],
+    },
+    sandman: {
+      summary:
+        "Landing page inspired by Sandman, Neil Gaiman's comic series, with an image carousel, a section about the story arcs, tabs with the figures of the Dreaming and a contact form.",
+      points: [
+        "The page presents the Dreaming universe with a dark look and fonts that recall the comics.",
+        "The top has an image carousel, and the menu leads to the Sobre o Reino, Arcos Narrativos, Figuras Oníricas and Contato sections.",
+        "In Figuras Oníricas, interactive tabs separate Os Perpétuos, Aliados e Inimigos and Habitantes e Artefatos do Sonhar, with profiles of characters such as Morpheus, Desire, Delirium and Death.",
+        "I built it with HTML, CSS and Bootstrap 5, with Bootstrap Icons, and the layout is responsive.",
+      ],
+      alts: [
+        "Sandman landing page carousel, with Morpheus in front of the moon",
+        "Sandman landing page carousel, with a landscape of the Dreaming",
+        "Figuras Oníricas section, with the character tabs, and the contact form",
+      ],
+    },
+    "hollow-knight": {
+      summary:
+        "Landing page about Hollow Knight, with the game's dark atmosphere, sections about Hallownest, a map, an image gallery and a sign-up to receive news.",
+      points: [
+        "The idea was to capture the dark and mystical essence of the Hollow Knight universe on a single page.",
+        "The opening invites you to embark on the journey of Hallownest. Then come the game introduction, the Hallownest map, the image gallery and a section to sign up and receive news.",
+        "I built it with HTML and CSS, with a navigation menu for Início, Sobre, Mapa, Galeria and Contato.",
+      ],
+      alts: [
+        "Hollow Knight landing page opening, with \"Embarque na jornada de Hallownest\"",
+        "Sections about the game and the Hallownest map",
+        "Hollow Knight image gallery",
+        "Gallery and sign-up section to receive news from Hallownest",
       ],
     },
     velory: {

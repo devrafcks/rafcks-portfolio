@@ -203,6 +203,23 @@ export const nl: ContentText = {
         "De frontend is React 19 met PixiJS, en de lokale server gebruikt Hono met SSE voor realtime. Alle illustraties zijn in code getekend. Het draait alleen op localhost, zonder telemetrie, en kan met Docker worden gestart. De screenshots komen uit de demomodus, met voorbeeldgegevens. Het is een persoonlijk opensourceproject, met MIT-licentie.",
       ],
     },
+    insightdesk: {
+      summary:
+        "Casestudy van de opleiding, uit het vak Grondbeginselen van projectmanagement: de planning van een digitaal product met generatieve AI dat klantenservicegesprekken leest en de belangrijkste thema's aanwijst, met Lean Canvas, roadmap en risicomatrix.",
+      points: [
+        "De opdracht was om een product met generatieve AI te plannen, niet te programmeren, voor een klant met duizenden supporttickets, chats en e-mails die de kritieke thema's niet kan prioriteren en geen snelle actieplannen kan maken.",
+        "Het voorstel is InsightDesk: elke week stuurt het team de servicegesprekken als CSV en krijgt het de belangrijkste thema's terug, op volgorde van prioriteit, met 3 echte voorbeelden en een voorgestelde actie voor elk thema. De AI stelt voor en de mens beslist.",
+        "De planning volgt het beslissingspad van een manager: probleem en waarde in het Lean Canvas, afbakening van de MVP met MoSCoW-prioritering, een roadmap van 3 fasen in 16 weken met beslismomenten, een levenscyclus van ontdekking tot doorontwikkeling en een matrix van project- en AI-risico's, met mitigatie, noodplan en verantwoordelijke.",
+        "De centrale beslissing was om de kwaliteit van de AI met echte data te valideren voordat er gebouwd wordt, omdat het grootste risico niet het programmeren is, maar dat de AI niet betrouwbaar genoeg is om het team erop te laten handelen.",
+        "De borden zijn gepubliceerd op een GitHub Pages-site, samen met het theoretische document en het MVP-document. Alle cijfers zijn planningsschattingen, geen gemeten resultaten.",
+      ],
+      alts: [
+        "Lean Canvas van InsightDesk, met de productvisie op één pagina",
+        "Visuele roadmap van InsightDesk, met 3 fasen in 16 weken",
+        "Risicomatrix van InsightDesk, met 6 risico's en 6 verantwoordelijken",
+        "Startpagina van InsightDesk, met links naar de borden en documenten",
+      ],
+    },
     "unicorp": {
       summary:
         "Website van een school voor opleidingen in de gezondheidszorg in São Paulo, met de 29 opleidingen, de stage, ervaringen, vestigingen en de voorinschrijving. Project dat alleen voor studiedoeleinden is ontwikkeld: het is niet de officiële website van Unicorp en had geen commercieel doel. Alle beeldrechten behoren volledig toe aan de school (Unicorp).",
@@ -345,6 +362,21 @@ export const nl: ContentText = {
         "Klanten volgen hun bestelling op de site en praten met de winkel via WhatsApp. De winkel kan ook als app op de telefoon worden geïnstalleerd. Het idee voor de winkel kwam van mij, en de rest deed ik ook: prototype, product, full stack ontwikkeling en infrastructuur.",
       ],
     },
+    econverse: {
+      summary:
+        "Technische test uit een sollicitatieprocedure voor een front-endontwikkelaar: een productetalage van Econverse die een externe API gebruikt, met categorietabs, carrousel en detailvenster met aantalknoppen.",
+      points: [
+        "De test vroeg om een etalage die trouw blijft aan de lay-out van Econverse en de producten uit een externe API haalt. Ik heb hem gebouwd in React met TypeScript en Vite, met styling in Sass.",
+        "De producten komen via Axios uit de API, en het antwoord wordt met Zod gevalideerd voordat het op het scherm komt. TanStack Query verzorgt de verzoeken en bewaart de data 5 minuten in de cache.",
+        "De etalage \"Produtos relacionados\" heeft categorietabs en een carrousel. Een klik op een product opent een venster met foto, prijs, beschrijving, aantalknoppen en de koopknop.",
+        "De lay-out is responsief en de pagina let op toegankelijkheid, met ARIA, toetsenbordnavigatie en semantische HTML.",
+      ],
+      alts: [
+        "Startpagina van de Econverse-etalage, met de Black Friday-banner en de categorieën",
+        "Etalage met gerelateerde producten, met telefoonkaarten, prijzen en termijnen",
+        "Venster met productdetails, aantalknoppen en koopknop",
+      ],
+    },
     seeb: {
       summary: "Open source toegankelijkheidswidget en -extensie, gemaakt in mijn afstudeerproject. Met één regel script krijgt elke site contrast, kleurenblindheidsfilters, een voorleesfunctie en meer, zonder gegevens te verzamelen.",
       points: [
@@ -353,6 +385,24 @@ export const nl: ContentText = {
         "De widget wordt via een CDN op Cloudflare Pages geleverd, dus elke verbetering bereikt bestaande gebruikers meteen. De openbare documentatie laat zien hoe je hem integreert in puur HTML, Vite, Vue, Angular en Next.js met App Router, inclusief de SSR- en hydratiedetails die ik zelf oploste bij het insluiten in Next.js-projecten.",
         "De extensie gebruikt Manifest V3, vraagt alleen de rechten storage en activeTab en staat in de Chrome Web Store. Er wordt niets verzameld: voorkeuren blijven in de browser.",
         "Vandaag zit SeeB in mijn projecten, zoals Carretel, Xerox Manager, Somnus, Giz, Velory, het Excel-dashboard, Agência Voxx en de bedrijfswebsite van Cresce+ Futuro. Ik deed het technische deel van het afstudeerproject aan ETEC Parque Belém en onderhoud het nog steeds als open project op GitHub.",
+      ],
+    },
+    "domlayers-3d": {
+      summary:
+        "Extensie voor Chrome en Firefox die elke pagina als 3D-lagen opent, z-index-problemen vindt, uitlegt waarom een element achter een ander ligt en de CSS-oplossing direct op de pagina test.",
+      points: [
+        "Je zet z-index: 9999 en het element ligt nog steeds achteraan. DOMLayers 3D is gemaakt om precies dat op te lossen: het opent de pagina als een stapel 3D-lagen en laat zien wat wat bedekt.",
+        "De extensie vindt de fouten zelf, zoals een z-index die in een box vastzit, een z-index zonder effect en een menu dat door overflow wordt afgesneden, en legt elke fout in één zin uit, bijvoorbeeld: \"de z-index 9999 van #period-menu geldt alleen binnen #toolbar\".",
+        "Ze stelt de CSS voor de oplossing voor en test die op de pagina: ze past hem toe, maakt een nieuwe schermafbeelding, controleert of het werkte en laat je de CSS kopiëren of ongedaan maken. Ze waarschuwt ook voor bijwerkingen en zegt wat er nog meer van plek zou veranderen.",
+        "In 3D kun je draaien, inzoomen, van boven of van opzij kijken en filteren op stapelcontext, met sneltoetsen. Bij het sluiten verdwijnt de extensie zonder sporen achter te laten.",
+        "Gebouwd met TypeScript, Three.js en WebExtensions, met WXT, en met tests in Vitest en Playwright. Ze draait 100% lokaal: geen netwerkverzoeken, en de schermafbeelding van het tabblad wordt bij het sluiten weggegooid. Het is open source onder de MIT-licentie en heeft een eigen site met een demo die je zonder installatie kunt proberen.",
+      ],
+      alts: [
+        "Site van DOMLayers 3D, met de titel \"Je z-index werkt niet. Zie waarom.\"",
+        "Demo van DOMLayers 3D met de pagina geopend in lagen en de lijst met 4 gevonden problemen",
+        "Z-index-probleem uitgelegd in het zijpaneel, met de CSS van de voorgestelde oplossing",
+        "Oplossing in test: het menu ligt nu voor de kaarten en de CSS kan worden gekopieerd",
+        "Zijaanzicht van de lagen na de geteste oplossing",
       ],
     },
     giz: {
@@ -498,6 +548,33 @@ export const nl: ContentText = {
         "De API is ook van mij: Node.js met Express, MongoDB met Mongoose, wachtwoorden met bcrypt, inloggen met een JWT van 15 dagen en afbeeldingen op Cloudinary. De feed is gepagineerd, de avatar wordt gemaakt door DiceBear en een cron houdt de server wakker.",
       ],
     },
+    readflow: {
+      summary:
+        "Mobiele app om je leeslijst samen te stellen: je voegt boeken toe, markeert ze als gelezen en verwijdert wat je niet meer wilt, met de data opgeslagen in Supabase en realtime bijgewerkt.",
+      points: [
+        "ReadFlow is een app voor leesbeheer, gemaakt met React Native, Expo en TypeScript.",
+        "Op het hoofdscherm typ je de naam van het boek en voeg je het toe aan de lijst. Elk boek kan als gelezen of ongelezen worden gemarkeerd, en gelezen boeken verschijnen doorgestreept en in het groen. Je kunt een boek ook uit de lijst verwijderen.",
+        "De backend is Supabase, dat de boeken opslaat en wijzigingen realtime synchroniseert, zodat de lijst op alle apparaten gelijk blijft.",
+      ],
+      alts: [
+        "ReadFlow-scherm met de leeslijst, het veld om een boek toe te voegen en gelezen boeken in het groen",
+      ],
+    },
+    "fullstack-spotify": {
+      summary:
+        "Studieproject uit de cursus Jornada Fullstack: een Spotify-simulatie met populaire artiesten en nummers, een pagina per artiest en een speler, die een eigen API gebruikt, gebouwd met Node.js, Express en MongoDB.",
+      points: [
+        "Het doel was een applicatie zoals Spotify van begin tot eind te bouwen, met frontend, backend en database.",
+        "De startpagina toont populaire artiesten en nummers, met de optie om meer te zien. Elke artiest heeft een eigen pagina, met de populairste nummers en de duur van elk nummer, en er is een speler om de nummers af te spelen.",
+        "De frontend gebruikt React met Vite, React Router en Axios. De backend is een eigen API in Node.js met Express, die artiesten en nummers uit MongoDB haalt.",
+      ],
+      alts: [
+        "Startpagina van Fullstack Spotify, met populaire artiesten en nummers",
+        "Volledige lijst met populaire artiesten",
+        "Lijst met populaire nummers",
+        "Pagina van de artiest Henrique & Juliano, met de populaire nummers en de speler",
+      ],
+    },
     "excel-dashboard": {
       title: "Excel-verkoopdashboard",
       summary: "Technische test: je uploadt een verkoopspreadsheet en de app schoont de data op en bouwt een dashboard met kerncijfers, vier grafieken, filters en een volledige tabel, allemaal in de browser.",
@@ -557,6 +634,64 @@ export const nl: ContentText = {
         "Een persoonlijk project om animatie en visuele storytelling op een lange pagina te oefenen.",
         "De layout gebruikt Flexbox, Grid en kleurvariabelen, met het belangrijkste breekpunt op 768px.",
         "GSAP 3 met ScrollTrigger regelt de entrees en scrolleffecten. De albums komen via de Spotify-embed, en de iconen uit Font Awesome en Material Symbols.",
+      ],
+    },
+    moviesearch: {
+      summary:
+        "Filmzoeker die de TMDb-API op titel bevraagt en de resultaten toont als kaarten met poster, jaar en titel, met een laadindicator en een melding als er niets wordt gevonden.",
+      points: [
+        "MovieSearch is een studieproject in React met Vite om te oefenen met het gebruik van een API en interfacetoestanden.",
+        "Je typt de titel, en de zoekopdracht haalt de films van TMDb op in een raster van kaarten met poster, jaar van uitkomst en naam.",
+        "Terwijl de films worden opgehaald, verschijnt een laadindicator. Als er geen film wordt gevonden, meldt de pagina dat.",
+      ],
+      alts: [
+        "Startpagina van MovieSearch, met uitgelichte films",
+        "Zoekresultaat voor Duna, met de filmposters",
+        "Zoekresultaat voor Batman",
+      ],
+    },
+    "dune-landing-page": {
+      summary:
+        "Landingspagina van de film Dune, met liefde gemaakt voor een universum waar ik een grote fan van ben. Ze laat de reis van Paul Atreides op Arrakis zien, met trailer, citaten uit de film en de belangrijkste acteurs en personages.",
+      points: [
+        "Dune is een van mijn favoriete franchises, en deze landingspagina was een manier om die passie te combineren met het leren van Tailwind CSS.",
+        "De opening toont \"O Destino de Arrakis\", met de knop om te kijken en een citaat van Paul Atreides. Verderop laat de pagina een landschap van Arrakis zien en stelt ze de acteurs en hun personages voor, zoals Timothée Chalamet, Florence Pugh, Jessica Chastain en Zendaya.",
+        "Ik heb haar gebouwd met HTML, Tailwind CSS en Flowbite-componenten, zoals kaarten, knoppen en modals. De pagina is responsief en past zich aan desktop, tablet en mobiel aan.",
+      ],
+      alts: [
+        "Opening van de Dune-landingspagina, met \"O Destino de Arrakis\" en een citaat van Paul Atreides",
+        "Sectie \"Explorando as Dunas de Arrakis\", met de afbeelding van een menigte in de woestijn",
+        "Sectie \"Conheça os atores\", met Timothée Chalamet, Florence Pugh, Jessica Chastain en Zendaya",
+      ],
+    },
+    sandman: {
+      summary:
+        "Landingspagina geïnspireerd op Sandman, de stripreeks van Neil Gaiman, met een afbeeldingscarrousel, een sectie over de verhaallijnen, tabs met de figuren van het Droomrijk en een contactformulier.",
+      points: [
+        "De pagina laat het universum van het Droomrijk zien met een donkere uitstraling en lettertypen die aan de strips doen denken.",
+        "Bovenaan staat een afbeeldingscarrousel, en het menu leidt naar de secties Sobre o Reino, Arcos Narrativos, Figuras Oníricas en Contato.",
+        "In Figuras Oníricas scheiden interactieve tabs Os Perpétuos, Aliados e Inimigos en Habitantes e Artefatos do Sonhar, met profielen van personages zoals Morpheus, Desire, Delirium en Death.",
+        "Ik heb haar gebouwd met HTML, CSS en Bootstrap 5, met Bootstrap Icons, en de lay-out is responsief.",
+      ],
+      alts: [
+        "Carrousel van de Sandman-landingspagina, met Morpheus voor de maan",
+        "Carrousel van de Sandman-landingspagina, met een landschap van het Droomrijk",
+        "Sectie Figuras Oníricas, met de personagetabs, en het contactformulier",
+      ],
+    },
+    "hollow-knight": {
+      summary:
+        "Landingspagina over Hollow Knight, met de donkere sfeer van het spel, secties over Hallownest, een kaart, een afbeeldingengalerij en een aanmelding om nieuws te ontvangen.",
+      points: [
+        "Het idee was om de donkere en mystieke essentie van het Hollow Knight-universum op één pagina te vangen.",
+        "De opening nodigt je uit om aan de reis van Hallownest te beginnen. Daarna volgen de introductie van het spel, de kaart van Hallownest, de afbeeldingengalerij en een sectie om je aan te melden voor nieuws.",
+        "Ik heb haar gebouwd met HTML en CSS, met een navigatiemenu voor Início, Sobre, Mapa, Galeria en Contato.",
+      ],
+      alts: [
+        "Opening van de Hollow Knight-landingspagina, met \"Embarque na jornada de Hallownest\"",
+        "Secties over het spel en de kaart van Hallownest",
+        "Afbeeldingengalerij van Hollow Knight",
+        "Galerij en aanmeldsectie om nieuws uit Hallownest te ontvangen",
       ],
     },
     velory: {
