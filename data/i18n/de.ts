@@ -234,15 +234,22 @@ export const de: ContentText = {
         "Ich habe die Website mit Next.js 16, React 19, TypeScript und Tailwind CSS 4 gebaut und auf Vercel veröffentlicht, mit einem Layout für Handy und Computer.",
       ],
     },
-    "ana-clara": {
+    "helena-duarte": {
       summary:
-        "Website für den Privatunterricht von Profª Ana Clara: Portugiesisch, Aufsatz, Englisch und Latein für Kinder, Jugendliche und Erwachsene, online in ganz Brasilien oder vor Ort in São Paulo.",
+        "Website einer fiktiven Lehrerin für Portugiesisch, Aufsatzschreiben, Englisch und Latein, mit animiertem Maskottchen, Tag- und Nachtdesign und Audio in sechs Sprachen.",
       points: [
-        "Profª Ana Clara gibt Privatunterricht in Portugiesisch, Aufsatz, Englisch und Latein, für Kinder, Jugendliche und Erwachsene. Die Website stellt ihre Arbeit vor und führt Besucher zum Kontakt. Der Unterricht findet online in ganz Brasilien oder vor Ort in São Paulo statt.",
-        "Die Seite ist visuell und interaktiv: Illustrationen und Figuren in SVG, das Maskottchen Cachola, ein überspringbarer animierter Einstieg, Nachtmodus, Tonsteuerung und das Barrierefreiheits-Widget SeeB.",
-        "Das Sprachenheft lässt dasselbe Wort in sechs Sprachen mit Audio hören: Portugiesisch, Englisch, Norwegisch, Schwedisch, Latein und Altgriechisch. Das Aufsatzblatt zeigt die Korrektur nach den fünf Kompetenzen des Enem.",
-        "Der Unterrichtsweg erscheint in vier illustrierten Schritten: Ankommen, Zuhören, Machen und Mitnehmen. Beim Kontakt erstellt das Formular die fertige WhatsApp-Nachricht.",
-        "Ich habe die Website mit Next.js App Router und React gebaut, mit Tailwind CSS und CSS Modules, Lucide-Icons und der Bildoptimierung von Next. Das technische SEO umfasst JSON-LD, Open Graph, eine Sitemap und eine eigene 404-Seite. Die Sicherheitsheader umfassen CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy und Permissions-Policy. Die Seite läuft auf Vercel.",
+        "Projekt für akademische Zwecke und zum Lernen. Es ist die Website einer fiktiven Privatlehrerin, Profª Helena Duarte, die Portugiesisch, Aufsatzschreiben, Englisch und Latein unterrichtet.",
+        "Die Seite hat einen animierten Einstieg, in dem das Maskottchen Cachola einen Garten gießt, eine Schaltfläche zum Wechseln zwischen Tag und Nacht, einen Sprachenbereich mit Audioaussprache (Portugiesisch, Englisch, Norwegisch, Schwedisch, Latein und Altgriechisch) und eine Aufsatzkorrektur nach den fünf Kompetenzen des Enem.",
+        "Im Footer ist das Maskottchen auf einem Canvas mit Tausenden von Haaren gezeichnet.",
+        "Das Kontaktformular prüft die Eingaben und zeigt eine Bestätigung an, dient aber nur zur Demonstration und verschickt keine Nachrichten. Die Fotos der Lehrerin sind illustrativ und zeigen eine fiktive Person.",
+      ],
+      alts: [
+        "Startseite von Profª Helena Duarte im Tagdesign, mit einem illustrativen Porträt der Lehrerin und dem Maskottchen Cachola",
+        "Startseite von Profª Helena Duarte im Nachtdesign, mit dunklem Hintergrund und Sternen",
+        "Sprachenbereich mit der Aussprache desselben Wortes in sechs Sprachen",
+        "Aufsatzbereich mit einem nach den fünf Kompetenzen des Enem korrigierten Text",
+        "Bereich über die Lehrerin, der die fiktive Lehrerin vorstellt",
+        "Footer mit dem Maskottchen Cachola, auf einem Canvas mit Tausenden von Haaren gezeichnet",
       ],
     },
     diamond: {

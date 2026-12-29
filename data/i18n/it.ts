@@ -234,15 +234,22 @@ export const it: ContentText = {
         "Ho fatto il sito con Next.js 16, React 19, TypeScript e Tailwind CSS 4, pubblicato su Vercel, con un layout pensato per cellulare e computer.",
       ],
     },
-    "ana-clara": {
+    "helena-duarte": {
       summary:
-        "Sito per le lezioni private della Profª Ana Clara: portoghese, tema, inglese e latino per bambini, adolescenti e adulti, online in tutto il Brasile o in presenza a São Paulo.",
+        "Sito di presentazione di un'insegnante immaginaria di portoghese, scrittura, inglese e latino, con mascotte animata, tema giorno e notte e audio in sei lingue.",
       points: [
-        "La Profª Ana Clara dà lezioni private di portoghese, tema, inglese e latino, per bambini, adolescenti e adulti. Il sito presenta il suo lavoro e porta chi visita fino al contatto. Le lezioni sono online in tutto il Brasile o in presenza a São Paulo.",
-        "La pagina è visiva e interattiva: illustrazioni e personaggi in SVG, la mascotte Cachola, un'apertura animata che si può saltare, modalità notte, controllo del suono e il widget di accessibilità SeeB.",
-        "Il quaderno delle lingue fa ascoltare la stessa parola in sei lingue, con audio: portoghese, inglese, norvegese, svedese, latino e greco antico. Il foglio del tema mostra la correzione secondo le cinque competenze dell'Enem.",
-        "Il percorso della lezione compare in quattro tappe illustrate: Arrivare, Ascoltare, Fare e Portare. Nel contatto, il modulo prepara il messaggio pronto per WhatsApp.",
-        "Ho fatto il sito con Next.js App Router e React, Tailwind CSS e CSS Modules, icone Lucide e l'ottimizzazione delle immagini di Next. La SEO tecnica copre JSON-LD, Open Graph, sitemap e una pagina 404 propria. Gli header di sicurezza includono CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy e Permissions-Policy. Il sito è online su Vercel.",
+        "Progetto realizzato a scopo accademico e di studio. È il sito di un'insegnante privata immaginaria, la Profª Helena Duarte, che dà lezioni di portoghese, scrittura, inglese e latino.",
+        "La pagina ha un'apertura animata in cui la mascotte Cachola annaffia un giardino, un pulsante per passare dal giorno alla notte, una sezione sulle lingue con pronuncia in audio (portoghese, inglese, norvegese, svedese, latino e greco antico) e la correzione dei temi secondo le cinque competenze dell'Enem.",
+        "Nel piè di pagina, la mascotte è disegnata su canvas con migliaia di capelli.",
+        "Il modulo di contatto convalida i dati e mostra la conferma di invio, ma funziona solo come dimostrazione e non invia messaggi. Le foto dell'insegnante sono illustrative e mostrano una persona immaginaria.",
+      ],
+      alts: [
+        "Pagina iniziale della Profª Helena Duarte con il tema giorno, con un ritratto illustrativo dell'insegnante e la mascotte Cachola",
+        "Pagina iniziale della Profª Helena Duarte con il tema notte, con sfondo scuro e stelle",
+        "Sezione lingue, con la pronuncia della stessa parola in sei lingue",
+        "Sezione scrittura, con un testo corretto secondo le cinque competenze dell'Enem",
+        "Sezione chi sono, con la presentazione dell'insegnante immaginaria",
+        "Piè di pagina con la mascotte Cachola disegnata su canvas con migliaia di capelli",
       ],
     },
     diamond: {

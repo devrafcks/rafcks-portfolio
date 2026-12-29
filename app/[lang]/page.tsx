@@ -40,7 +40,7 @@ const bandShots = [
   "unicorp-01-inicio",
   "velory-desktop",
   "gatoterra-01-inicio",
-  "ana-clara-02-hero-noite",
+  "helena-duarte-02-hero-noite",
   "fireflies-of-hope-01-hero",
   "apertou-d",
   "junto-d",

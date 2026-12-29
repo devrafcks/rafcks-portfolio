@@ -234,15 +234,22 @@ export const nl: ContentText = {
         "Ik heb de site gebouwd met Next.js 16, React 19, TypeScript en Tailwind CSS 4, gepubliceerd op Vercel, met een layout voor mobiel en desktop.",
       ],
     },
-    "ana-clara": {
+    "helena-duarte": {
       summary:
-        "Website voor de privélessen van Profª Ana Clara: Portugees, schrijven, Engels en Latijn voor kinderen, tieners en volwassenen, online in heel Brazilië of persoonlijk in São Paulo.",
+        "Presentatiewebsite van een fictieve lerares Portugees, schrijven, Engels en Latijn, met een geanimeerde mascotte, een dag- en nachtthema en audio in zes talen.",
       points: [
-        "Profª Ana Clara geeft privélessen Portugees, schrijven, Engels en Latijn, voor kinderen, tieners en volwassenen. De site stelt haar werk voor en leidt bezoekers naar het contact. De lessen zijn online in heel Brazilië of persoonlijk in São Paulo.",
-        "De pagina is visueel en interactief: illustraties en personages in SVG, de mascotte Cachola, een overslaanbare geanimeerde opening, nachtmodus, geluidsbediening en de toegankelijkheidswidget SeeB.",
-        "Het talenschrift laat hetzelfde woord in zes talen horen, met audio: Portugees, Engels, Noors, Zweeds, Latijn en Oudgrieks. Het schrijfblad toont de correctie volgens de vijf competenties van de Enem.",
-        "Het lespad verschijnt in vier geïllustreerde stappen: Aankomen, Luisteren, Doen en Meenemen. Bij contact maakt het formulier het kant-en-klare WhatsApp-bericht.",
-        "Ik heb de site gebouwd met Next.js App Router en React, Tailwind CSS en CSS Modules, Lucide-iconen en de beeldoptimalisatie van Next. De technische SEO omvat JSON-LD, Open Graph, een sitemap en een eigen 404-pagina. De beveiligingsheaders omvatten CSP, HSTS, X-Frame-Options, nosniff, Referrer-Policy en Permissions-Policy. De site staat online op Vercel.",
+        "Project gemaakt voor academische doeleinden en om te leren. Het is de website van een fictieve privélerares, Profª Helena Duarte, die lesgeeft in Portugees, schrijven, Engels en Latijn.",
+        "De pagina heeft een geanimeerde opening waarin de mascotte Cachola een tuin water geeft, een knop om te wisselen tussen dag en nacht, een talengedeelte met uitspraak in audio (Portugees, Engels, Noors, Zweeds, Latijn en Oudgrieks) en correctie van opstellen volgens de vijf competenties van het Enem.",
+        "In de footer is de mascotte op een canvas getekend met duizenden haren.",
+        "Het contactformulier valideert de gegevens en toont een bevestiging, maar dient alleen als demonstratie en verstuurt geen berichten. De foto's van de lerares zijn illustratief en tonen een fictief persoon.",
+      ],
+      alts: [
+        "Homepagina van Profª Helena Duarte in het dagthema, met een illustratief portret van de lerares en de mascotte Cachola",
+        "Homepagina van Profª Helena Duarte in het nachtthema, met een donkere achtergrond en sterren",
+        "Talengedeelte, met de uitspraak van hetzelfde woord in zes talen",
+        "Opstelgedeelte, met een tekst die is gecorrigeerd volgens de vijf competenties van het Enem",
+        "Over-gedeelte, waarin de fictieve lerares wordt voorgesteld",
+        "Footer met de mascotte Cachola, op een canvas getekend met duizenden haren",
       ],
     },
     diamond: {
