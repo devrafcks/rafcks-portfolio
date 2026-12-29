@@ -816,10 +816,11 @@ export const en: ContentText = {
         "Today SeeB ships inside my projects, such as Carretel, Xerox Manager, Somnus, Giz, Velory, the Excel dashboard, Agência Voxx and the Cresce+ Futuro company website. I did the technical part of the final project at ETEC Parque Belém and I keep maintaining it as an open project on GitHub.",
       ],
       alts: [
-        "Opening section of the SeeB page",
-        "SeeB features",
-        "SeeB public documentation",
-        "Section of the SeeB documentation",
+        "Opening section of the SeeB page with the animated mascot",
+        "Demo of SeeB accessibility features with the ADHD profile",
+        "SeeB keyboard shortcuts",
+        "Gallery showing SeeB in action and compatible browsers",
+        "Final section of the SeeB page with the mascot waving",
       ],
     },
     "domlayers-3d": {

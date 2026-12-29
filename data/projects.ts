@@ -1029,10 +1029,11 @@ export const projects: Project[] = [
       { href: "https://chromewebstore.google.com/detail/faoblfaonpejepiealfiogalnkoakdni", label: "Chrome Web Store", kind: "site" },
     ],
     images: [
-      laptop("/images/projects/seeb-hero.webp", "Abertura da página do SeeB"),
-      laptop("/images/projects/seeb-recursos.webp", "Recursos do SeeB"),
-      laptop("/images/projects/seeb-docs-d.webp", "Documentação pública do SeeB"),
-      laptop("/images/projects/seeb-docs-d-2.webp", "Trecho da documentação do SeeB"),
+      laptop("/images/projects/seeb-01-inicio.webp", "Abertura da página do SeeB com o mascote animado"),
+      laptop("/images/projects/seeb-02-recursos.webp", "Demonstração dos recursos de acessibilidade do SeeB com o perfil para TDAH"),
+      laptop("/images/projects/seeb-03-atalhos.webp", "Atalhos de teclado do SeeB"),
+      laptop("/images/projects/seeb-04-galeria.webp", "Galeria com exemplos do SeeB em ação e navegadores compatíveis"),
+      laptop("/images/projects/seeb-05-mascote.webp", "Seção final do SeeB com o mascote acenando"),
     ],
   },
   {

@@ -816,10 +816,11 @@ export const es: ContentText = {
         "Hoy SeeB va integrado en mis proyectos, como Carretel, Xerox Manager, Somnus, Giz, Velory, el dashboard de Excel, Agência Voxx y el sitio institucional de Cresce+ Futuro. Hice la parte técnica del TCC en la ETEC Parque Belém y sigo manteniendo el proyecto abierto en GitHub.",
       ],
       alts: [
-        "Portada de la página de SeeB",
-        "Funciones de SeeB",
-        "Documentación pública de SeeB",
-        "Parte de la documentación de SeeB",
+        "Portada de la página de SeeB con la mascota animada",
+        "Demostración de las funciones de accesibilidad de SeeB con el perfil para TDAH",
+        "Atajos de teclado de SeeB",
+        "Galería con ejemplos de SeeB en acción y navegadores compatibles",
+        "Sección final de SeeB con la mascota saludando",
       ],
     },
     "domlayers-3d": {

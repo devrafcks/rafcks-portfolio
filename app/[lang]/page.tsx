@@ -45,7 +45,7 @@ const bandShots = [
   "apertou-d",
   "junto-d",
   "voxx",
-  "seeb-hero",
+  "seeb-01-inicio",
 ];
 
 const featuredIds = ["coachup", "gatlas", "gatelite", "gatoterra", "mirante", "t2", "carretel", "cresce"];
