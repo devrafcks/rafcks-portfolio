@@ -397,11 +397,11 @@ export function Contact({ bandImages }: { bandImages: { src: string }[] }) {
                 disabled={sending}
                 className={`${inputClass} cursor-pointer appearance-none pr-10 ${role ? "" : "text-ink/40 dark:text-white/40"}`}
               >
-                <option value="" className="text-ink">
+                <option value="" className="bg-[#fffbf2] text-ink dark:bg-[#1e1416] dark:text-[#f6efe6]">
                   {c.selectRole}
                 </option>
                 {contactRoles.map((role) => (
-                  <option key={role} value={role} className="text-ink">
+                  <option key={role} value={role} className="bg-[#fffbf2] text-ink dark:bg-[#1e1416] dark:text-[#f6efe6]">
                     {c.roles[role]}
                   </option>
                 ))}

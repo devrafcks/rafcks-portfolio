@@ -591,3 +591,7 @@ html {
     transition-duration: 0.01ms !important;
   }
 }
+
+.dark select {
+  color-scheme: dark;
+}
