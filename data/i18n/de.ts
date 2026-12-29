@@ -645,16 +645,6 @@ export const de: ContentText = {
         "HTML und CSS mit Variablen, Flexbox und Animationen, Open-Graph-Metadaten und ein Manifest.",
       ],
     },
-    "agenda-manager": {
-      summary:
-        "Technischer Frontend-Test: ein Terminplan von 8 bis 18 Uhr mit Anlegen und Löschen von Zeitfenstern, Formularvalidierung, Statistiken und einem Diagramm der Verteilung nach Uhrzeit.",
-      points: [
-        "Die Aufgabe verlangte einen klaren Tagesplan mit Validierungsregeln und einem schnellen Überblick, wie der Tag verteilt ist.",
-        "Die Startseite stellt das Produkt vor. Der Plan gruppiert die Zeitfenster des Tages, öffnet ein Modal zum Anlegen eines Termins und erlaubt das Entfernen.",
-        "Das Formular nutzt React Hook Form mit Zod: Titel und Kunde mit 3 bis 100 Zeichen, Uhrzeiten im Format HH:mm und eine optionale Beschreibung mit bis zu 500 Zeichen.",
-        "Der Zustand liegt in Redux Toolkit, mit vier Beispielterminen, die für die Sitzung bestehen bleiben, und die Statistiken erscheinen in einem Recharts-Diagramm.",
-      ],
-    },
     "epic-musical": {
       summary:
         "Fan-Landingpage für Epic: The Musical, mit interaktiven Abschnitten, GSAP-Scroll-Animationen, einem Spotify-Album-Karussell und einem FAQ.",

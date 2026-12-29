@@ -623,15 +623,6 @@ export const zh: ContentText = {
         "使用变量、Flexbox 和动画的 HTML 与 CSS，Open Graph 元数据和 manifest。",
       ],
     },
-    "agenda-manager": {
-      summary: "前端技术测试：从早 8 点到晚 6 点的日程，支持创建和删除时段、表单校验、统计，以及按时段分布的图表。",
-      points: [
-        "题目要求一个清晰的日程，带校验规则，并能快速看清一天的安排分布。",
-        "首页介绍产品。日程把当天的时段分组，打开弹窗创建预约，也可以删除。",
-        "表单使用 React Hook Form 和 Zod：标题和客户 3 到 100 个字符，时间为 HH:mm 格式，描述可选，最多 500 个字符。",
-        "状态保存在 Redux Toolkit 中，含四条仅在会话期间保留的示例预约，统计数据以 Recharts 图表呈现。",
-      ],
-    },
     "epic-musical": {
       summary: "Epic: The Musical 的粉丝落地页，包含交互板块、GSAP 滚动动画、Spotify 专辑轮播和常见问题。",
       points: [

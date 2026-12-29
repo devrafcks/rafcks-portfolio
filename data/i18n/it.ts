@@ -645,16 +645,6 @@ export const it: ContentText = {
         "HTML e CSS con variabili, Flexbox e animazioni, metadati Open Graph e manifest.",
       ],
     },
-    "agenda-manager": {
-      summary:
-        "Test tecnico front-end: un'agenda dalle 8 alle 18 con creazione e rimozione di fasce orarie, validazione del modulo, statistiche e un grafico della distribuzione per orario.",
-      points: [
-        "La sfida chiedeva un'agenda giornaliera chiara, con regole di validazione e una vista rapida di come è distribuita la giornata.",
-        "La home presenta il prodotto. L'agenda raggruppa le fasce del giorno, apre una finestra per creare un appuntamento e permette di rimuoverli.",
-        "Il modulo usa React Hook Form con Zod: titolo e cliente da 3 a 100 caratteri, orari in formato HH:mm e una descrizione facoltativa fino a 500 caratteri.",
-        "Lo stato vive in Redux Toolkit, con quattro appuntamenti di esempio che durano per la sessione, e le statistiche compaiono in un grafico Recharts.",
-      ],
-    },
     "epic-musical": {
       summary:
         "Landing page da fan di Epic: The Musical, con sezioni interattive, animazioni di scorrimento in GSAP, un carosello di album Spotify e una FAQ.",

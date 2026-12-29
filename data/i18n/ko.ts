@@ -623,15 +623,6 @@ export const ko: ContentText = {
         "변수, Flexbox, 애니메이션을 쓴 HTML과 CSS, Open Graph 메타데이터, 매니페스트.",
       ],
     },
-    "agenda-manager": {
-      summary: "프런트엔드 기술 테스트: 오전 8시부터 오후 6시까지의 일정표로, 시간대 생성과 삭제, 폼 검증, 통계, 시간대별 분포 차트가 있습니다.",
-      points: [
-        "과제는 검증 규칙과 하루의 분포를 빠르게 볼 수 있는, 명확한 하루 일정표였습니다.",
-        "홈페이지는 제품을 소개합니다. 일정표는 그날의 시간대를 묶어 보여 주고, 모달로 일정을 만들며, 삭제할 수 있습니다.",
-        "폼은 React Hook Form과 Zod를 씁니다. 제목과 고객은 3~100자, 시간은 HH:mm 형식, 설명은 선택이며 최대 500자입니다.",
-        "상태는 Redux Toolkit에 있고, 세션 동안 유지되는 예시 일정 네 개가 있으며, 통계는 Recharts 차트로 보여 줍니다.",
-      ],
-    },
     "epic-musical": {
       summary: "Epic: The Musical 팬 랜딩 페이지. 인터랙티브 섹션, GSAP 스크롤 애니메이션, Spotify 앨범 캐러셀, FAQ.",
       points: [

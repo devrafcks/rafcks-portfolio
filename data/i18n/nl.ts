@@ -626,15 +626,6 @@ export const nl: ContentText = {
         "HTML en CSS met variabelen, Flexbox en animaties, Open Graph-metadata en een manifest.",
       ],
     },
-    "agenda-manager": {
-      summary: "Technische front-endtest: een agenda van 8 tot 18 uur met tijdsloten aanmaken en verwijderen, formuliervalidatie, statistieken en een grafiek van de verdeling per tijdstip.",
-      points: [
-        "De opdracht vroeg om een overzichtelijke dagagenda, met validatieregels en een snelle blik op hoe de dag verdeeld is.",
-        "De homepage presenteert het product. De agenda groepeert de tijdsloten van de dag, opent een modal om een afspraak te maken en laat je ze verwijderen.",
-        "Het formulier gebruikt React Hook Form met Zod: titel en klant van 3 tot 100 tekens, tijden in HH:mm en een optionele beschrijving van maximaal 500 tekens.",
-        "De state leeft in Redux Toolkit, met vier voorbeeldafspraken die de sessie lang blijven, en de statistieken verschijnen in een Recharts-grafiek.",
-      ],
-    },
     "epic-musical": {
       summary: "Fan-landingspagina voor Epic: The Musical, met interactieve secties, GSAP-scrollanimaties, een Spotify-albumcarrousel en een FAQ.",
       points: [

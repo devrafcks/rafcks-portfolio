@@ -1486,29 +1486,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    id: "agenda-manager",
-    title: "Agenda",
-    summary:
-      "Teste técnico de front-end: agenda das 8h às 18h com criação e remoção de horários, validação de formulário, estatísticas e gráfico da distribuição por horário.",
-    points: [
-      "O desafio pedia uma agenda diária clara, com regras de validação e uma visão rápida de como o dia está distribuído.",
-      "A home apresenta o produto. A agenda agrupa os horários do dia, abre um modal para criar um agendamento e permite remover.",
-      "O formulário usa React Hook Form com Zod: título e cliente de 3 a 100 caracteres, horários em HH:mm e descrição opcional de até 500 caracteres.",
-      "O estado fica no Redux Toolkit, com quatro agendamentos de exemplo que duram a sessão, e as estatísticas aparecem num gráfico em Recharts.",
-    ],
-    stack: ["Next.js 16", "React 19", "TypeScript", "Redux Toolkit", "React Hook Form", "Zod", "shadcn/ui", "Radix UI", "Tailwind CSS 4", "Recharts", "Lucide", "Vercel"],
-    tags: ["Sistemas"],
-    links: [
-      { href: "https://agenda-manager.vercel.app", label: "Site", kind: "site" },
-      { href: "https://github.com/devrafcks/agenda-manager", label: "Repositório", kind: "repo" },
-    ],
-    images: [
-      laptop("/images/projects/agenda-02-dia.webp", "Agenda do dia com o gráfico de horários"),
-      laptop("/images/projects/agenda-01-home.webp", "Página inicial da agenda"),
-      phone("/images/projects/agenda-03-mobile.webp", "Agenda no celular"),
-    ],
-  },
-  {
     id: "epic-musical",
     title: "Epic: The Musical",
     summary:

@@ -645,16 +645,6 @@ export const fr: ContentText = {
         "HTML et CSS avec variables, Flexbox et animations, métadonnées Open Graph et manifest.",
       ],
     },
-    "agenda-manager": {
-      summary:
-        "Test technique front-end : un agenda de 8 h à 18 h avec création et suppression de créneaux, validation de formulaire, statistiques et un graphique de répartition par horaire.",
-      points: [
-        "Le défi demandait un agenda du jour clair, avec des règles de validation et une vue rapide de la répartition de la journée.",
-        "La page d'accueil présente le produit. L'agenda regroupe les créneaux du jour, ouvre une modale pour créer un rendez-vous et permet de les supprimer.",
-        "Le formulaire utilise React Hook Form avec Zod : titre et client de 3 à 100 caractères, horaires au format HH:mm et une description facultative jusqu'à 500 caractères.",
-        "L'état vit dans Redux Toolkit, avec quatre rendez-vous d'exemple qui durent le temps de la session, et les statistiques apparaissent dans un graphique Recharts.",
-      ],
-    },
     "epic-musical": {
       summary:
         "Landing page de fan pour Epic: The Musical, avec des sections interactives, des animations de défilement en GSAP, un carrousel d'albums Spotify et une FAQ.",

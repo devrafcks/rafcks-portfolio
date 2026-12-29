@@ -1120,21 +1120,6 @@ export const en: ContentText = {
         "Link in bio page on a phone",
       ],
     },
-    "agenda-manager": {
-      summary:
-        "Front-end technical test: a schedule from 8 a.m. to 6 p.m. with creating and removing time slots, form validation, statistics and a chart of the distribution by time.",
-      points: [
-        "The challenge asked for a clear daily schedule, with validation rules and a quick view of how the day is distributed.",
-        "The home page presents the product. The schedule groups the day's time slots, opens a modal to create an appointment and lets you remove them.",
-        "The form uses React Hook Form with Zod: title and client from 3 to 100 characters, times in HH:mm and an optional description of up to 500 characters.",
-        "State lives in Redux Toolkit, with four sample appointments that last for the session, and the statistics appear in a Recharts chart.",
-      ],
-      alts: [
-        "Day schedule with the time slot chart",
-        "Schedule home page",
-        "Schedule on a phone",
-      ],
-    },
     "epic-musical": {
       summary:
         "Fan landing page for Epic: The Musical, with interactive sections, GSAP scroll animations, a Spotify album carousel and an FAQ.",

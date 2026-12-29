@@ -1117,21 +1117,6 @@ export const es: ContentText = {
         "Página de link en la bio en el celular",
       ],
     },
-    "agenda-manager": {
-      summary:
-        "Prueba técnica de front-end: agenda de 8 a 18 h con creación y eliminación de horarios, validación de formulario, estadísticas y gráfico de la distribución por horario.",
-      points: [
-        "El desafío pedía una agenda diaria clara, con reglas de validación y una vista rápida de cómo está distribuido el día.",
-        "La página de inicio presenta el producto. La agenda agrupa los horarios del día, abre un modal para crear una cita y permite eliminarla.",
-        "El formulario usa React Hook Form con Zod: título y cliente de 3 a 100 caracteres, horarios en HH:mm y descripción opcional de hasta 500 caracteres.",
-        "El estado queda en Redux Toolkit, con cuatro citas de ejemplo que duran la sesión, y las estadísticas aparecen en un gráfico de Recharts.",
-      ],
-      alts: [
-        "Agenda del día con el gráfico de horarios",
-        "Página de inicio de la agenda",
-        "Agenda en el celular",
-      ],
-    },
     "epic-musical": {
       summary:
         "Landing page de fan de Epic: The Musical, con secciones interactivas, animaciones de scroll en GSAP, carrusel de álbumes de Spotify y FAQ.",
