@@ -669,8 +669,8 @@ export const zh: ContentText = {
         "我用 HTML、CSS 和 Bootstrap 5 制作，使用了 Bootstrap Icons，布局是响应式的。",
       ],
       alts: [
+        "《睡魔》落地页轮播，墨菲斯沿台阶走向梦境城堡",
         "《睡魔》落地页轮播，墨菲斯站在月亮前",
-        "《睡魔》落地页轮播，展示梦境世界的风景",
         "Figuras Oníricas 部分，有角色标签页和联系表单",
       ],
     },

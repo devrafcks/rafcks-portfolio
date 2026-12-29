@@ -692,8 +692,8 @@ export const fr: ContentText = {
         "Je l'ai faite avec HTML, CSS et Bootstrap 5, avec Bootstrap Icons, et la mise en page est responsive.",
       ],
       alts: [
+        "Carrousel de la landing page de Sandman, avec Morphée montant l'escalier vers le château du Rêve",
         "Carrousel de la landing page de Sandman, avec Morphée devant la lune",
-        "Carrousel de la landing page de Sandman, avec un paysage du Rêve",
         "Section Figuras Oníricas, avec les onglets de personnages, et le formulaire de contact",
       ],
     },

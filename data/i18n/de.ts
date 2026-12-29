@@ -692,8 +692,8 @@ export const de: ContentText = {
         "Ich habe sie mit HTML, CSS und Bootstrap 5 gebaut, mit Bootstrap Icons, und das Layout ist responsiv.",
       ],
       alts: [
+        "Karussell der Sandman-Landingpage mit Morpheus, der die Treppe zur Burg des Traumreichs hinaufsteigt",
         "Karussell der Sandman-Landingpage mit Morpheus vor dem Mond",
-        "Karussell der Sandman-Landingpage mit einer Landschaft des Traumreichs",
         "Abschnitt Figuras Oníricas mit den Figuren-Tabs und dem Kontaktformular",
       ],
     },

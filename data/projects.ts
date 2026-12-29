@@ -1568,9 +1568,9 @@ export const projects: Project[] = [
       { href: "https://github.com/devrafcks/Sandman-page", label: "Repositório", kind: "repo" },
     ],
     images: [
-      laptop("/images/projects/sandman-01-carrossel.webp", "Carrossel da landing page de Sandman, com Morpheus diante da lua"),
-      laptop("/images/projects/sandman-02-carrossel-paisagem.webp", "Carrossel da landing page de Sandman, com uma paisagem do Sonhar"),
-      laptop("/images/projects/sandman-03-figuras.webp", "Seção Figuras Oníricas, com as abas de personagens, e o formulário de contato"),
+      laptop("/images/projects/sandman-01-carrossel-castelo.webp", "Carrossel da landing page de Sandman, com Morpheus subindo a escadaria rumo ao castelo do Sonhar"),
+      laptop("/images/projects/sandman-02-carrossel-lua.webp", "Carrossel da landing page de Sandman, com Morpheus diante da lua"),
+      laptop("/images/projects/sandman-03-figuras-perpetuos.webp", "Seção Figuras Oníricas, com as abas de personagens, e o formulário de contato"),
     ],
   },
   {

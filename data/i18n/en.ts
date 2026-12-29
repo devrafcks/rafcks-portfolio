@@ -1171,8 +1171,8 @@ export const en: ContentText = {
         "I built it with HTML, CSS and Bootstrap 5, with Bootstrap Icons, and the layout is responsive.",
       ],
       alts: [
+        "Sandman landing page carousel, with Morpheus climbing the stairs toward the castle of the Dreaming",
         "Sandman landing page carousel, with Morpheus in front of the moon",
-        "Sandman landing page carousel, with a landscape of the Dreaming",
         "Figuras Oníricas section, with the character tabs, and the contact form",
       ],
     },

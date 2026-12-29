@@ -672,8 +672,8 @@ export const nl: ContentText = {
         "Ik heb haar gebouwd met HTML, CSS en Bootstrap 5, met Bootstrap Icons, en de lay-out is responsief.",
       ],
       alts: [
+        "Carrousel van de Sandman-landingspagina, met Morpheus die de trap naar het kasteel van het Droomrijk beklimt",
         "Carrousel van de Sandman-landingspagina, met Morpheus voor de maan",
-        "Carrousel van de Sandman-landingspagina, met een landschap van het Droomrijk",
         "Sectie Figuras Oníricas, met de personagetabs, en het contactformulier",
       ],
     },
