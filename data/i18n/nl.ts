@@ -423,6 +423,17 @@ export const nl: ContentText = {
         "De back-end bestaat uit Node.js serverless functies op Vercel, met NDJSON-streaming. De front-end is HTML, CSS en JavaScript-modules, zonder framework. Het model is Gemini 3.5 Flash-Lite, met gemini-flash-lite-latest als terugval.",
       ],
     },
+    profundo: {
+      summary:
+        "Mijn site die een gewone foto omzet in een interactieve 3D-scène. De AI schat de diepte in de browser zelf, en je bekijkt de foto in de modi Parallax, Relevo, Pontos en Mapa. De foto blijft op het apparaat.",
+      points: [
+        "Profundo is mijn project: een statische site die een foto neemt en een 3D-scène bouwt die je kunt draaien, belichten en vervagen. Hij staat live op imgprofundo.vercel.app, met de code open op GitHub onder de MIT-licentie.",
+        "De diepte komt van het model Depth Anything V2 Small, dat in de browser draait, op de GPU via WebGPU of op de processor via WebAssembly. Als je om een uitsnede vraagt, scheiden ORMBG of MODNet het onderwerp. De kaart wordt vergroot langs de randen van de foto, en wat achter het object verborgen zat wordt gevuld met een achtergrond die expres wazig is.",
+        "Er zijn vier manieren om dezelfde foto te bekijken: Parallax volgt je blik, Relevo laat je eromheen lopen, Pontos zet elke pixel los in de ruimte en Mapa toont wat de AI ziet, met dichterbij lichter en verder weg donkerder.",
+        "Je kunt het scherpstelpunt kiezen, het licht verslepen, een titel in de scène schrijven, het onderwerp uitsnijden en PNG, video, GLB of de dieptekaart exporteren. Een logo of transparante PNG wordt een massief stuk vanuit de eigen omtrek, zonder langs de AI te gaan.",
+        "Er is geen backend, account, cookie of analytics. De foto verlaat het apparaat nooit. Het model downloadt één keer, 27 tot 50 MB afhankelijk van de videokaart, blijft in de cache en werkt daarna offline. Gemaakt met TypeScript, Vite, Three.js en GLSL-shaders.",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Ritme-survival direct in de browser. Je valt aan en wijkt uit op de beat om de punten te vermenigvuldigen, terwijl de soundtrack ter plekke wordt gemaakt en de vijanden op de maat binnenkomen. Een potje duurt drie minuten en heeft onderweg een baas.",

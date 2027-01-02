@@ -225,6 +225,38 @@ export const projects: Project[] = [
     ],
   },
   {
+    id: "profundo",
+    title: "Profundo",
+    summary:
+      "Meu site que transforma uma foto comum em cena 3D interativa. A IA estima a profundidade no próprio navegador, e você vê a foto nos modos Parallax, Relevo, Pontos e Mapa. A foto não sai do aparelho.",
+    points: [
+      "O Profundo é um projeto meu: um site estático que pega uma foto e monta uma cena 3D para girar, iluminar e desfocar. Está no ar em imgprofundo.vercel.app, com o código aberto no GitHub e licença MIT.",
+      "A profundidade vem do modelo Depth Anything V2 Small, que roda no navegador, na placa por WebGPU ou no processador por WebAssembly. Se você pedir o recorte, o ORMBG ou o MODNet separam o assunto. O mapa é ampliado seguindo as bordas da foto, e o que ficava escondido atrás do objeto é preenchido com um fundo borrado de propósito.",
+      "São quatro modos de ver a mesma foto: Parallax acompanha o olhar, Relevo deixa dar a volta, Pontos solta cada pixel no espaço e Mapa mostra o que a IA enxerga, com o que está perto mais claro e o que está longe mais escuro.",
+      "Dá para escolher o ponto de foco, arrastar a luz, escrever um título dentro da cena, recortar o assunto e exportar PNG, vídeo, GLB ou o mapa de profundidade. Logo e PNG transparente viram peça sólida pelo próprio contorno, sem passar pela IA.",
+      "Não tem backend, conta, cookie nem analytics. A foto nunca sai do aparelho. O modelo baixa uma vez, de 27 a 50 MB conforme a placa, fica no cache e depois funciona sem internet. Feito com TypeScript, Vite, Three.js e shaders GLSL.",
+    ],
+    stack: ["TypeScript", "Vite", "Three.js", "GLSL", "WebGPU", "WebAssembly", "Transformers.js", "ONNX Runtime Web", "Depth Anything V2 Small", "ORMBG", "MODNet", "Web Worker", "PWA (manifest e service worker)", "Vercel"],
+    tags: ["IA", "Sites", "PWA"],
+    links: [
+      { href: "https://imgprofundo.vercel.app/", label: "Site", kind: "site" },
+      { href: "https://github.com/devrafcks/profundo", label: "Repositório", kind: "repo" },
+    ],
+    images: [
+      laptop("/images/projects/profundo-01-inicio.webp", "Página inicial do Profundo, com o capacete de mergulho e o chamado para abrir uma foto"),
+      laptop("/images/projects/profundo-02-parallax.webp", "Estúdio no modo Parallax, com o capacete de mergulho acompanhando o olhar"),
+      laptop("/images/projects/profundo-03-relevo.webp", "Estúdio no modo Relevo, com o capacete visto de outro ângulo"),
+      laptop("/images/projects/profundo-04-pontos.webp", "Estúdio no modo Pontos, com o capacete desmontado em nuvem de pontos"),
+      laptop("/images/projects/profundo-05-mapa.webp", "Estúdio no modo Mapa, com o mapa de profundidade do capacete"),
+      laptop("/images/projects/profundo-08-luz.webp", "Estúdio com o estilo Estúdio, luz lateral e o painel de luz aberto"),
+      laptop("/images/projects/profundo-06-recursos.webp", "Seção de recursos: foco depois do clique, texto dentro da cena e recorte do assunto"),
+      laptop("/images/projects/profundo-07-privacidade.webp", "Seção de privacidade: a foto não vai a lugar nenhum"),
+      phone("/images/projects/profundo-09-mobile-inicio.webp", "Página inicial do Profundo no celular"),
+      phone("/images/projects/profundo-10-mobile-relevo.webp", "Estúdio no celular, no modo Relevo"),
+      phone("/images/projects/profundo-11-mobile-pontos.webp", "Estúdio no celular, no modo Pontos"),
+    ],
+  },
+  {
     id: "mirante",
     title: "Mirante ERP",
     summary:

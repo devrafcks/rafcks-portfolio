@@ -858,6 +858,30 @@ export const es: ContentText = {
         "Evidencia: revisión y verificación",
       ],
     },
+    profundo: {
+      summary:
+        "Mi sitio que transforma una foto común en una escena 3D interactiva. La IA estima la profundidad en el propio navegador, y puedes ver la foto en los modos Parallax, Relevo, Pontos y Mapa. La foto no sale del aparato.",
+      points: [
+        "Profundo es un proyecto mío: un sitio estático que toma una foto y arma una escena 3D para girar, iluminar y desenfocar. Está en línea en imgprofundo.vercel.app, con el código abierto en GitHub y licencia MIT.",
+        "La profundidad viene del modelo Depth Anything V2 Small, que corre en el navegador, en la placa por WebGPU o en el procesador por WebAssembly. Si pides el recorte, ORMBG o MODNet separan el asunto. El mapa se amplía siguiendo los bordes de la foto, y lo que quedaba escondido detrás del objeto se rellena con un fondo borroso a propósito.",
+        "Hay cuatro modos de ver la misma foto: Parallax acompaña la mirada, Relevo deja dar la vuelta, Pontos suelta cada píxel en el espacio y Mapa muestra lo que la IA ve, con lo cercano más claro y lo lejano más oscuro.",
+        "Puedes elegir el punto de foco, arrastrar la luz, escribir un título dentro de la escena, recortar el asunto y exportar PNG, video, GLB o el mapa de profundidad. Un logo o PNG transparente se vuelve pieza sólida por su propio contorno, sin pasar por la IA.",
+        "No hay backend, cuenta, cookie ni analytics. La foto nunca sale del aparato. El modelo se baja una vez, de 27 a 50 MB según la placa, queda en la caché y después funciona sin internet. Hecho con TypeScript, Vite, Three.js y shaders GLSL.",
+      ],
+      alts: [
+        "Página inicial de Profundo, con el casco de buceo y el llamado para abrir una foto",
+        "Estudio en modo Parallax, con el casco de buceo acompañando la mirada",
+        "Estudio en modo Relevo, con el casco visto desde otro ángulo",
+        "Estudio en modo Pontos, con el casco desarmado en nube de puntos",
+        "Estudio en modo Mapa, con el mapa de profundidad del casco",
+        "Estudio con el estilo Estúdio, luz lateral y el panel de luz abierto",
+        "Sección de recursos: foco después del clic, texto dentro de la escena y recorte del asunto",
+        "Sección de privacidad: la foto no va a ningún lado",
+        "Página inicial de Profundo en el celular",
+        "Estudio en el celular, en modo Relevo",
+        "Estudio en el celular, en modo Pontos",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Juego de supervivencia al ritmo, directo en el navegador. Atacas y esquivas al compás para multiplicar los puntos, mientras la banda sonora se genera al momento y los enemigos entran a tiempo. Una partida dura tres minutos y tiene un jefe en el camino.",

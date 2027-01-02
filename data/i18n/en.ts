@@ -858,6 +858,30 @@ export const en: ContentText = {
         "Evidence: review and verification",
       ],
     },
+    profundo: {
+      summary:
+        "My site that turns an ordinary photo into an interactive 3D scene. The AI estimates depth in the browser itself, and you can view the photo in Parallax, Relevo, Pontos and Mapa. The photo stays on the device.",
+      points: [
+        "Profundo is my project: a static site that takes a photo and builds a 3D scene you can orbit, light and blur. It is live at imgprofundo.vercel.app, with the code open on GitHub under the MIT license.",
+        "Depth comes from the Depth Anything V2 Small model, which runs in the browser, on the GPU through WebGPU or on the CPU through WebAssembly. If you ask for a cutout, ORMBG or MODNet separate the subject. The map is upscaled along the photo's edges, and the area that was hidden behind the object is filled with a background that is blurred on purpose.",
+        "There are four ways to look at the same photo: Parallax follows your gaze, Relevo lets you walk around it, Pontos sets each pixel loose in space and Mapa shows what the AI sees, with nearer areas lighter and farther areas darker.",
+        "You can pick the focus point, drag the light, write a title inside the scene, cut the subject out and export PNG, video, GLB or the depth map. A logo or transparent PNG becomes a solid piece from its own outline, without going through the AI.",
+        "There is no backend, account, cookie or analytics. The photo never leaves the device. The model downloads once, 27 to 50 MB depending on the GPU, stays in the cache and then works offline. Built with TypeScript, Vite, Three.js and GLSL shaders.",
+      ],
+      alts: [
+        "Profundo home page, with the diving helmet and the call to open a photo",
+        "Studio in Parallax mode, with the diving helmet following the gaze",
+        "Studio in Relevo mode, with the helmet seen from another angle",
+        "Studio in Pontos mode, with the helmet broken into a point cloud",
+        "Studio in Mapa mode, with the helmet depth map",
+        "Studio with the Estúdio style, side light and the light panel open",
+        "Features section: focus after the click, text inside the scene and subject cutout",
+        "Privacy section: the photo goes nowhere",
+        "Profundo home page on a phone",
+        "Studio on a phone, in Relevo mode",
+        "Studio on a phone, in Pontos mode",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Rhythm survival game that runs right in the browser. You attack and dodge on the beat to multiply your score, while the soundtrack is generated on the fly and enemies come in on tempo. A match lasts three minutes and has a boss along the way.",

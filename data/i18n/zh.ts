@@ -420,6 +420,17 @@ export const zh: ContentText = {
         "后端是 Vercel 上的 Node.js 无服务器函数，以 NDJSON 流式响应。前端是不使用框架的 HTML、CSS 和 JavaScript 模块。模型为 Gemini 3.5 Flash-Lite，备用为 gemini-flash-lite-latest。",
       ],
     },
+    profundo: {
+      summary:
+        "我做的网站，能把一张普通照片变成可互动的 3D 场景。AI 就在浏览器里估算深度，你可以用 Parallax、Relevo、Pontos 和 Mapa 四种模式查看。照片不会离开设备。",
+      points: [
+        "Profundo 是我自己的项目：一个静态网站，接收一张照片，做成可以旋转、打光和虚化的 3D 场景。已上线 imgprofundo.vercel.app，代码在 GitHub 公开，使用 MIT 许可证。",
+        "深度来自 Depth Anything V2 Small 模型，在浏览器里运行，有 GPU 时走 WebGPU，否则走 CPU 上的 WebAssembly。如果要抠图，ORMBG 或 MODNet 会把主体分开。深度图会沿着照片边缘放大，物体背后原本被挡住的区域会用故意模糊的背景补上。",
+        "同一张照片有四种看法：Parallax 跟着视线动，Relevo 可以绕到侧面，Pontos 把每个像素放到空间里，Mapa 显示 AI 看到的远近，近处更亮、远处更暗。",
+        "你可以选焦点、拖动光源、在场景里写标题、抠出主体，并导出 PNG、视频、GLB 或深度图。标志或透明 PNG 会按自身轮廓变成实体，不经过 AI。",
+        "没有后端、账号、Cookie 或统计分析。照片从不离开设备。模型只下载一次，按显卡不同为 27 到 50 MB，留在缓存里，之后可以离线使用。用 TypeScript、Vite、Three.js 和 GLSL 着色器做成。",
+      ],
+    },
     "neon-pulse": {
       summary:
         "直接在浏览器里玩的节奏生存。跟着节拍进攻和闪避，把分数翻倍。配乐当场生成，敌人也踩着拍子出现。一局三分钟，途中有一个首领。",

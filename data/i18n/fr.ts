@@ -433,6 +433,17 @@ export const fr: ContentText = {
         "Le back-end est fait de fonctions serverless Node.js sur Vercel, avec des réponses en streaming NDJSON. Le front-end est en HTML, CSS et modules JavaScript, sans framework. Le modèle est Gemini 3.5 Flash-Lite, avec gemini-flash-lite-latest en secours.",
       ],
     },
+    profundo: {
+      summary:
+        "Mon site qui transforme une photo ordinaire en scène 3D interactive. L'IA estime la profondeur dans le navigateur lui-même, et vous voyez la photo dans les modes Parallax, Relevo, Pontos et Mapa. La photo reste sur l'appareil.",
+      points: [
+        "Profundo est mon projet : un site statique qui prend une photo et construit une scène 3D à faire tourner, éclairer et flouter. Il est en ligne sur imgprofundo.vercel.app, avec le code ouvert sur GitHub sous licence MIT.",
+        "La profondeur vient du modèle Depth Anything V2 Small, qui tourne dans le navigateur, sur le GPU via WebGPU ou sur le processeur via WebAssembly. Si vous demandez le détourage, ORMBG ou MODNet séparent le sujet. La carte est agrandie en suivant les bords de la photo, et ce qui était caché derrière l'objet est rempli avec un fond volontairement flou.",
+        "Il y a quatre modes pour voir la même photo : Parallax suit le regard, Relevo permet d'en faire le tour, Pontos libère chaque pixel dans l'espace et Mapa montre ce que l'IA voit, avec le proche plus clair et le lointain plus sombre.",
+        "Vous pouvez choisir le point de netteté, déplacer la lumière, écrire un titre dans la scène, détourer le sujet et exporter PNG, vidéo, GLB ou la carte de profondeur. Un logo ou un PNG transparent devient une pièce solide à partir de son propre contour, sans passer par l'IA.",
+        "Pas de backend, de compte, de cookie ni d'analytics. La photo ne quitte jamais l'appareil. Le modèle se télécharge une fois, de 27 à 50 Mo selon la carte, reste dans le cache et fonctionne ensuite hors ligne. Fait avec TypeScript, Vite, Three.js et des shaders GLSL.",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Jeu de survie en rythme, directement dans le navigateur. Vous attaquez et esquivez sur le temps pour multiplier les points, pendant que la bande-son est générée sur le moment et que les ennemis arrivent en mesure. Une partie dure trois minutes et comporte un boss en chemin.",

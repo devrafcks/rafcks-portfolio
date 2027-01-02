@@ -433,6 +433,17 @@ export const de: ContentText = {
         "Das Backend besteht aus Node.js-Serverless-Funktionen auf Vercel mit NDJSON-Streaming-Antworten. Das Frontend ist HTML, CSS und JavaScript-Module, ohne Framework. Das Modell ist Gemini 3.5 Flash-Lite, mit gemini-flash-lite-latest als Fallback.",
       ],
     },
+    profundo: {
+      summary:
+        "Meine Seite, die ein gewöhnliches Foto in eine interaktive 3D-Szene verwandelt. Die KI schätzt die Tiefe im Browser selbst, und du siehst das Foto in den Modi Parallax, Relevo, Pontos und Mapa. Das Foto bleibt auf dem Gerät.",
+      points: [
+        "Profundo ist mein Projekt: eine statische Seite, die ein Foto nimmt und eine 3D-Szene baut, die du drehen, beleuchten und weichzeichnen kannst. Sie ist live unter imgprofundo.vercel.app, mit offenem Code auf GitHub und MIT-Lizenz.",
+        "Die Tiefe kommt vom Modell Depth Anything V2 Small, das im Browser läuft, auf der GPU über WebGPU oder auf dem Prozessor über WebAssembly. Wenn du den Freisteller anforderst, trennen ORMBG oder MODNet das Motiv. Die Karte wird entlang der Fotokanten hochskaliert, und was hinter dem Objekt verborgen war, wird mit einem absichtlich unscharfen Hintergrund gefüllt.",
+        "Es gibt vier Arten, dasselbe Foto zu sehen: Parallax folgt dem Blick, Relevo lässt dich herumgehen, Pontos löst jedes Pixel im Raum und Mapa zeigt, was die KI sieht, mit Näherem heller und Fernerem dunkler.",
+        "Du kannst den Fokuspunkt wählen, das Licht ziehen, einen Titel in die Szene schreiben, das Motiv freistellen und PNG, Video, GLB oder die Tiefenkarte exportieren. Ein Logo oder transparentes PNG wird aus dem eigenen Umriss zum festen Körper, ohne durch die KI zu gehen.",
+        "Es gibt kein Backend, kein Konto, keine Cookies und keine Analytics. Das Foto verlässt das Gerät nie. Das Modell lädt einmal, 27 bis 50 MB je nach Grafikkarte, bleibt im Cache und läuft danach offline. Gebaut mit TypeScript, Vite, Three.js und GLSL-Shadern.",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Rhythmus-Survival direkt im Browser. Du greifst an und weichst im Takt aus, um die Punkte zu vervielfachen, während der Soundtrack live erzeugt wird und die Gegner im Takt kommen. Eine Partie dauert drei Minuten und hat unterwegs einen Boss.",

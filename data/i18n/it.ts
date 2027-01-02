@@ -433,6 +433,17 @@ export const it: ContentText = {
         "Il back-end è fatto di funzioni serverless Node.js su Vercel, con risposte in streaming NDJSON. Il front-end è HTML, CSS e moduli JavaScript, senza framework. Il modello è Gemini 3.5 Flash-Lite, con gemini-flash-lite-latest come riserva.",
       ],
     },
+    profundo: {
+      summary:
+        "Il mio sito che trasforma una foto comune in una scena 3D interattiva. L'IA stima la profondità nel browser stesso, e vedi la foto nei modi Parallax, Relevo, Pontos e Mapa. La foto resta sul dispositivo.",
+      points: [
+        "Profundo è un mio progetto: un sito statico che prende una foto e costruisce una scena 3D da ruotare, illuminare e sfocare. È online su imgprofundo.vercel.app, con il codice aperto su GitHub e licenza MIT.",
+        "La profondità arriva dal modello Depth Anything V2 Small, che gira nel browser, sulla GPU con WebGPU o sul processore con WebAssembly. Se chiedi il ritaglio, ORMBG o MODNet separano il soggetto. La mappa viene ingrandita seguendo i bordi della foto, e ciò che era nascosto dietro l'oggetto viene riempito con uno sfondo volutamente sfocato.",
+        "Ci sono quattro modi per vedere la stessa foto: Parallax segue lo sguardo, Relevo lascia girarci intorno, Pontos libera ogni pixel nello spazio e Mapa mostra ciò che l'IA vede, con il vicino più chiaro e il lontano più scuro.",
+        "Puoi scegliere il punto di fuoco, trascinare la luce, scrivere un titolo dentro la scena, ritagliare il soggetto ed esportare PNG, video, GLB o la mappa di profondità. Un logo o un PNG trasparente diventa un pezzo solido dal proprio contorno, senza passare dall'IA.",
+        "Non c'è backend, account, cookie né analytics. La foto non lascia mai il dispositivo. Il modello si scarica una volta, da 27 a 50 MB a seconda della scheda, resta nella cache e poi funziona senza internet. Fatto con TypeScript, Vite, Three.js e shader GLSL.",
+      ],
+    },
     "neon-pulse": {
       summary:
         "Gioco di sopravvivenza a ritmo, direttamente nel browser. Attacchi e schivi a tempo per moltiplicare i punti, mentre la colonna sonora viene generata al momento e i nemici entrano a tempo. Una partita dura tre minuti e ha un boss lungo il percorso.",

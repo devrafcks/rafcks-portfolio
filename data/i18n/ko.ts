@@ -420,6 +420,17 @@ export const ko: ContentText = {
         "백엔드는 Vercel의 Node.js 서버리스 함수로 NDJSON 스트리밍 응답을 보냅니다. 프런트엔드는 프레임워크 없는 HTML, CSS, JavaScript 모듈입니다. 모델은 Gemini 3.5 Flash-Lite이며, 대체 모델은 gemini-flash-lite-latest입니다.",
       ],
     },
+    profundo: {
+      summary:
+        "평범한 사진을 조작할 수 있는 3D 장면으로 바꾸는 제 사이트입니다. AI가 브라우저 안에서 깊이를 추정하고, Parallax, Relevo, Pontos, Mapa 네 가지 모드로 볼 수 있습니다. 사진은 기기 밖으로 나가지 않습니다.",
+      points: [
+        "Profundo는 제 프로젝트입니다. 사진을 받아 돌리고, 비추고, 흐리게 할 수 있는 3D 장면을 만드는 정적 사이트입니다. imgprofundo.vercel.app에서 운영 중이고, 코드는 GitHub에 MIT 라이선스로 공개되어 있습니다.",
+        "깊이는 Depth Anything V2 Small 모델이 추정합니다. 브라우저 안에서 GPU면 WebGPU, 아니면 CPU의 WebAssembly로 돌아갑니다. 누끼를 요청하면 ORMBG나 MODNet이 피사체를 분리합니다. 맵은 사진 가장자리를 따라 확대되고, 물체 뒤에 가려져 있던 부분은 일부러 흐린 배경으로 채워집니다.",
+        "같은 사진을 보는 모드는 네 가지입니다. Parallax는 시선을 따라가고, Relevo는 돌아가 볼 수 있게 하고, Pontos는 각 픽셀을 공간에 풀어 두고, Mapa는 AI가 보는 깊이를 가까울수록 밝고 멀수록 어둡게 보여 줍니다.",
+        "초점 위치를 고르고, 조명을 옮기고, 장면 안에 제목을 쓰고, 피사체를 따고, PNG, 영상, GLB, 깊이 맵을 보낼 수 있습니다. 로고나 투명 PNG는 AI를 거치지 않고 자기 윤곽으로 입체가 됩니다.",
+        "백엔드, 계정, 쿠키, 분석 도구가 없습니다. 사진은 기기를 떠나지 않습니다. 모델은 한 번만 내려받고, GPU에 따라 27에서 50MB이며, 캐시에 남아 이후에는 오프라인에서도 동작합니다. TypeScript, Vite, Three.js, GLSL 셰이더로 만들었습니다.",
+      ],
+    },
     "neon-pulse": {
       summary:
         "브라우저에서 바로 즐기는 리듬 서바이벌. 박자에 맞춰 공격하고 피해서 점수를 배로 늘립니다. 음악은 그 자리에서 만들어지고, 적도 박자에 맞춰 들어옵니다. 한 판은 3분이고, 도중에 보스가 있습니다.",

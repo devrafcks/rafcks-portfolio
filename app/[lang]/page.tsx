@@ -33,6 +33,7 @@ const bandShots = [
   "merry-office-01-visao-geral",
   "diario-07-painel-escuro",
   "giz-04-site",
+  "profundo-02-parallax",
   "nlw-01-assistente",
   "bicus",
   "gatlas-01-inicio",
